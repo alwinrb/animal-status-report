@@ -121,6 +121,7 @@ export const en: UiStrings = {
   privacyP2: 'This website uses Google Analytics 4 to understand visitor numbers and which pages are visited. Google Analytics may use cookies or similar technologies. We do not sell or rent personal data. When advertisements are shown, Google AdSense may use cookies or similar technologies, as described below.',
   privacyP2Consent: 'In regions where consent is required, including the European Economic Area, the United Kingdom, and Switzerland, analytics storage stays off until you make a choice in Google’s consent message. If you consent, Google Analytics may set cookies. If you do not consent, Analytics cookies are not set. You can change your choice later by opening that consent message again.',
   privacyConsentSettingsLabel: 'Open privacy and cookie settings',
+  privacyConsentSettingsUnavailable: 'Google’s consent message opens when it applies to your visit. If it does not open here, you can clear this site’s cookies in your browser and reload the page. Where consent is required, you will be asked again.',
   privacyP3: 'Search and filtering on our Encyclopedia page run entirely inside your browser and do not send your search queries to our servers.',
   privacyHAds: '3. Advertising',
   privacyPAds1: 'This site may show Google AdSense advertisements. These ads help cover the costs of running the site and, where possible, help support the protection of animals in the wild.',

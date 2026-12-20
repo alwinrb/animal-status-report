@@ -125,6 +125,7 @@ export interface UiStrings {
   privacyP2: string;
   privacyP2Consent: string;
   privacyConsentSettingsLabel: string;
+  privacyConsentSettingsUnavailable: string;
   privacyP3: string;
   privacyHAds: string;
   privacyPAds1: string;
