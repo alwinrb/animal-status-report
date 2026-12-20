@@ -37,10 +37,11 @@ const catalogs = {
     const replacements = [
       ['.brand-sub', strings.brandSub],
       ['#menu-toggle', strings.menu],
-      ['.nav-links li:nth-child(1) a', strings.navEncyclopedia],
-      ['.nav-links li:nth-child(2) a', strings.navReports],
-      ['.nav-links li:nth-child(3) a', strings.navMethodology],
-      ['.nav-links li:nth-child(4) a', strings.navAbout],
+      ['.nav-links li:nth-child(1) a', strings.navHome],
+      ['.nav-links li:nth-child(2) a', strings.navEncyclopedia],
+      ['.nav-links li:nth-child(3) a', strings.navReports],
+      ['.nav-links li:nth-child(4) a', strings.navMethodology],
+      ['.nav-links li:nth-child(5) a', strings.navAbout],
       ['.site-footer .footer-grid > div:first-child p', strings.footerBlurb],
       ['.footer-heading', null],
     ];
@@ -51,10 +52,11 @@ const catalogs = {
     if (menu) menu.textContent = strings.menu;
 
     const nav = document.querySelectorAll('.nav-links > li > a');
-    if (nav[0]) nav[0].textContent = strings.navEncyclopedia;
-    if (nav[1]) nav[1].textContent = strings.navReports;
-    if (nav[2]) nav[2].textContent = strings.navMethodology;
-    if (nav[3]) nav[3].textContent = strings.navAbout;
+    if (nav[0]) nav[0].textContent = strings.navHome;
+    if (nav[1]) nav[1].textContent = strings.navEncyclopedia;
+    if (nav[2]) nav[2].textContent = strings.navReports;
+    if (nav[3]) nav[3].textContent = strings.navMethodology;
+    if (nav[4]) nav[4].textContent = strings.navAbout;
 
     const footerBlurbs = document.querySelectorAll('.site-footer .footer-grid > div:first-child p');
     footerBlurbs.forEach((el) => { el.textContent = strings.footerBlurb; });
