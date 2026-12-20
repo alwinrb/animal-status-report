@@ -1,7 +1,9 @@
 ---
 import '../styles/global.css';
+import AdSlot from '../components/AdSlot.astro';
 import BrandMark from '../components/BrandMark.astro';
 import LanguageSwitcher from '../components/LanguageSwitcher.astro';
+import { adsense, hasAdSensePublisherId } from '../config/adsense';
 import { t } from '../i18n';
 import {
   LANG_META,
@@ -20,6 +22,7 @@ interface Props {
   ogImage?: string;
   ogType?: 'website' | 'article';
   lang?: Lang;
+  showAd?: boolean;
 }
 
 const {
@@ -29,7 +32,10 @@ const {
   ogImage = '/images/og-animal-status-report-1200.jpg',
   ogType = 'website',
   lang = getLangFromPath(Astro.url.pathname),
+  showAd = false,
 } = Astro.props;
+
+const adsensePublisherReady = hasAdSensePublisherId();
 
 const strings = t(lang);
 const siteUrl = 'https://www.animalstatusreport.com';
@@ -84,6 +90,13 @@ const alternateLinks = LOCALES.map((code) => ({
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={fullOgImage} />
+
+    {adsensePublisherReady && (
+      <meta name="google-adsense-account" content={adsense.publisherId} />
+    )}
+    {adsensePublisherReady && (
+      <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5709943219561162" crossorigin="anonymous" is:inline></script>
+    )}
   </head>
   <body>
     <header class="site-header">
@@ -116,6 +129,7 @@ const alternateLinks = LOCALES.map((code) => ({
 
     <main>
       <slot />
+      {showAd && <AdSlot lang={lang} />}
     </main>
 
     <footer class="site-footer">
@@ -131,6 +145,9 @@ const alternateLinks = LOCALES.map((code) => ({
             </a>
             <p style="font-size: 0.92rem; max-width: 38ch; margin: 0.75rem 0 0;">
               {strings.footerBlurb}
+            </p>
+            <p class="footer-ad-note">
+              {strings.footerAdNote}
             </p>
           </div>
 

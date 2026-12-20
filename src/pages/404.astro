@@ -59,6 +59,10 @@ const catalogs = {
     const footerBlurbs = document.querySelectorAll('.site-footer .footer-grid > div:first-child p');
     footerBlurbs.forEach((el) => { el.textContent = strings.footerBlurb; });
 
+    document.querySelectorAll('.footer-ad-note').forEach((el) => {
+      el.textContent = strings.footerAdNote;
+    });
+
     const headings = document.querySelectorAll('.footer-heading');
     if (headings[0]) headings[0].textContent = strings.footerExplore;
     if (headings[1]) headings[1].textContent = strings.footerOrganization;
