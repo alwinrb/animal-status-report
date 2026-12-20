@@ -1,0 +1,92 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import IucnBadge from '../components/IucnBadge.astro';
+import { IUCN_CATEGORIES, type IucnCode } from '../lib/iucn';
+
+const orderedCodes: IucnCode[] = ['EX', 'EW', 'CR', 'EN', 'VU', 'NT', 'LC', 'DD', 'NE'];
+---
+
+<BaseLayout
+  title="Methodology"
+  description="How Animal Status Report determines conservation status using the IUCN Red List of Threatened Species, primary scientific sources, and transparent fact-checking."
+  canonicalPath="/methodology/"
+>
+  <section class="page-banner">
+    <div class="container">
+      <span class="eyebrow eyebrow-light">Editorial Standards</span>
+      <h1>How We Determine Status</h1>
+      <p>
+        Every conservation status badge on Animal Status Report is grounded in the global assessments published by the International Union for Conservation of Nature (IUCN).
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="reading-container prose">
+      <h2>1. The IUCN Red List as Our Baseline</h2>
+      <p>
+        We align all species profiles with the <a href="https://www.iucnredlist.org/" target="_blank" rel="noopener">IUCN Red List of Threatened Species</a>, the world's most comprehensive scientific inventory of global conservation status. For every animal in our encyclopedia, we record:
+      </p>
+      <ul>
+        <li><strong>Global Red List Category &amp; Criteria:</strong> the official extinction-risk classification (from Least Concern to Extinct) and the IUCN criteria under which it was assigned.</li>
+        <li><strong>Population Trend:</strong> whether mature individuals are Increasing, Stable, Decreasing, or Unknown according to the latest global assessment.</li>
+        <li><strong>Assessment &amp; Publication Year:</strong> when the species was last evaluated, so readers can see how recent the underlying data are.</li>
+      </ul>
+
+      <h2>2. Understanding the IUCN Categories</h2>
+      <p>
+        Species listed as <strong>Vulnerable (VU)</strong>, <strong>Endangered (EN)</strong>, or <strong>Critically Endangered (CR)</strong> are collectively considered <em>threatened with extinction</em>.
+      </p>
+
+      <div class="iucn-table">
+        {orderedCodes.map((code) => {
+          const info = IUCN_CATEGORIES[code];
+          return (
+            <div class="iucn-row">
+              <div><IucnBadge code={code} /></div>
+              <p style="margin: 0; font-size: 0.95rem;">{info.shortDesc}</p>
+            </div>
+          );
+        })}
+      </div>
+
+      <h2>3. Species Splits, Subspecies &amp; Regional Nuance</h2>
+      <p>
+        A single global label rarely tells the whole story. Whenever scientific taxonomy or regional risk differs meaningfully from the global headline, we state it explicitly in the <strong>Status Note</strong> on the species page:
+      </p>
+      <ul>
+        <li><strong>Separate species:</strong> For example, the IUCN recognizes two distinct African elephant species — the African savanna elephant (<em>Loxodonta africana</em>, Endangered) and the African forest elephant (<em>Loxodonta cyclotis</em>, Critically Endangered).</li>
+        <li><strong>Subspecies &amp; subpopulations:</strong> For species such as the tiger (<em>Panthera tigris</em>) or green sea turtle (<em>Chelonia mydas</em>), certain subspecies or regional subpopulations face much higher extinction risk than the global average.</li>
+      </ul>
+
+      <h2>4. Source Verification for Status Reports</h2>
+      <p>
+        Our Status Reports draw from primary institutional releases (such as IUCN, conservation organizations, universities, and wildlife agencies) and peer-reviewed research. We never invent population figures, dates, or quotes. Every report lists its sources directly at the bottom of the page and links to the corresponding encyclopedia entry so readers can verify both the news and the biological context.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .iucn-table {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin: 1.5rem 0 2rem;
+  }
+  .iucn-row {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 1rem;
+    align-items: center;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 0.9rem 1.15rem;
+  }
+  @media (max-width: 640px) {
+    .iucn-row {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

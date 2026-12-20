@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Page Not Found"
+  description="The page you are looking for could not be found on Animal Status Report."
+>
+  <section class="section" style="padding: 6rem 0; text-align: center;">
+    <div class="reading-container">
+      <span class="eyebrow">404 &middot; Trail Not Found</span>
+      <h1>This Page Has Wandered Off the Map</h1>
+      <p style="color: var(--ink-muted); max-width: 48ch; margin: 0 auto 2rem;">
+        The species profile or Status Report you requested could not be found. It may have moved, or the address may contain a typo.
+      </p>
+      <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+        <a href="/" class="btn btn-gold">Return Home</a>
+        <a href="/animals/" class="btn btn-outline-dark">Browse Encyclopedia</a>
+        <a href="/reports/" class="btn btn-outline-dark">Read Status Reports</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

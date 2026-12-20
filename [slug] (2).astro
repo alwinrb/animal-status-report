@@ -1,0 +1,188 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import IucnBadge from '../../components/IucnBadge.astro';
+import { formatDate } from '../../lib/iucn';
+
+export async function getStaticPaths() {
+  const reports = await getCollection('reports', ({ data }) => data.lang === 'en');
+  const animals = await getCollection('animals', ({ data }) => data.lang === 'en');
+  const animalMap = new Map(animals.map((a) => [a.data.slug, a]));
+
+  return reports.map((report) => ({
+    params: { slug: report.data.slug },
+    props: {
+      report,
+      relatedAnimal: animalMap.get(report.data.relatedAnimalSlug),
+    },
+  }));
+}
+
+const { report, relatedAnimal } = Astro.props;
+const r = report.data;
+const { Content } = await render(report);
+const heroPhoto = r.heroPhoto ?? relatedAnimal?.data.heroPhoto;
+---
+
+<BaseLayout
+  title={r.title}
+  description={r.summary}
+  canonicalPath={`/reports/${r.slug}/`}
+  ogImage={heroPhoto?.src}
+  ogType="article"
+>
+  <section class="page-banner">
+    <div class="container">
+      <nav aria-label="Breadcrumb" class="breadcrumb">
+        <a href="/">Home</a>
+        <span>/</span>
+        <a href="/reports/">Status Reports</a>
+        <span>/</span>
+        <span>{r.topic}</span>
+      </nav>
+      <div style="margin-top: 0.75rem; max-width: 50rem;">
+        <span class="eyebrow eyebrow-light">
+          Status Report &middot; <time datetime={r.date}>{formatDate(r.date)}</time> &middot; {r.region}
+        </span>
+        <h1>{r.title}</h1>
+        <p>{r.summary}</p>
+      </div>
+    </div>
+  </section>
+
+  <article class="section" style="padding-top: 2.5rem;">
+    <div class="reading-container">
+      {heroPhoto && (
+        <figure style="margin: 0 0 2.25rem;">
+          <img
+            src={heroPhoto.src}
+            alt={heroPhoto.alt}
+            style="width: 100%; border-radius: var(--radius-lg); border: 1px solid var(--border); box-shadow: var(--shadow-md);"
+          />
+          <figcaption class="photo-caption">
+            <span>{heroPhoto.caption}</span>
+            <span class="photo-credit">
+              Photo: {heroPhoto.credit} (<a href={heroPhoto.sourceUrl} target="_blank" rel="noopener">{heroPhoto.license}</a>)
+            </span>
+          </figcaption>
+        </figure>
+      )}
+
+      <!-- Full story -->
+      <div class="prose">
+        <Content />
+      </div>
+
+      <!-- Related animal (with small photo + link) -->
+      {relatedAnimal && (
+        <section style="margin: 2.5rem 0 1.75rem;" aria-labelledby="related-species-heading">
+          <h2 id="related-species-heading" style="font-size: 1.5rem; margin-bottom: 0.85rem;">Related Animal</h2>
+          <a href={`/animals/${relatedAnimal.data.slug}/`} class="related-animal-feature">
+            <img src={relatedAnimal.data.heroPhoto.src} alt={relatedAnimal.data.heroPhoto.alt} />
+            <div>
+              <div style="display: flex; align-items: center; gap: 0.65rem; flex-wrap: wrap; margin-bottom: 0.35rem;">
+                <strong style="font-family: var(--font-serif); font-size: 1.4rem; color: var(--forest);">{relatedAnimal.data.name}</strong>
+                <IucnBadge code={relatedAnimal.data.iucnCode} />
+              </div>
+              <p style="margin: 0 0 0.45rem; font-style: italic; font-size: 0.9rem; color: var(--ink-muted);">{relatedAnimal.data.scientificName}</p>
+              <p style="margin: 0; font-size: 0.95rem; color: var(--ink);">{relatedAnimal.data.oneLiner}</p>
+            </div>
+          </a>
+        </section>
+      )}
+
+      <!-- Separate paragraph on conservation status & protection -->
+      <section class="conservation-context-box" aria-labelledby="conservation-status-heading">
+        <h2 id="conservation-status-heading" style="font-size: 1.45rem; margin-bottom: 0.65rem;">Conservation Status &amp; Protection</h2>
+        <p style="margin: 0;">{r.conservationContext}</p>
+      </section>
+
+      <!-- Sources -->
+      <section class="sources-box" aria-labelledby="report-sources-heading">
+        <h2 id="report-sources-heading">Sources</h2>
+        <ol>
+          {r.sources.map((src) => (
+            <li>
+              <a href={src.url} target="_blank" rel="noopener">{src.title}</a>
+              {src.publisher && <span style="color: var(--ink-muted);"> — {src.publisher}</span>}
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <!-- Link to encyclopedia page -->
+      {relatedAnimal && (
+        <div class="encyclopedia-cta">
+          <div>
+            <strong>Go deeper in the encyclopedia</strong>
+            <p style="margin: 0.2rem 0 0; font-size: 0.92rem; color: var(--ink-muted);">
+              Explore habitat, behavior, ecological role, threats, and full IUCN data for the {relatedAnimal.data.name}.
+            </p>
+          </div>
+          <a href={`/animals/${relatedAnimal.data.slug}/`} class="btn btn-gold">
+            Open {relatedAnimal.data.name} Profile &rarr;
+          </a>
+        </div>
+      )}
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+  .breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.86rem;
+    color: rgba(247, 243, 236, 0.72);
+  }
+  .breadcrumb a {
+    color: var(--gold-light);
+    text-decoration: none;
+  }
+  .related-animal-feature {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.15rem;
+    text-decoration: none;
+    box-shadow: var(--shadow-sm);
+    transition: border-color 0.18s ease, transform 0.18s ease;
+  }
+  .related-animal-feature:hover {
+    border-color: var(--gold);
+    transform: translateY(-2px);
+  }
+  .related-animal-feature img {
+    width: 112px;
+    height: 112px;
+    border-radius: 10px;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+  .encyclopedia-cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+    background: var(--surface);
+    border: 1px solid var(--gold);
+    border-radius: var(--radius-lg);
+    padding: 1.35rem 1.5rem;
+    margin-top: 2rem;
+  }
+  @media (max-width: 600px) {
+    .related-animal-feature {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .related-animal-feature img {
+      width: 100%;
+      height: 180px;
+    }
+  }
+</style>

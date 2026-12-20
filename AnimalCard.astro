@@ -1,0 +1,38 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import IucnBadge from './IucnBadge.astro';
+import { trendSymbol } from '../lib/iucn';
+
+interface Props {
+  animal: CollectionEntry<'animals'>;
+}
+
+const { animal } = Astro.props;
+const d = animal.data;
+---
+
+<article class="card">
+  <a href={`/animals/${d.slug}/`} class="card-media" tabindex="-1">
+    <img src={d.heroPhoto.src} alt={d.heroPhoto.alt} loading="lazy" />
+    <div class="card-badge-overlay">
+      <IucnBadge code={d.iucnCode} />
+    </div>
+  </a>
+  <div class="card-body">
+    <div class="card-meta">
+      <span>{d.category}</span>
+      <span>&middot;</span>
+      <span>{d.region}</span>
+      <span>&middot;</span>
+      <span>{trendSymbol(d.populationTrend)}</span>
+    </div>
+    <h3 class="card-title">
+      <a href={`/animals/${d.slug}/`} >{d.name}</a>
+    </h3>
+    <p class="card-latin">{d.scientificName}</p>
+    <p class="card-excerpt">{d.oneLiner}</p>
+    <a href={`/animals/${d.slug}/`} class="card-footer-link">
+      Read species profile <span aria-hidden="true">&rarr;</span>
+    </a>
+  </div>
+</article>
