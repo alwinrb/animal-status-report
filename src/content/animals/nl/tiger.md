@@ -15,7 +15,7 @@ iucnPublishedYear: 2022
 populationTrend: Decreasing
 populationEstimate: "2.608–3.905 volwassen dieren (beste schatting: 3.140)"
 statusNote: "Wereldwijd Bedreigd (EN), met een IUCN Green Status-beoordeling gepubliceerd in 2025. Regionale trends lopen sterk uiteen: populaties in India, Nepal, Bhutan en Rusland zijn stabiel of nemen toe, terwijl Zuidoost-Aziatische populaties ernstig zijn afgenomen. Sumatraanse (P. t. sumatrae) en Maleise (P. t. jacksoni) tijgers zijn Ernstig bedreigd."
-oneLiner: "Aziës grootste toproofdier onder de katachtigen — een solitaire bosjager wiens voortbestaan afhangt van intacte, prooirijke landschappen en beschermde wildcorridors."
+oneLiner: "Azië's grootste toproofdier onder de katachtigen — een solitaire bosjager wiens voortbestaan afhangt van intacte, prooirijke landschappen en beschermde wildcorridors."
 quickFacts:
   - label: Wetenschappelijke naam
     value: Panthera tigris
