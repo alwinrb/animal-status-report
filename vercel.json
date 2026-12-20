@@ -8,7 +8,7 @@
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/:path(.*)",
       "has": [{ "type": "host", "value": { "eq": "www.animalstatusreport.org" } }],
       "destination": "https://www.animalstatusreport.com/:path*",
       "permanent": true
@@ -20,7 +20,7 @@
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/:path(.*)",
       "has": [{ "type": "host", "value": { "eq": "animalstatusreport.org" } }],
       "destination": "https://www.animalstatusreport.com/:path*",
       "permanent": true
