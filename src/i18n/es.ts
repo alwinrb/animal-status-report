@@ -5,6 +5,7 @@ export const es: UiStrings = {
   brandSub: 'Vida silvestre y conservación global',
   menu: 'Menú',
   navPrimary: 'Principal',
+  navHome: 'Inicio',
   navEncyclopedia: 'Enciclopedia',
   navReports: 'Informes de estado',
   navMethodology: 'Metodología',

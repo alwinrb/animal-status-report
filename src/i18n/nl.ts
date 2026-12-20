@@ -5,6 +5,7 @@ export const nl: UiStrings = {
   brandSub: 'Wereldwijde natuur en bescherming',
   menu: 'Menu',
   navPrimary: 'Hoofdnavigatie',
+  navHome: 'Home',
   navEncyclopedia: 'Encyclopedie',
   navReports: 'Statusrapporten',
   navMethodology: 'Methodologie',

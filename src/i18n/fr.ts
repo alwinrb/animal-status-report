@@ -5,6 +5,7 @@ export const fr: UiStrings = {
   brandSub: 'Faune et conservation mondiales',
   menu: 'Menu',
   navPrimary: 'Principale',
+  navHome: 'Accueil',
   navEncyclopedia: 'Encyclopédie',
   navReports: 'Rapports de statut',
   navMethodology: 'Méthodologie',

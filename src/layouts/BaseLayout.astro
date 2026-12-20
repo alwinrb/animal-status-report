@@ -152,6 +152,7 @@ const alternateLinks = LOCALES.map((code) => ({
 
         <nav aria-label={strings.navPrimary}>
           <ul class="nav-links" id="primary-nav">
+            <li><a href={homeHref} aria-current={barePath === '/' ? 'page' : undefined}>{strings.navHome}</a></li>
             <li><a href={animalsHref} aria-current={barePath.startsWith('/animals') ? 'page' : undefined}>{strings.navEncyclopedia}</a></li>
             <li><a href={reportsHref} aria-current={barePath.startsWith('/reports') ? 'page' : undefined}>{strings.navReports}</a></li>
             <li><a href={methodologyHref} aria-current={barePath.startsWith('/methodology') ? 'page' : undefined}>{strings.navMethodology}</a></li>

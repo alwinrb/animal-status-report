@@ -9,6 +9,7 @@ export interface UiStrings {
   brandSub: string;
   menu: string;
   navPrimary: string;
+  navHome: string;
   navEncyclopedia: string;
   navReports: string;
   navMethodology: string;
