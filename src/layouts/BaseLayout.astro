@@ -3,7 +3,7 @@ import '../styles/global.css';
 import AdSlot from '../components/AdSlot.astro';
 import BrandMark from '../components/BrandMark.astro';
 import LanguageSwitcher from '../components/LanguageSwitcher.astro';
-import { adsense, hasAdSensePublisherId, isAdSenseReady } from '../config/adsense';
+import { adsense, hasAdSensePublisherId } from '../config/adsense';
 import { t } from '../i18n';
 import {
   LANG_META,
@@ -36,7 +36,6 @@ const {
 } = Astro.props;
 
 const adsensePublisherReady = hasAdSensePublisherId();
-const adsenseUnitReady = showAd && isAdSenseReady();
 
 const strings = t(lang);
 const siteUrl = 'https://www.animalstatusreport.com';
@@ -95,13 +94,8 @@ const alternateLinks = LOCALES.map((code) => ({
     {adsensePublisherReady && (
       <meta name="google-adsense-account" content={adsense.publisherId} />
     )}
-    {adsenseUnitReady && (
-      <script
-        is:inline
-        async
-        src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsense.publisherId}`}
-        crossorigin="anonymous"
-      ></script>
+    {adsensePublisherReady && (
+      <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5709943219561162" crossorigin="anonymous" is:inline></script>
     )}
   </head>
   <body>

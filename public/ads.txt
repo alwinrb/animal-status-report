@@ -1,9 +1,1 @@
-# Animal Status Report — ads.txt
-# This file will authorize Google AdSense once the publisher ID is known.
-# Do not add a placeholder, example, or invented publisher ID.
-#
-# When the real AdSense publisher ID is available, add exactly one line
-# in this form. Replace pub-XXXXXXXXXXXXXXXX with the publisher ID from
-# AdSense, without the "ca-" prefix:
-#
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-5709943219561162, DIRECT, f08c47fec0942fa0
