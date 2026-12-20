@@ -1,8 +1,8 @@
-# Animal Status Report — First Batch File List
+# Animal Status Report — File List
 
-Copy all files from this package into the root of `https://github.com/alwinrb/animal-status-report` and push to deploy on Vercel.
+Site files belong in the Astro folder structure below. Do not flatten these paths into the repository root.
 
-## Updated Starter Files
+## Starter Files
 
 - `astro.config.mjs`
 - `package.json`
@@ -10,8 +10,19 @@ Copy all files from this package into the root of `https://github.com/alwinrb/an
 - `public/favicon.svg`
 - `src/pages/index.astro`
 
-## Added Files
+## Site Files
 
+- `public/favicon.ico`
+- `public/favicon-32.png`
+- `public/favicon-48.png`
+- `public/apple-touch-icon.png`
+- `public/brand/animal-status-report-artwork.jpg`
+- `public/brand/emblem.png`
+- `public/brand/emblem-256.png`
+- `public/brand/emblem-128.png`
+- `public/brand/globe.png`
+- `public/images/og-animal-status-report.jpg`
+- `public/images/og-animal-status-report-1200.jpg`
 - `public/images/african-elephant-1.jpg`
 - `public/images/african-elephant-2.jpg`
 - `public/images/african-elephant-hero.jpg`
@@ -33,6 +44,7 @@ Copy all files from this package into the root of `https://github.com/alwinrb/an
 - `public/images/tiger-hero.jpg`
 - `src/content.config.ts`
 - `src/components/AnimalCard.astro`
+- `src/components/BrandMark.astro`
 - `src/components/IucnBadge.astro`
 - `src/components/ReportCard.astro`
 - `src/content/animals/en/african-elephant.md`

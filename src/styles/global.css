@@ -107,7 +107,7 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); font-weight: 600; }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 74px;
+  min-height: 82px;
   gap: 1.5rem;
 }
 
@@ -124,9 +124,15 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); font-weight: 600; }
 }
 
 .brand-mark {
-  width: 38px;
-  height: 38px;
+  width: 52px;
+  height: 52px;
   flex-shrink: 0;
+  object-fit: contain;
+}
+
+.site-footer .brand-mark {
+  width: 56px;
+  height: 56px;
 }
 
 .brand-text {
@@ -774,7 +780,7 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); font-weight: 600; }
   .nav-links {
     display: none;
     position: absolute;
-    top: 74px;
+    top: 82px;
     left: 0;
     right: 0;
     background: var(--forest);
@@ -793,4 +799,32 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); font-weight: 600; }
   .animal-hero-figure {
     max-width: 100%;
   }
+  .brand-mark {
+    width: 46px;
+    height: 46px;
+  }
+  .site-footer .brand-mark {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+/* Brand artwork */
+.brand-artwork-section {
+  padding: 2.5rem 0 0;
+}
+
+.brand-artwork {
+  margin: 0;
+  background: #101612;
+  border: 1px solid rgba(198, 151, 73, 0.28);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.brand-artwork img {
+  width: 100%;
+  height: auto;
+  display: block;
 }

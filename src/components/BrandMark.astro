@@ -1,0 +1,16 @@
+---
+interface Props {
+  size?: number;
+}
+
+const { size = 52 } = Astro.props;
+---
+
+<img
+  class="brand-mark"
+  src="/brand/emblem-256.png"
+  alt=""
+  width={size}
+  height={size}
+  decoding="async"
+/>
