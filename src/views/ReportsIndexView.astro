@@ -1,0 +1,49 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ReportCard from '../components/ReportCard.astro';
+import { t } from '../i18n';
+import { localizePath, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const strings = t(lang);
+
+const reports = (await getCollection('reports', ({ data }) => data.lang === lang))
+  .sort((a, b) => b.data.date.localeCompare(a.data.date));
+
+const animals = await getCollection('animals', ({ data }) => data.lang === lang);
+const animalBySlug = new Map(animals.map((a) => [a.data.slug, a]));
+---
+
+<BaseLayout
+  title={strings.reportsTitle}
+  description={strings.reportsDescription}
+  canonicalPath={localizePath('/reports/', lang)}
+  lang={lang}
+>
+  <section class="page-banner">
+    <div class="container">
+      <span class="eyebrow eyebrow-light">{strings.reportsEyebrow}</span>
+      <h1>{strings.reportsTitle}</h1>
+      <p>{strings.reportsLead}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="card-grid-2">
+        {reports.map((report) => (
+          <ReportCard
+            report={report}
+            animal={animalBySlug.get(report.data.relatedAnimalSlug)}
+            lang={lang}
+          />
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

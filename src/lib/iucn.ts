@@ -1,3 +1,7 @@
+import type { Lang } from './i18n';
+import { LANG_META } from './i18n';
+import { t } from '../i18n';
+
 export type IucnCode = 'EX' | 'EW' | 'CR' | 'EN' | 'VU' | 'NT' | 'LC' | 'DD' | 'NE';
 
 export interface IucnCategoryInfo {
@@ -94,9 +98,19 @@ export const IUCN_CATEGORIES: Record<IucnCode, IucnCategoryInfo> = {
   },
 };
 
-export function formatDate(isoDate: string): string {
+export function getIucnCategory(code: IucnCode, lang: Lang = 'en'): IucnCategoryInfo {
+  const base = IUCN_CATEGORIES[code];
+  const strings = t(lang);
+  return {
+    ...base,
+    name: strings.iucnNames[code],
+    shortDesc: strings.iucnDescriptions[code],
+  };
+}
+
+export function formatDate(isoDate: string, lang: Lang = 'en'): string {
   const d = new Date(isoDate + 'T00:00:00Z');
-  return d.toLocaleDateString('en-US', {
+  return d.toLocaleDateString(LANG_META[lang].dateLocale, {
     year: 'numeric',
     month: 'long',
     day: 'numeric',
@@ -104,11 +118,15 @@ export function formatDate(isoDate: string): string {
   });
 }
 
-export function trendSymbol(trend: 'Increasing' | 'Stable' | 'Decreasing' | 'Unknown'): string {
+export function trendSymbol(
+  trend: 'Increasing' | 'Stable' | 'Decreasing' | 'Unknown',
+  lang: Lang = 'en',
+): string {
+  const label = t(lang).trends[trend];
   switch (trend) {
-    case 'Increasing': return '↗ Increasing';
-    case 'Decreasing': return '↘ Decreasing';
-    case 'Stable': return '→ Stable';
-    default: return '? Unknown';
+    case 'Increasing': return `↗ ${label}`;
+    case 'Decreasing': return `↘ ${label}`;
+    case 'Stable': return `→ ${label}`;
+    default: return `? ${label}`;
   }
 }

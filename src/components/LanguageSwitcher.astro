@@ -1,0 +1,33 @@
+---
+import { LANG_META, LOCALES, switchLanguagePath, type Lang } from '../lib/i18n';
+import { t } from '../i18n';
+
+interface Props {
+  lang: Lang;
+  currentPath: string;
+  variant?: 'header' | 'footer';
+}
+
+const { lang, currentPath, variant = 'header' } = Astro.props;
+const strings = t(lang);
+---
+
+<nav class={`lang-switch lang-switch-${variant}`} aria-label={strings.languageSwitcher}>
+  <ul>
+    {LOCALES.map((code) => {
+      const href = switchLanguagePath(currentPath, code);
+      const isCurrent = code === lang;
+      return (
+        <li>
+          {isCurrent ? (
+            <span aria-current="true" title={strings.currentLanguage}>{LANG_META[code].nativeName}</span>
+          ) : (
+            <a href={href} hreflang={LANG_META[code].hreflang} lang={LANG_META[code].htmlLang}>
+              {LANG_META[code].nativeName}
+            </a>
+          )}
+        </li>
+      );
+    })}
+  </ul>
+</nav>

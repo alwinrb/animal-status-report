@@ -1,0 +1,202 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import IucnBadge from '../components/IucnBadge.astro';
+import { formatDate, trendSymbol } from '../lib/iucn';
+import { t } from '../i18n';
+import { localizePath, type Lang } from '../lib/i18n';
+import type { AnimalCategory } from '../i18n/types';
+
+interface Props {
+  lang: Lang;
+  animal: CollectionEntry<'animals'>;
+  allAnimals: CollectionEntry<'animals'>[];
+}
+
+const { lang, animal, allAnimals } = Astro.props;
+const d = animal.data;
+const strings = t(lang);
+const { Content } = await render(animal);
+const categoryLabel = strings.categories[d.category as AnimalCategory] ?? d.category;
+
+const related = d.relatedAnimals
+  .map((slug) => allAnimals.find((a) => a.data.slug === slug))
+  .filter((a): a is NonNullable<typeof a> => Boolean(a));
+---
+
+<BaseLayout
+  title={`${d.name} (${d.scientificName})`}
+  description={lang === 'en'
+    ? `${d.name} IUCN Red List status (${d.iucnStatus}), habitat, ecology, threats, and conservation profile.`
+    : `${d.name} — ${strings.conservationStatus} (${d.iucnStatus}).`}
+  canonicalPath={localizePath(`/animals/${d.slug}/`, lang)}
+  ogImage={d.heroPhoto.src}
+  ogType="article"
+  lang={lang}
+>
+  <section class="page-banner">
+    <div class="container">
+      <nav aria-label={strings.breadcrumb} class="breadcrumb">
+        <a href={localizePath('/', lang)}>{strings.home}</a>
+        <span>/</span>
+        <a href={localizePath('/animals/', lang)}>{strings.encyclopedia}</a>
+        <span>/</span>
+        <span>{d.name}</span>
+      </nav>
+      <div style="margin-top: 0.75rem;">
+        <span class="eyebrow eyebrow-light">{categoryLabel} &middot; {d.region}</span>
+        <h1>{d.name}</h1>
+        <p class="latin-subtitle"><em>{d.scientificName}</em></p>
+      </div>
+    </div>
+  </section>
+
+  <article class="section" style="padding-top: 2.5rem;">
+    <div class="reading-container">
+      <section class="status-panel" aria-labelledby="iucn-status-heading">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem;">
+          <h2 id="iucn-status-heading" style="margin: 0; font-size: 1.5rem;">{strings.conservationStatus}</h2>
+          <IucnBadge code={d.iucnCode} lang={lang} />
+        </div>
+
+        <div class="status-panel-grid">
+          <div>
+            <span class="status-metric-label">{strings.globalCategory}</span>
+            <span class="status-metric-value">{d.iucnStatus} ({d.iucnCode})</span>
+          </div>
+          <div>
+            <span class="status-metric-label">{strings.populationTrend}</span>
+            <span class="status-metric-value">{trendSymbol(d.populationTrend, lang)}</span>
+          </div>
+          <div>
+            <span class="status-metric-label">{strings.lastAssessed}</span>
+            <span class="status-metric-value">{d.iucnAssessmentYear}{d.iucnPublishedYear && d.iucnPublishedYear !== d.iucnAssessmentYear ? ` (${strings.publishedAbbr} ${d.iucnPublishedYear})` : ''}</span>
+          </div>
+          <div>
+            <span class="status-metric-label">{strings.wildEstimate}</span>
+            <span class="status-metric-value">{d.populationEstimate}</span>
+          </div>
+        </div>
+
+        {d.statusNote && (
+          <p style="margin: 1rem 0 0; padding-top: 0.85rem; border-top: 1px solid var(--border-subtle); font-size: 0.92rem; color: var(--ink-muted);">
+            <strong>{strings.statusNote}</strong> {d.statusNote}
+          </p>
+        )}
+      </section>
+
+      <figure class="animal-hero-figure">
+        <img src={d.heroPhoto.src} alt={d.heroPhoto.alt} />
+        <figcaption class="photo-caption">
+          <span>{d.heroPhoto.caption}</span>
+          <span class="photo-credit">
+            {strings.photo} {d.heroPhoto.credit} (<a href={d.heroPhoto.sourceUrl} target="_blank" rel="noopener">{d.heroPhoto.license}</a>)
+          </span>
+        </figcaption>
+      </figure>
+
+      <p class="one-liner-callout">{d.oneLiner}</p>
+
+      <section class="quick-facts-box" aria-labelledby="quick-facts-heading">
+        <h2 id="quick-facts-heading" style="margin: 0; font-size: 1.55rem;">{strings.quickFacts}</h2>
+        <dl class="quick-facts-grid">
+          {d.quickFacts.map((fact) => (
+            <div class="quick-fact-item">
+              <dt>{fact.label}</dt>
+              <dd>{fact.value}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
+      <div class="animal-gallery-grid" aria-label={strings.galleryAria}>
+        {d.galleryPhotos.map((photo) => (
+          <figure>
+            <img src={photo.src} alt={photo.alt} loading="lazy" />
+            <figcaption class="photo-caption">
+              <span>{photo.caption}</span>
+              <span class="photo-credit">
+                {photo.credit} (<a href={photo.sourceUrl} target="_blank" rel="noopener">{photo.license}</a>)
+              </span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+
+      <div class="prose">
+        <Content />
+      </div>
+
+      <section class="did-you-know-box" aria-labelledby="did-you-know-heading">
+        <h2 id="did-you-know-heading">{strings.didYouKnow}</h2>
+        <ul>
+          {d.didYouKnow.map((item) => (
+            <li>{item}</li>
+          ))}
+        </ul>
+      </section>
+
+      {related.length > 0 && (
+        <section style="margin: 2.5rem 0;" aria-labelledby="related-animals-heading">
+          <h2 id="related-animals-heading" style="margin-bottom: 0.5rem;">{strings.relatedAnimals}</h2>
+          <p style="margin: 0; color: var(--ink-muted); font-size: 0.95rem;">
+            {strings.relatedAnimalsLead}
+          </p>
+          <div class="related-animals-grid">
+            {related.map((rel) => (
+              <a href={localizePath(`/animals/${rel.data.slug}/`, lang)} class="related-mini-card">
+                <img src={rel.data.heroPhoto.src} alt={rel.data.heroPhoto.alt} loading="lazy" />
+                <div>
+                  <strong style="display: block; font-family: var(--font-serif); font-size: 1.15rem; line-height: 1.2;">{rel.data.name}</strong>
+                  <span style="display: block; font-size: 0.8rem; color: var(--ink-muted); font-style: italic; margin-bottom: 0.3rem;">{rel.data.scientificName}</span>
+                  <IucnBadge code={rel.data.iucnCode} lang={lang} />
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <section class="sources-box" aria-labelledby="sources-heading">
+        <h2 id="sources-heading">{strings.sourcesReferences}</h2>
+        <ol>
+          {d.sources.map((src) => (
+            <li>
+              <a href={src.url} target="_blank" rel="noopener">{src.title}</a>
+              {src.publisher && <span style="color: var(--ink-muted);"> — {src.publisher}</span>}
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <p class="last-updated">
+        <strong>{strings.lastUpdated}</strong> <time datetime={d.lastUpdated}>{formatDate(d.lastUpdated, lang)}</time> &middot;
+        <a href={localizePath('/methodology/', lang)}>{strings.verifyStatus}</a>
+      </p>
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+  .breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.86rem;
+    color: rgba(247, 243, 236, 0.72);
+  }
+  .breadcrumb a {
+    color: var(--gold-light);
+    text-decoration: none;
+  }
+  .breadcrumb a:hover {
+    text-decoration: underline;
+  }
+  .latin-subtitle {
+    font-family: var(--font-serif);
+    font-size: 1.35rem;
+    color: var(--gold-light) !important;
+    margin-top: -0.25rem !important;
+  }
+</style>

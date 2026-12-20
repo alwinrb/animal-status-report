@@ -1,23 +1,120 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
+import NotFoundView from '../views/NotFoundView.astro';
+import { getLangFromPath } from '../lib/i18n';
+import { ui } from '../i18n';
+
+const lang = getLangFromPath(Astro.url.pathname);
+const catalogs = {
+  nl: ui.nl,
+  es: ui.es,
+  fr: ui.fr,
+};
 ---
 
-<BaseLayout
-  title="Page Not Found"
-  description="The page you are looking for could not be found on Animal Status Report."
->
-  <section class="section" style="padding: 6rem 0; text-align: center;">
-    <div class="reading-container">
-      <span class="eyebrow">404 &middot; Trail Not Found</span>
-      <h1>This Page Has Wandered Off the Map</h1>
-      <p style="color: var(--ink-muted); max-width: 48ch; margin: 0 auto 2rem;">
-        The species profile or Status Report you requested could not be found. It may have moved, or the address may contain a typo.
-      </p>
-      <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
-        <a href="/" class="btn btn-gold">Return Home</a>
-        <a href="/animals/" class="btn btn-outline-dark">Browse Encyclopedia</a>
-        <a href="/reports/" class="btn btn-outline-dark">Read Status Reports</a>
-      </div>
-    </div>
-  </section>
-</BaseLayout>
+<NotFoundView lang={lang} />
+
+<script define:vars={{ catalogs }}>
+  const path = window.location.pathname;
+  const match = path.match(/^\/(nl|es|fr)(?:\/|$)/);
+  const lang = match ? match[1] : 'en';
+  if (lang === 'en') {
+    // Static 404 is built in English; nothing to rewrite.
+  } else if (document.documentElement.lang !== lang) {
+    const strings = catalogs[lang];
+    document.documentElement.lang = lang;
+    document.title = `${strings.notFoundTitle} | Animal Status Report`;
+    const description = document.querySelector('meta[name="description"]');
+    if (description) description.setAttribute('content', strings.notFoundDescription);
+
+    const prefix = `/${lang}`;
+    document.querySelectorAll('a[href^="/"]').forEach((anchor) => {
+      const href = anchor.getAttribute('href') || '';
+      if (href.startsWith('/sitemap') || href.startsWith(prefix + '/') || href === prefix) return;
+      if (href === '/') anchor.setAttribute('href', `${prefix}/`);
+      else anchor.setAttribute('href', `${prefix}${href}`);
+    });
+
+    const replacements = [
+      ['.brand-sub', strings.brandSub],
+      ['#menu-toggle', strings.menu],
+      ['.nav-links li:nth-child(1) a', strings.navEncyclopedia],
+      ['.nav-links li:nth-child(2) a', strings.navReports],
+      ['.nav-links li:nth-child(3) a', strings.navMethodology],
+      ['.nav-links li:nth-child(4) a', strings.navAbout],
+      ['.site-footer .footer-grid > div:first-child p', strings.footerBlurb],
+      ['.footer-heading', null],
+    ];
+
+    const brandSubs = document.querySelectorAll('.brand-sub');
+    brandSubs.forEach((el) => { el.textContent = strings.brandSub; });
+    const menu = document.getElementById('menu-toggle');
+    if (menu) menu.textContent = strings.menu;
+
+    const nav = document.querySelectorAll('.nav-links > li > a');
+    if (nav[0]) nav[0].textContent = strings.navEncyclopedia;
+    if (nav[1]) nav[1].textContent = strings.navReports;
+    if (nav[2]) nav[2].textContent = strings.navMethodology;
+    if (nav[3]) nav[3].textContent = strings.navAbout;
+
+    const footerBlurbs = document.querySelectorAll('.site-footer .footer-grid > div:first-child p');
+    footerBlurbs.forEach((el) => { el.textContent = strings.footerBlurb; });
+
+    const headings = document.querySelectorAll('.footer-heading');
+    if (headings[0]) headings[0].textContent = strings.footerExplore;
+    if (headings[1]) headings[1].textContent = strings.footerOrganization;
+    if (headings[2]) headings[2].textContent = strings.footerLanguages;
+
+    const footerCols = document.querySelectorAll('.footer-links');
+    if (footerCols[0]) {
+      const links = footerCols[0].querySelectorAll('a');
+      if (links[0]) links[0].textContent = strings.footerHome;
+      if (links[1]) links[1].textContent = strings.footerEncyclopedia;
+      if (links[2]) links[2].textContent = strings.footerReports;
+      if (links[3]) links[3].textContent = strings.footerMethodology;
+    }
+    if (footerCols[1]) {
+      const links = footerCols[1].querySelectorAll('a');
+      if (links[0]) links[0].textContent = strings.footerAbout;
+      if (links[1]) links[1].textContent = strings.footerPrivacy;
+      if (links[2]) links[2].textContent = strings.footerSitemap;
+    }
+
+    const eyebrow = document.querySelector('main .eyebrow');
+    const heading = document.querySelector('main h1');
+    const lead = document.querySelector('main p');
+    const buttons = document.querySelectorAll('main .btn');
+    if (eyebrow) eyebrow.textContent = strings.notFoundEyebrow;
+    if (heading) heading.textContent = strings.notFoundHeading;
+    if (lead) lead.textContent = strings.notFoundLead;
+    if (buttons[0]) buttons[0].textContent = strings.notFoundHome;
+    if (buttons[1]) buttons[1].textContent = strings.notFoundEncyclopedia;
+    if (buttons[2]) buttons[2].textContent = strings.notFoundReports;
+
+    const copyright = document.querySelector('.footer-bottom span');
+    if (copyright) {
+      copyright.innerHTML = copyright.innerHTML.replace(
+        'Conservation statuses aligned with the IUCN Red List of Threatened Species.',
+        strings.footerCopyright,
+      );
+    }
+
+    document.querySelectorAll('.lang-switch a, .lang-switch span').forEach((el) => {
+      const text = (el.textContent || '').trim();
+      const map = { English: 'en', Nederlands: 'nl', Español: 'es', Français: 'fr' };
+      const code = map[text];
+      if (!code) return;
+      if (code === lang) {
+        const span = document.createElement('span');
+        span.setAttribute('aria-current', 'true');
+        span.textContent = text;
+        el.replaceWith(span);
+      } else if (el.tagName === 'SPAN') {
+        const a = document.createElement('a');
+        const target = code === 'en' ? '/' : `/${code}/`;
+        a.setAttribute('href', target);
+        a.textContent = text;
+        el.replaceWith(a);
+      }
+    });
+  }
+</script>

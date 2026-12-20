@@ -181,6 +181,56 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); font-weight: 600; }
   border-bottom-color: var(--gold);
 }
 
+.nav-lang {
+  margin-left: 0.35rem;
+}
+
+.lang-switch ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.75rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.lang-switch a,
+.lang-switch span {
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+
+.lang-switch-header a,
+.lang-switch-header span {
+  color: rgba(247, 243, 236, 0.78);
+}
+
+.lang-switch-header a:hover,
+.lang-switch-header span[aria-current="true"] {
+  color: var(--gold-light);
+}
+
+.lang-switch-header span[aria-current="true"] {
+  font-weight: 700;
+  border-bottom: 2px solid var(--gold);
+}
+
+.lang-switch-footer a,
+.lang-switch-footer span {
+  color: rgba(247, 243, 236, 0.82);
+  font-size: 0.94rem;
+}
+
+.lang-switch-footer a:hover,
+.lang-switch-footer span[aria-current="true"] {
+  color: var(--gold-light);
+}
+
+.lang-switch-footer span[aria-current="true"] {
+  font-weight: 700;
+}
+
 .menu-toggle {
   display: none;
   background: transparent;
@@ -792,6 +842,11 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); font-weight: 600; }
   }
   .nav-links.open {
     display: flex;
+  }
+  .nav-lang {
+    margin-left: 0;
+    width: 100%;
+    padding-top: 0.35rem;
   }
   .card-grid-3, .card-grid-2, .animal-gallery-grid, .quick-facts-grid, .related-animals-grid, .footer-grid {
     grid-template-columns: 1fr;

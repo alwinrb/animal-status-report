@@ -1,0 +1,32 @@
+---
+import { getCollection } from 'astro:content';
+import ReportView from '../../../views/ReportView.astro';
+import { isTranslatedLang, TRANSLATED_LOCALES } from '../../../lib/i18n';
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const lang of TRANSLATED_LOCALES) {
+    const reports = await getCollection('reports', ({ data }) => data.lang === lang);
+    const animals = await getCollection('animals', ({ data }) => data.lang === lang);
+    const animalMap = new Map(animals.map((a) => [a.data.slug, a]));
+    for (const report of reports) {
+      paths.push({
+        params: { lang, slug: report.data.slug },
+        props: {
+          report,
+          relatedAnimal: animalMap.get(report.data.relatedAnimalSlug),
+        },
+      });
+    }
+  }
+  return paths;
+}
+
+const { lang } = Astro.params;
+const { report, relatedAnimal } = Astro.props;
+if (!isTranslatedLang(lang)) {
+  throw new Error(`Unsupported locale: ${lang}`);
+}
+---
+
+<ReportView lang={lang} report={report} relatedAnimal={relatedAnimal} />
