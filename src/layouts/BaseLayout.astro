@@ -4,6 +4,7 @@ import AdSlot from '../components/AdSlot.astro';
 import BrandMark from '../components/BrandMark.astro';
 import LanguageSwitcher from '../components/LanguageSwitcher.astro';
 import { adsense, hasAdSensePublisherId } from '../config/adsense';
+import { analytics, CONSENT_REQUIRED_REGIONS, hasGaMeasurementId } from '../config/analytics';
 import { t } from '../i18n';
 import {
   LANG_META,
@@ -36,6 +37,7 @@ const {
 } = Astro.props;
 
 const adsensePublisherReady = hasAdSensePublisherId();
+const gaReady = hasGaMeasurementId();
 
 const strings = t(lang);
 const siteUrl = 'https://www.animalstatusreport.com';
@@ -90,6 +92,41 @@ const alternateLinks = LOCALES.map((code) => ({
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={fullOgImage} />
+
+    {gaReady && (
+      <script is:inline define:vars={{ consentRegions: CONSENT_REQUIRED_REGIONS }}>
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = window.gtag || function gtag(){window.dataLayer.push(arguments);};
+
+        // Consent defaults must run before gtag config. Google's AdSense CMP
+        // updates these values after the visitor uses the existing consent message.
+        window.gtag('consent', 'default', {
+          ad_storage: 'denied',
+          ad_user_data: 'denied',
+          ad_personalization: 'denied',
+          analytics_storage: 'denied',
+          wait_for_update: 500,
+          region: consentRegions,
+        });
+        window.gtag('consent', 'default', {
+          ad_storage: 'granted',
+          ad_user_data: 'granted',
+          ad_personalization: 'granted',
+          analytics_storage: 'granted',
+        });
+      </script>
+    )}
+    {gaReady && (
+      <script async src={`https://www.googletagmanager.com/gtag/js?id=${analytics.measurementId}`} is:inline></script>
+    )}
+    {gaReady && (
+      <script is:inline define:vars={{ measurementId: analytics.measurementId }}>
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = window.gtag || function gtag(){window.dataLayer.push(arguments);};
+        window.gtag('js', new Date());
+        window.gtag('config', measurementId);
+      </script>
+    )}
 
     {adsensePublisherReady && (
       <meta name="google-adsense-account" content={adsense.publisherId} />

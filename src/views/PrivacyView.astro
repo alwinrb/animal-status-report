@@ -50,6 +50,13 @@ const strings = t(lang);
 
       <h2>{strings.privacyH2}</h2>
       <p>{strings.privacyP2}</p>
+      <p>{strings.privacyP2Consent}</p>
+      <p>
+        <button type="button" class="privacy-consent-settings" id="privacy-consent-settings">
+          {strings.privacyConsentSettingsLabel}
+        </button>
+      </p>
+      <p id="privacy-consent-settings-note" hidden>{strings.privacyConsentSettingsUnavailable}</p>
       <p>{strings.privacyP3}</p>
 
       <h2>{strings.privacyHAds}</h2>
@@ -74,4 +81,46 @@ const strings = t(lang);
       </p>
     </div>
   </section>
+
+  <script is:inline>
+    (function () {
+      var button = document.getElementById('privacy-consent-settings');
+      var note = document.getElementById('privacy-consent-settings-note');
+      if (!button) return;
+
+      window.googlefc = window.googlefc || {};
+      window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+
+      function canOpenConsentMessage() {
+        return typeof window.googlefc.showRevocationMessage === 'function';
+      }
+
+      function showUnavailableNote() {
+        if (note) note.hidden = false;
+      }
+
+      function openConsentMessage() {
+        if (canOpenConsentMessage()) {
+          window.googlefc.showRevocationMessage();
+          return;
+        }
+
+        var opened = false;
+        window.googlefc.callbackQueue.push({
+          CONSENT_API_READY: function () {
+            if (canOpenConsentMessage()) {
+              opened = true;
+              window.googlefc.showRevocationMessage();
+            }
+          },
+        });
+
+        window.setTimeout(function () {
+          if (!opened && !canOpenConsentMessage()) showUnavailableNote();
+        }, 1500);
+      }
+
+      button.addEventListener('click', openConsentMessage);
+    })();
+  </script>
 </BaseLayout>
