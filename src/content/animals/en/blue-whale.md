@@ -58,9 +58,9 @@ didYouKnow:
   - "During peak summer feeding, a single blue whale can lunge-feed on up to 4 metric tons of krill in a single day."
   - "Blue whales produce some of the loudest, lowest-frequency vocalizations in the animal kingdom — pulses up to 188 decibels that can travel hundreds of kilometers through deep ocean sound channels."
 relatedAnimals:
+  - sei-whale
   - green-sea-turtle
-  - african-elephant
-  - tiger
+  - giant-clam
 sources:
   - title: "Balaenoptera musculus (Blue Whale) — Global IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/2477/156923585

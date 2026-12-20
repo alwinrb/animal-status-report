@@ -61,9 +61,9 @@ didYouKnow:
   - "Adult females navigate thousands of kilometers across open ocean using Earth's magnetic field to return to the very same coastal region where they hatched decades earlier."
   - "Like other sea turtles, the sex of green turtle hatchlings is determined by nest sand temperature: warmer sands produce more females, while cooler sands produce more males."
 relatedAnimals:
+  - sei-whale
+  - giant-clam
   - blue-whale
-  - axolotl
-  - african-elephant
 sources:
   - title: "Chelonia mydas (Green Turtle) — 2025 Global IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/4615/285108125/pdf

@@ -58,9 +58,9 @@ didYouKnow:
   - "Unlike most other cats, tigers are strong, enthusiastic swimmers that regularly cross wide rivers and cool off in pools during hot weather."
   - "Today, tigers occupy less than 7% of their historic range, yet protected core reserves in South Asia show that populations can rebound rapidly when prey and space are safeguarded."
 relatedAnimals:
-  - african-elephant
+  - snow-leopard
   - giant-panda
-  - axolotl
+  - bornean-orangutan
 sources:
   - title: "Panthera tigris (Tiger) — IUCN Red List & Green Status Assessment"
     url: https://www.iucnredlist.org/species/15955/214862019

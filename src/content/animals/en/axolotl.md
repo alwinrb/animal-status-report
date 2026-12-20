@@ -58,9 +58,9 @@ didYouKnow:
   - "An axolotl can regenerate entire severed limbs, parts of its spinal cord, heart tissue, and even sections of its brain without leaving scar tissue."
   - "Wild axolotls are almost always dark mottled brown or greenish-black for camouflage; the famous pink leucistic form is a captive-bred color morph."
 relatedAnimals:
+  - platypus
+  - kakapo
   - green-sea-turtle
-  - giant-panda
-  - tiger
 sources:
   - title: "Ambystoma mexicanum (Axolotl) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/1095/53947343
