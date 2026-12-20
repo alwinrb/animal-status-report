@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { t } from '../i18n';
+import { localizePath, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const strings = t(lang);
+---
+
+<BaseLayout
+  title={strings.notFoundTitle}
+  description={strings.notFoundDescription}
+  lang={lang}
+>
+  <section class="section" style="padding: 6rem 0; text-align: center;">
+    <div class="reading-container">
+      <span class="eyebrow">{strings.notFoundEyebrow}</span>
+      <h1>{strings.notFoundHeading}</h1>
+      <p style="color: var(--ink-muted); max-width: 48ch; margin: 0 auto 2rem;">
+        {strings.notFoundLead}
+      </p>
+      <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+        <a href={localizePath('/', lang)} class="btn btn-gold">{strings.notFoundHome}</a>
+        <a href={localizePath('/animals/', lang)} class="btn btn-outline-dark">{strings.notFoundEncyclopedia}</a>
+        <a href={localizePath('/reports/', lang)} class="btn btn-outline-dark">{strings.notFoundReports}</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

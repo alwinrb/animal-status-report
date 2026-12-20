@@ -18,7 +18,11 @@ const sourceSchema = z.object({
 });
 
 const animals = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/animals' }),
+  loader: glob({
+    pattern: '**/*.md',
+    base: './src/content/animals',
+    generateId: ({ entry }) => entry.replace(/\.md$/, ''),
+  }),
   schema: z.object({
     lang: z.enum(['en', 'nl', 'es', 'fr']).default('en'),
     slug: z.string(),
@@ -51,7 +55,11 @@ const animals = defineCollection({
 });
 
 const reports = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/reports' }),
+  loader: glob({
+    pattern: '**/*.md',
+    base: './src/content/reports',
+    generateId: ({ entry }) => entry.replace(/\.md$/, ''),
+  }),
   schema: z.object({
     lang: z.enum(['en', 'nl', 'es', 'fr']).default('en'),
     slug: z.string(),

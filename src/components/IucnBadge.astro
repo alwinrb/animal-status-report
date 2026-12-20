@@ -1,19 +1,23 @@
 ---
-import { IUCN_CATEGORIES, type IucnCode } from '../lib/iucn';
+import { getIucnCategory, type IucnCode } from '../lib/iucn';
+import type { Lang } from '../lib/i18n';
+import { t } from '../i18n';
 
 interface Props {
   code: IucnCode;
   showCode?: boolean;
+  lang?: Lang;
 }
 
-const { code, showCode = true } = Astro.props;
-const info = IUCN_CATEGORIES[code];
+const { code, showCode = true, lang = 'en' } = Astro.props;
+const info = getIucnCategory(code, lang);
+const strings = t(lang);
 ---
 
 <span
   class="iucn-badge"
   style={`background: ${info.bg}; color: ${info.color}; border: 1px solid ${info.border};`}
-  title={`IUCN Red List: ${info.name} (${info.code})`}
+  title={`${strings.iucnRedList}: ${info.name} (${info.code})`}
 >
   {showCode && <span class="iucn-code">{info.code}</span>}
   <span>{info.name}</span>

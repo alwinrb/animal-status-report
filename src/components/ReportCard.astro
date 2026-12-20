@@ -2,42 +2,47 @@
 import type { CollectionEntry } from 'astro:content';
 import IucnBadge from './IucnBadge.astro';
 import { formatDate } from '../lib/iucn';
+import { localizePath, type Lang } from '../lib/i18n';
+import { t } from '../i18n';
 
 interface Props {
   report: CollectionEntry<'reports'>;
   animal?: CollectionEntry<'animals'>;
+  lang?: Lang;
 }
 
-const { report, animal } = Astro.props;
+const { report, animal, lang = 'en' } = Astro.props;
 const r = report.data;
 const photo = r.heroPhoto ?? animal?.data.heroPhoto;
+const strings = t(lang);
+const href = localizePath(`/reports/${r.slug}/`, lang);
 ---
 
 <article class="card">
   {photo && (
-    <a href={`/reports/${r.slug}/`} class="card-media" tabindex="-1">
+    <a href={href} class="card-media" tabindex="-1">
       <img src={photo.src} alt={photo.alt} loading="lazy" />
       {animal && (
         <div class="card-badge-overlay">
-          <IucnBadge code={animal.data.iucnCode} />
+          <IucnBadge code={animal.data.iucnCode} lang={lang} />
         </div>
       )}
     </a>
   )}
   <div class="card-body">
     <div class="card-meta">
-      <time datetime={r.date}>{formatDate(r.date)}</time>
+      <time datetime={r.date}>{formatDate(r.date, lang)}</time>
       <span>&middot;</span>
       <span>{r.region}</span>
       <span>&middot;</span>
       <span>{r.topic}</span>
     </div>
     <h3 class="card-title">
-      <a href={`/reports/${r.slug}/`} >{r.title}</a>
+      <a href={href}>{r.title}</a>
     </h3>
     <p class="card-excerpt">{r.summary}</p>
-    <a href={`/reports/${r.slug}/`} class="card-footer-link">
-      Read Status Report <span aria-hidden="true">&rarr;</span>
+    <a href={href} class="card-footer-link">
+      {strings.readStatusReport} <span aria-hidden="true">&rarr;</span>
     </a>
   </div>
 </article>

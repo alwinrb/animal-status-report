@@ -1,0 +1,95 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { t } from '../i18n';
+import { localizePath, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const strings = t(lang);
+---
+
+<BaseLayout
+  title={strings.aboutTitle}
+  description={strings.aboutDescription}
+  canonicalPath={localizePath('/about/', lang)}
+  lang={lang}
+>
+  <section class="page-banner">
+    <div class="container">
+      <span class="eyebrow eyebrow-light">{strings.aboutEyebrow}</span>
+      <h1>{strings.aboutHeading}</h1>
+      <p>{strings.aboutLead}</p>
+    </div>
+  </section>
+
+  <section class="brand-artwork-section">
+    <div class="container">
+      <figure class="brand-artwork">
+        <img
+          src="/brand/animal-status-report-artwork.jpg"
+          alt={strings.aboutArtworkAlt}
+          width="1792"
+          height="1008"
+        />
+      </figure>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="reading-container prose">
+      <h2>{strings.aboutWhyTitle}</h2>
+      <p>{strings.aboutWhyP1}</p>
+      <p>
+        {lang === 'en' ? (
+          <>
+            <strong>Animal Status Report</strong> brings both together in one place. Readers arrive for timely, fact-checked <em>Status Reports</em> on wildlife and conservation, and stay to explore a growing encyclopedia of the species themselves: how they live, what role they play in their ecosystems, what threatens them, and what is being done to protect them.
+          </>
+        ) : lang === 'nl' ? (
+          <>
+            <strong>Animal Status Report</strong> brengt beide samen op één plek. Lezers komen voor actuele, gecontroleerde <em>statusrapporten</em> over wilde dieren en natuurbescherming, en blijven om een groeiende encyclopedie van de soorten zelf te verkennen: hoe ze leven, welke rol ze spelen in hun ecosystemen, wat hen bedreigt en wat er wordt gedaan om hen te beschermen.
+          </>
+        ) : lang === 'es' ? (
+          <>
+            <strong>Animal Status Report</strong> reúne ambas cosas en un solo lugar. Los lectores llegan por <em>informes de estado</em> oportunos y verificados sobre vida silvestre y conservación, y se quedan para explorar una enciclopedia creciente de las propias especies: cómo viven, qué papel desempeñan en sus ecosistemas, qué las amenaza y qué se está haciendo para protegerlas.
+          </>
+        ) : (
+          <>
+            <strong>Animal Status Report</strong> réunit les deux au même endroit. Les lecteurs viennent pour des <em>rapports de statut</em> actuels et vérifiés sur la faune et la conservation, et restent pour explorer une encyclopédie croissante des espèces elles-mêmes : comment elles vivent, quel rôle elles jouent dans leurs écosystèmes, ce qui les menace et ce qui est fait pour les protéger.
+          </>
+        )}
+      </p>
+
+      <h2>{strings.aboutPrinciplesTitle}</h2>
+      <ul>
+        <li><strong>{strings.aboutPrincipleAccuracy.split(':')[0]}:</strong>{strings.aboutPrincipleAccuracy.slice(strings.aboutPrincipleAccuracy.indexOf(':') + 1)}</li>
+        <li><strong>{strings.aboutPrincipleIucn.split(':')[0]}:</strong>{strings.aboutPrincipleIucn.slice(strings.aboutPrincipleIucn.indexOf(':') + 1)}</li>
+        <li><strong>{strings.aboutPrinciplePhotos.split(':')[0]}:</strong>{strings.aboutPrinciplePhotos.slice(strings.aboutPrinciplePhotos.indexOf(':') + 1)}</li>
+        <li><strong>{strings.aboutPrincipleGlobal.split(':')[0]}:</strong>{strings.aboutPrincipleGlobal.slice(strings.aboutPrincipleGlobal.indexOf(':') + 1)}</li>
+      </ul>
+
+      <h2>{strings.aboutExploreTitle}</h2>
+      <p>
+        {lang === 'en' ? (
+          <>
+            Start with our <a href="/reports/">latest Status Reports</a>, browse the <a href="/animals/">Wildlife Encyclopedia</a>, or read our <a href="/methodology/">Methodology</a> to see how we verify conservation status.
+          </>
+        ) : lang === 'nl' ? (
+          <>
+            Begin bij onze <a href={localizePath('/reports/', lang)}>nieuwste statusrapporten</a>, blader door de <a href={localizePath('/animals/', lang)}>encyclopedie van wilde dieren</a>, of lees onze <a href={localizePath('/methodology/', lang)}>methodologie</a> om te zien hoe wij de beschermingsstatus controleren.
+          </>
+        ) : lang === 'es' ? (
+          <>
+            Empiece por nuestros <a href={localizePath('/reports/', lang)}>últimos informes de estado</a>, recorra la <a href={localizePath('/animals/', lang)}>enciclopedia de vida silvestre</a> o lea nuestra <a href={localizePath('/methodology/', lang)}>metodología</a> para ver cómo verificamos el estado de conservación.
+          </>
+        ) : (
+          <>
+            Commencez par nos <a href={localizePath('/reports/', lang)}>derniers rapports de statut</a>, parcourez l’<a href={localizePath('/animals/', lang)}>encyclopédie de la faune</a>, ou lisez notre <a href={localizePath('/methodology/', lang)}>méthodologie</a> pour voir comment nous vérifions le statut de conservation.
+          </>
+        )}
+      </p>
+    </div>
+  </section>
+</BaseLayout>

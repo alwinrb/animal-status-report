@@ -1,6 +1,17 @@
 ---
 import '../styles/global.css';
 import BrandMark from '../components/BrandMark.astro';
+import LanguageSwitcher from '../components/LanguageSwitcher.astro';
+import { t } from '../i18n';
+import {
+  LANG_META,
+  LOCALES,
+  getLangFromPath,
+  htmlLang,
+  localizePath,
+  stripLangPrefix,
+  type Lang,
+} from '../lib/i18n';
 
 interface Props {
   title: string;
@@ -8,6 +19,7 @@ interface Props {
   canonicalPath?: string;
   ogImage?: string;
   ogType?: 'website' | 'article';
+  lang?: Lang;
 }
 
 const {
@@ -16,17 +28,32 @@ const {
   canonicalPath = Astro.url.pathname,
   ogImage = '/images/og-animal-status-report-1200.jpg',
   ogType = 'website',
+  lang = getLangFromPath(Astro.url.pathname),
 } = Astro.props;
 
+const strings = t(lang);
 const siteUrl = 'https://www.animalstatusreport.com';
-const canonicalUrl = new URL(canonicalPath, siteUrl).toString();
+const localizedCanonical = localizePath(canonicalPath, lang);
+const canonicalUrl = new URL(localizedCanonical, siteUrl).toString();
 const fullOgImage = new URL(ogImage, siteUrl).toString();
 const fullTitle = title === 'Animal Status Report' ? title : `${title} | Animal Status Report`;
 const currentPath = Astro.url.pathname;
+const barePath = stripLangPrefix(currentPath);
+const pagePath = stripLangPrefix(canonicalPath);
+const homeHref = localizePath('/', lang);
+const animalsHref = localizePath('/animals/', lang);
+const reportsHref = localizePath('/reports/', lang);
+const methodologyHref = localizePath('/methodology/', lang);
+const aboutHref = localizePath('/about/', lang);
+const privacyHref = localizePath('/privacy/', lang);
+const alternateLinks = LOCALES.map((code) => ({
+  hreflang: LANG_META[code].hreflang,
+  href: new URL(localizePath(pagePath, code), siteUrl).toString(),
+}));
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={htmlLang(lang)}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -37,6 +64,10 @@ const currentPath = Astro.url.pathname;
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
+    {alternateLinks.map((alt) => (
+      <link rel="alternate" hreflang={alt.hreflang} href={alt.href} />
+    ))}
+    <link rel="alternate" hreflang="x-default" href={new URL(localizePath(stripLangPrefix(canonicalPath), 'en'), siteUrl).toString()} />
     <meta name="generator" content={Astro.generator} />
 
     <!-- Open Graph -->
@@ -46,6 +77,7 @@ const currentPath = Astro.url.pathname;
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:image" content={fullOgImage} />
+    <meta property="og:locale" content={lang === 'en' ? 'en_US' : lang === 'nl' ? 'nl_NL' : lang === 'es' ? 'es_ES' : 'fr_FR'} />
 
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -56,24 +88,27 @@ const currentPath = Astro.url.pathname;
   <body>
     <header class="site-header">
       <div class="container header-inner">
-        <a href="/" class="brand" aria-label="Animal Status Report Home">
+        <a href={homeHref} class="brand" aria-label={strings.brandHome}>
           <BrandMark size={52} />
           <span class="brand-text">
             <span class="brand-title">Animal Status Report</span>
-            <span class="brand-sub">Global Wildlife &amp; Conservation</span>
+            <span class="brand-sub">{strings.brandSub}</span>
           </span>
         </a>
 
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" id="menu-toggle">
-          Menu
+          {strings.menu}
         </button>
 
-        <nav aria-label="Primary">
+        <nav aria-label={strings.navPrimary}>
           <ul class="nav-links" id="primary-nav">
-            <li><a href="/animals/" aria-current={currentPath.startsWith('/animals') ? 'page' : undefined}>Encyclopedia</a></li>
-            <li><a href="/reports/" aria-current={currentPath.startsWith('/reports') ? 'page' : undefined}>Status Reports</a></li>
-            <li><a href="/methodology/" aria-current={currentPath.startsWith('/methodology') ? 'page' : undefined}>Methodology</a></li>
-            <li><a href="/about/" aria-current={currentPath.startsWith('/about') ? 'page' : undefined}>About</a></li>
+            <li><a href={animalsHref} aria-current={barePath.startsWith('/animals') ? 'page' : undefined}>{strings.navEncyclopedia}</a></li>
+            <li><a href={reportsHref} aria-current={barePath.startsWith('/reports') ? 'page' : undefined}>{strings.navReports}</a></li>
+            <li><a href={methodologyHref} aria-current={barePath.startsWith('/methodology') ? 'page' : undefined}>{strings.navMethodology}</a></li>
+            <li><a href={aboutHref} aria-current={barePath.startsWith('/about') ? 'page' : undefined}>{strings.navAbout}</a></li>
+            <li class="nav-lang">
+              <LanguageSwitcher lang={lang} currentPath={currentPath} variant="header" />
+            </li>
           </ul>
         </nav>
       </div>
@@ -87,50 +122,45 @@ const currentPath = Astro.url.pathname;
       <div class="container">
         <div class="footer-grid">
           <div>
-            <a href="/" class="brand" style="margin-bottom: 1rem;">
+            <a href={homeHref} class="brand" style="margin-bottom: 1rem;">
               <BrandMark size={56} />
               <span class="brand-text">
                 <span class="brand-title">Animal Status Report</span>
-                <span class="brand-sub">Global Wildlife &amp; Conservation</span>
+                <span class="brand-sub">{strings.brandSub}</span>
               </span>
             </a>
             <p style="font-size: 0.92rem; max-width: 38ch; margin: 0.75rem 0 0;">
-              Fact-checked conservation reporting linked directly to an expanding, IUCN-aligned wildlife encyclopedia. Come for the news; stay to understand the species.
+              {strings.footerBlurb}
             </p>
           </div>
 
           <div>
-            <h3 class="footer-heading">Explore</h3>
+            <h3 class="footer-heading">{strings.footerExplore}</h3>
             <ul class="footer-links">
-              <li><a href="/">Home</a></li>
-              <li><a href="/animals/">Wildlife Encyclopedia</a></li>
-              <li><a href="/reports/">Status Reports</a></li>
-              <li><a href="/methodology/">Methodology</a></li>
+              <li><a href={homeHref}>{strings.footerHome}</a></li>
+              <li><a href={animalsHref}>{strings.footerEncyclopedia}</a></li>
+              <li><a href={reportsHref}>{strings.footerReports}</a></li>
+              <li><a href={methodologyHref}>{strings.footerMethodology}</a></li>
             </ul>
           </div>
 
           <div>
-            <h3 class="footer-heading">Organization</h3>
+            <h3 class="footer-heading">{strings.footerOrganization}</h3>
             <ul class="footer-links">
-              <li><a href="/about/">About &amp; Mission</a></li>
-              <li><a href="/privacy/">Privacy Policy</a></li>
-              <li><a href="/sitemap.xml">Sitemap</a></li>
+              <li><a href={aboutHref}>{strings.footerAbout}</a></li>
+              <li><a href={privacyHref}>{strings.footerPrivacy}</a></li>
+              <li><a href="/sitemap.xml">{strings.footerSitemap}</a></li>
             </ul>
           </div>
 
           <div>
-            <h3 class="footer-heading">Languages</h3>
-            <ul class="footer-links">
-              <li><strong style="color: #F7F3EC;">English</strong> (Default)</li>
-              <li style="color: rgba(247,243,236,0.58); font-size: 0.88rem;">Nederlands — Planned</li>
-              <li style="color: rgba(247,243,236,0.58); font-size: 0.88rem;">Español — Planned</li>
-              <li style="color: rgba(247,243,236,0.58); font-size: 0.88rem;">Français — Planned</li>
-            </ul>
+            <h3 class="footer-heading">{strings.footerLanguages}</h3>
+            <LanguageSwitcher lang={lang} currentPath={currentPath} variant="footer" />
           </div>
         </div>
 
         <div class="footer-bottom">
-          <span>&copy; {new Date().getUTCFullYear()} Animal Status Report. Conservation statuses aligned with the IUCN Red List of Threatened Species.</span>
+          <span>&copy; {new Date().getUTCFullYear()} Animal Status Report. {strings.footerCopyright}</span>
           <span>animalstatusreport.com &middot; animalstatusreport.org</span>
         </div>
       </div>

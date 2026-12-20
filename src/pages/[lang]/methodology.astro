@@ -1,0 +1,15 @@
+---
+import MethodologyView from '../../views/MethodologyView.astro';
+import { isTranslatedLang, TRANSLATED_LOCALES } from '../../lib/i18n';
+
+export function getStaticPaths() {
+  return TRANSLATED_LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+if (!isTranslatedLang(lang)) {
+  throw new Error(`Unsupported locale: ${lang}`);
+}
+---
+
+<MethodologyView lang={lang} />

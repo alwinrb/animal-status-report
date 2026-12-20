@@ -1,0 +1,165 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import IucnBadge from '../components/IucnBadge.astro';
+import { getIucnCategory, type IucnCode } from '../lib/iucn';
+import { t } from '../i18n';
+import { localizePath, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const strings = t(lang);
+const orderedCodes: IucnCode[] = ['EX', 'EW', 'CR', 'EN', 'VU', 'NT', 'LC', 'DD', 'NE'];
+---
+
+<BaseLayout
+  title={strings.methodologyTitle}
+  description={strings.methodologyDescription}
+  canonicalPath={localizePath('/methodology/', lang)}
+  lang={lang}
+>
+  <section class="page-banner">
+    <div class="container">
+      <span class="eyebrow eyebrow-light">{strings.methodologyEyebrow}</span>
+      <h1>{strings.methodologyHeading}</h1>
+      <p>{strings.methodologyLead}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="reading-container prose">
+      <h2>{strings.methodologyH1}</h2>
+      <p>
+        {lang === 'en' ? (
+          <>
+            We align all species profiles with the <a href="https://www.iucnredlist.org/" target="_blank" rel="noopener">IUCN Red List of Threatened Species</a>, the world's most comprehensive scientific inventory of global conservation status. For every animal in our encyclopedia, we record:
+          </>
+        ) : lang === 'nl' ? (
+          <>
+            Wij stemmen alle soortprofielen af op de <a href="https://www.iucnredlist.org/" target="_blank" rel="noopener">IUCN Rode Lijst van bedreigde soorten</a>, de meest uitgebreide wetenschappelijke inventaris van de wereldwijde beschermingsstatus. Voor elk dier in onze encyclopedie registreren wij:
+          </>
+        ) : lang === 'es' ? (
+          <>
+            Alineamos todos los perfiles de especies con la <a href="https://www.iucnredlist.org/" target="_blank" rel="noopener">Lista Roja de Especies Amenazadas de la UICN</a>, el inventario científico más completo del estado global de conservación. Para cada animal de nuestra enciclopedia registramos:
+          </>
+        ) : (
+          <>
+            Nous alignons tous les profils d’espèces sur la <a href="https://www.iucnredlist.org/" target="_blank" rel="noopener">Liste rouge des espèces menacées de l’UICN</a>, l’inventaire scientifique le plus complet du statut mondial de conservation. Pour chaque animal de notre encyclopédie, nous enregistrons :
+          </>
+        )}
+      </p>
+      <ul>
+        <li><strong>{strings.methodologyLiCategory.split(':')[0]}:</strong>{strings.methodologyLiCategory.slice(strings.methodologyLiCategory.indexOf(':') + 1)}</li>
+        <li><strong>{strings.methodologyLiTrend.split(':')[0]}:</strong>{strings.methodologyLiTrend.slice(strings.methodologyLiTrend.indexOf(':') + 1)}</li>
+        <li><strong>{strings.methodologyLiYear.split(':')[0]}:</strong>{strings.methodologyLiYear.slice(strings.methodologyLiYear.indexOf(':') + 1)}</li>
+      </ul>
+
+      <h2>{strings.methodologyH2}</h2>
+      <p>
+        {lang === 'en' ? (
+          <>
+            Species listed as <strong>Vulnerable (VU)</strong>, <strong>Endangered (EN)</strong>, or <strong>Critically Endangered (CR)</strong> are collectively considered <em>threatened with extinction</em>.
+          </>
+        ) : lang === 'nl' ? (
+          <>
+            Soorten die als <strong>Kwetsbaar (VU)</strong>, <strong>Bedreigd (EN)</strong> of <strong>Ernstig bedreigd (CR)</strong> zijn opgenomen, worden samen beschouwd als <em>bedreigd met uitsterven</em>.
+          </>
+        ) : lang === 'es' ? (
+          <>
+            Las especies clasificadas como <strong>Vulnerable (VU)</strong>, <strong>En peligro (EN)</strong> o <strong>En peligro crítico (CR)</strong> se consideran en conjunto <em>amenazadas de extinción</em>.
+          </>
+        ) : (
+          <>
+            Les espèces classées <strong>Vulnérable (VU)</strong>, <strong>En danger (EN)</strong> ou <strong>En danger critique (CR)</strong> sont collectivement considérées comme <em>menacées d’extinction</em>.
+          </>
+        )}
+      </p>
+
+      <div class="iucn-table">
+        {orderedCodes.map((code) => {
+          const info = getIucnCategory(code, lang);
+          return (
+            <div class="iucn-row">
+              <div><IucnBadge code={code} lang={lang} /></div>
+              <p style="margin: 0; font-size: 0.95rem;">{info.shortDesc}</p>
+            </div>
+          );
+        })}
+      </div>
+
+      <h2>{strings.methodologyH3}</h2>
+      <p>
+        {lang === 'en' ? (
+          <>
+            A single global label rarely tells the whole story. Whenever scientific taxonomy or regional risk differs meaningfully from the global headline, we state it explicitly in the <strong>Status Note</strong> on the species page:
+          </>
+        ) : lang === 'nl' ? (
+          <>
+            Eén wereldwijd label vertelt zelden het hele verhaal. Wanneer de wetenschappelijke taxonomie of het regionale risico wezenlijk afwijkt van de wereldwijde kop, vermelden wij dat uitdrukkelijk in de <strong>statusnotitie</strong> op de soortpagina:
+          </>
+        ) : lang === 'es' ? (
+          <>
+            Una sola etiqueta global rara vez cuenta toda la historia. Cuando la taxonomía científica o el riesgo regional difieren de forma significativa del titular global, lo indicamos expresamente en la <strong>nota de estado</strong> de la página de la especie:
+          </>
+        ) : (
+          <>
+            Une seule étiquette mondiale raconte rarement toute l’histoire. Lorsque la taxonomie scientifique ou le risque régional diffère nettement du titre mondial, nous l’indiquons explicitement dans la <strong>note de statut</strong> de la page de l’espèce :
+          </>
+        )}
+      </p>
+      <ul>
+        <li>
+          {lang === 'en' ? (
+            <><strong>Separate species:</strong> For example, the IUCN recognizes two distinct African elephant species — the African savanna elephant (<em>Loxodonta africana</em>, Endangered) and the African forest elephant (<em>Loxodonta cyclotis</em>, Critically Endangered).</>
+          ) : lang === 'nl' ? (
+            <><strong>Afzonderlijke soorten:</strong> De IUCN erkent bijvoorbeeld twee verschillende Afrikaanse olifantensoorten — de Afrikaanse savanneolifant (<em>Loxodonta africana</em>, Bedreigd) en de Afrikaanse bosolifant (<em>Loxodonta cyclotis</em>, Ernstig bedreigd).</>
+          ) : lang === 'es' ? (
+            <><strong>Especies distintas:</strong> Por ejemplo, la UICN reconoce dos especies distintas de elefante africano: el elefante africano de sabana (<em>Loxodonta africana</em>, En peligro) y el elefante africano de bosque (<em>Loxodonta cyclotis</em>, En peligro crítico).</>
+          ) : (
+            <><strong>Espèces distinctes :</strong> Par exemple, l’UICN reconnaît deux espèces distinctes d’éléphant d’Afrique — l’éléphant de savane d’Afrique (<em>Loxodonta africana</em>, En danger) et l’éléphant de forêt d’Afrique (<em>Loxodonta cyclotis</em>, En danger critique).</>
+          )}
+        </li>
+        <li>
+          {lang === 'en' ? (
+            <><strong>Subspecies &amp; subpopulations:</strong> For species such as the tiger (<em>Panthera tigris</em>) or green sea turtle (<em>Chelonia mydas</em>), certain subspecies or regional subpopulations face much higher extinction risk than the global average.</>
+          ) : lang === 'nl' ? (
+            <><strong>Ondersoorten en deelpopulaties:</strong> Bij soorten zoals de tijger (<em>Panthera tigris</em>) of de groene zeeschildpad (<em>Chelonia mydas</em>) lopen bepaalde ondersoorten of regionale deelpopulaties een veel hoger uitstervingsrisico dan het wereldwijde gemiddelde.</>
+          ) : lang === 'es' ? (
+            <><strong>Subespecies y subpoblaciones:</strong> En especies como el tigre (<em>Panthera tigris</em>) o la tortuga verde (<em>Chelonia mydas</em>), ciertas subespecies o subpoblaciones regionales afrontan un riesgo de extinción mucho mayor que el promedio global.</>
+          ) : (
+            <><strong>Sous-espèces et sous-populations :</strong> Pour des espèces comme le tigre (<em>Panthera tigris</em>) ou la tortue verte (<em>Chelonia mydas</em>), certaines sous-espèces ou sous-populations régionales font face à un risque d’extinction bien plus élevé que la moyenne mondiale.</>
+          )}
+        </li>
+      </ul>
+
+      <h2>{strings.methodologyH4}</h2>
+      <p>{strings.methodologyP4}</p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .iucn-table {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin: 1.5rem 0 2rem;
+  }
+  .iucn-row {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 1rem;
+    align-items: center;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 0.9rem 1.15rem;
+  }
+  @media (max-width: 640px) {
+    .iucn-row {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
