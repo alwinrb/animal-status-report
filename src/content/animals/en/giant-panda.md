@@ -58,9 +58,9 @@ didYouKnow:
   - "Despite retaining the short digestive tract of a carnivore, pandas survive almost exclusively on bamboo by eating 12 to 38 kilograms per day and conserving energy with a remarkably slow metabolism."
   - "A newborn giant panda cub weighs only about 100 grams — roughly 1/900th the weight of its mother, making it one of the smallest mammalian newborns relative to adult size."
 relatedAnimals:
+  - snow-leopard
   - tiger
-  - african-elephant
-  - axolotl
+  - bornean-orangutan
 sources:
   - title: "Ailuropoda melanoleuca (Giant Panda) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/712/121745669

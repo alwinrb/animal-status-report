@@ -58,9 +58,9 @@ didYouKnow:
   - "African elephants communicate across kilometers using low-frequency infrasound rumbles that travel through both air and the ground, detected through sensitive receptors in their feet."
   - "Because they consume large quantities of woody vegetation and disperse seeds in nutrient-rich dung, elephants directly shape whether African landscapes remain open grasslands or dense bush."
 relatedAnimals:
+  - arabian-oryx
   - tiger
   - giant-panda
-  - blue-whale
 sources:
   - title: "Loxodonta africana (African Savanna Elephant) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/181008073/223031019
