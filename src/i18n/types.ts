@@ -26,6 +26,8 @@ export interface UiStrings {
   footerLanguages: string;
   footerDefault: string;
   footerCopyright: string;
+  footerAdNote: string;
+  adLabel: string;
   languageSwitcher: string;
   currentLanguage: string;
   homeTitle: string;
@@ -122,6 +124,12 @@ export interface UiStrings {
   privacyH2: string;
   privacyP2: string;
   privacyP3: string;
+  privacyHAds: string;
+  privacyPAds1: string;
+  privacyPAds2: string;
+  privacyPAds3: string;
+  privacyAdsSettingsLabel: string;
+  privacyAdsPolicyLabel: string;
   privacyH3: string;
   privacyP4: string;
   privacyH4: string;

@@ -1,0 +1,32 @@
+---
+import { adsense, isAdSenseReady } from '../config/adsense';
+import { t } from '../i18n';
+import type { Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const strings = t(lang);
+const ready = isAdSenseReady();
+---
+
+{ready && (
+  <aside class="ad-slot" aria-label={strings.adLabel}>
+    <div class="container">
+      <p class="ad-slot-label">{strings.adLabel}</p>
+      <ins
+        class="adsbygoogle"
+        style="display:block"
+        data-ad-client={adsense.publisherId}
+        data-ad-slot={adsense.slotId}
+        data-ad-format="horizontal"
+        data-full-width-responsive="true"
+      ></ins>
+      <script is:inline>
+        (window.adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
+    </div>
+  </aside>
+)}

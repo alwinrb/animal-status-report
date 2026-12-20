@@ -49,16 +49,18 @@ const strings = t(lang);
       </p>
 
       <h2>{strings.privacyH2}</h2>
-      <p>
-        {lang === 'en' ? (
-          <>
-            This website does <strong>not</strong> use advertising trackers, behavioral profiling, or third-party marketing cookies. We do not sell, rent, or share personal data with third parties.
-          </>
-        ) : (
-          strings.privacyP2
-        )}
-      </p>
+      <p>{strings.privacyP2}</p>
       <p>{strings.privacyP3}</p>
+
+      <h2>{strings.privacyHAds}</h2>
+      <p>{strings.privacyPAds1}</p>
+      <p>{strings.privacyPAds2}</p>
+      <p>
+        {strings.privacyPAds3}{' '}
+        <a href="https://adssettings.google.com/" target="_blank" rel="noopener">{strings.privacyAdsSettingsLabel}</a>
+        {' · '}
+        <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">{strings.privacyAdsPolicyLabel}</a>
+      </p>
 
       <h2>{strings.privacyH3}</h2>
       <p>{strings.privacyP4}</p>

@@ -750,6 +750,27 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); font-weight: 600; }
   margin-top: 1.5rem;
 }
 
+/* Single discreet advertisement, shown only when AdSense IDs are configured */
+.ad-slot {
+  padding: 0 0 2.75rem;
+}
+
+.ad-slot-label {
+  margin: 0 0 0.55rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.ad-slot .adsbygoogle {
+  display: block;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+}
+
 /* Status Report conservation callout */
 .conservation-context-box {
   background: var(--surface);
@@ -803,6 +824,13 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); font-weight: 600; }
 
 .footer-links a:hover {
   color: var(--gold-light);
+}
+
+.footer-ad-note {
+  font-size: 0.82rem;
+  max-width: 38ch;
+  margin: 0.85rem 0 0;
+  color: rgba(247, 243, 236, 0.68);
 }
 
 .footer-bottom {
