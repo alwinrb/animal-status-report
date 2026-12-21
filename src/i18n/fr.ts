@@ -76,7 +76,7 @@ export const fr: UiStrings = {
   reportsTitle: 'Rapports de statut',
   reportsDescription: 'Actualités de conservation vérifiées et mises à jour sur le statut de la faune, chacune reliée au profil encyclopédique de son espèce et à des sources primaires.',
   reportsEyebrow: 'Journalisme de conservation',
-  reportsLead: 'Des informations actuelles et vérifiées sur les populations d’animaux sauvages, les évaluations de la Liste rouge, la protection des habitats et la conservation de terrain — toujours reliées à l’espèce au cœur du récit.',
+  reportsLead: 'Des informations actuelles et vérifiées sur les populations d’animaux sauvages, les évaluations de la Liste rouge, la protection des habitats et la conservation de terrain. Avec des liens vers l’espèce au cœur du récit.',
   aboutTitle: 'À propos et mission',
   aboutDescription: 'Découvrez la mission d’Animal Status Report : relier l’actualité quotidienne de la conservation à une encyclopédie mondiale de la faune accessible et alignée sur l’UICN.',
   aboutEyebrow: 'À propos de nous',

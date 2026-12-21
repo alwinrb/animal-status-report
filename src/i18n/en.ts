@@ -76,7 +76,7 @@ export const en: UiStrings = {
   reportsTitle: 'Status Reports',
   reportsDescription: 'Fact-checked conservation news and wildlife status updates, each linked to its species encyclopedia profile and primary sources.',
   reportsEyebrow: 'Conservation Journalism',
-  reportsLead: 'Timely, verified reporting on wildlife populations, Red List assessments, habitat protection, and field conservation — always linked to the species behind the story.',
+  reportsLead: 'Timely, verified reporting on wildlife populations, Red List assessments, habitat protection, and field conservation. With links to the species behind the story.',
   aboutTitle: 'About & Mission',
   aboutDescription: 'Learn about Animal Status Report\'s mission to connect daily conservation news with an accessible, IUCN-aligned global wildlife encyclopedia.',
   aboutEyebrow: 'About Us',
