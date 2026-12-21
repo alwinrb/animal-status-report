@@ -81,7 +81,7 @@ export const nl: UiStrings = {
   aboutDescription: 'Lees over de missie van Animal Status Report om dagelijks natuurbeschermingsnieuws te verbinden met een toegankelijke, op de IUCN afgestemde wereldwijde encyclopedie van wilde dieren.',
   aboutEyebrow: 'Over ons',
   aboutHeading: 'Onze missie',
-  aboutLead: 'Betrouwbare natuurbeschermingswetenschap en natuurlijke historie rustig, toegankelijk en onderling verbonden maken.',
+  aboutLead: 'Nieuws en informatie over wilde dieren makkelijk toegankelijk maken. Bijdragen aan wetenschap en natuurbescherming.',
   aboutArtworkAlt: 'Illustratie van Animal Status Report: een gouden wereldbol met continenten in een lauwerkrans, met een Afrikaanse olifant, blauw-gele ara, sneeuwluipaard en zeeschildpad.',
   aboutWhyTitle: 'Waarom Animal Status Report bestaat',
   aboutWhyP1: 'Nieuws over de natuurlijke wereld is vaak versnipperd — korte berichten over een stroperijdreiging, een mijlpaal in habitatherstel of een bijgewerkte beoordeling van de Rode Lijst, los van de ecologische kennis die die ontwikkelingen betekenis geeft.',

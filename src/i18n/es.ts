@@ -81,7 +81,7 @@ export const es: UiStrings = {
   aboutDescription: 'Conozca la misión de Animal Status Report de conectar las noticias diarias de conservación con una enciclopedia mundial de vida silvestre accesible y alineada con la UICN.',
   aboutEyebrow: 'Acerca de nosotros',
   aboutHeading: 'Nuestra misión',
-  aboutLead: 'Hacer que la ciencia de la conservación y la historia natural fiables sean serenas, accesibles y profundamente interconectadas.',
+  aboutLead: 'Hacer que las noticias y la información sobre la vida silvestre sean fáciles de acceder. Contribuir a la ciencia y la conservación.',
   aboutArtworkAlt: 'Ilustración de Animal Status Report: un globo dorado con continentes dentro de una corona de laurel, con un elefante africano, un guacamayo azul y amarillo, un leopardo de las nieves y una tortuga marina.',
   aboutWhyTitle: 'Por qué existe Animal Status Report',
   aboutWhyP1: 'Las noticias sobre el mundo natural suelen estar fragmentadas: alertas breves sobre una amenaza de caza furtiva, un hito de restauración de hábitat o una evaluación actualizada de la Lista Roja, separadas del conocimiento ecológico que da sentido a esos acontecimientos.',
