@@ -76,7 +76,7 @@ export const es: UiStrings = {
   reportsTitle: 'Informes de estado',
   reportsDescription: 'Noticias de conservación verificadas y actualizaciones sobre el estado de la fauna, cada una vinculada al perfil enciclopédico de su especie y a fuentes primarias.',
   reportsEyebrow: 'Periodismo de conservación',
-  reportsLead: 'Información oportuna y verificada sobre poblaciones de fauna, evaluaciones de la Lista Roja, protección de hábitats y conservación de campo, siempre vinculada a la especie detrás de la historia.',
+  reportsLead: 'Información oportuna y verificada sobre poblaciones de fauna, evaluaciones de la Lista Roja, protección de hábitats y conservación de campo. Con enlaces a la especie detrás de la historia.',
   aboutTitle: 'Acerca de y misión',
   aboutDescription: 'Conozca la misión de Animal Status Report de conectar las noticias diarias de conservación con una enciclopedia mundial de vida silvestre accesible y alineada con la UICN.',
   aboutEyebrow: 'Acerca de nosotros',

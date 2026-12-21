@@ -76,7 +76,7 @@ export const nl: UiStrings = {
   reportsTitle: 'Statusrapporten',
   reportsDescription: 'Gecontroleerd natuurbeschermingsnieuws en updates over de status van wilde dieren, elk gekoppeld aan het encyclopedieprofiel van de soort en aan primaire bronnen.',
   reportsEyebrow: 'Natuurbeschermingsjournalistiek',
-  reportsLead: 'Actuele, geverifieerde berichtgeving over populaties van wilde dieren, beoordelingen van de Rode Lijst, habitatbescherming en veldwerk — altijd gekoppeld aan de soort achter het verhaal.',
+  reportsLead: 'Actuele, geverifieerde berichtgeving over populaties van wilde dieren, beoordelingen van de Rode Lijst, habitatbescherming en veldwerk. Met links naar de soort achter het verhaal.',
   aboutTitle: 'Over ons en missie',
   aboutDescription: 'Lees over de missie van Animal Status Report om dagelijks natuurbeschermingsnieuws te verbinden met een toegankelijke, op de IUCN afgestemde wereldwijde encyclopedie van wilde dieren.',
   aboutEyebrow: 'Over ons',
