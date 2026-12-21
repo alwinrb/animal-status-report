@@ -15,6 +15,7 @@ import {
   stripLangPrefix,
   type Lang,
 } from '../lib/i18n';
+import { serializeJsonLd, trimMetaDescription, type JsonLd } from '../lib/seo';
 
 interface Props {
   title: string;
@@ -24,6 +25,7 @@ interface Props {
   ogType?: 'website' | 'article';
   lang?: Lang;
   showAd?: boolean;
+  jsonLd?: JsonLd | JsonLd[];
 }
 
 const {
@@ -34,6 +36,7 @@ const {
   ogType = 'website',
   lang = getLangFromPath(Astro.url.pathname),
   showAd = false,
+  jsonLd,
 } = Astro.props;
 
 const adsensePublisherReady = hasAdSensePublisherId();
@@ -44,7 +47,9 @@ const siteUrl = 'https://www.animalstatusreport.com';
 const localizedCanonical = localizePath(canonicalPath, lang);
 const canonicalUrl = new URL(localizedCanonical, siteUrl).toString();
 const fullOgImage = new URL(ogImage, siteUrl).toString();
-const fullTitle = title === 'Animal Status Report' ? title : `${title} | Animal Status Report`;
+const metaDescription = trimMetaDescription(description);
+const fullTitle = title.includes('Animal Status Report') ? title : `${title} | Animal Status Report`;
+const jsonLdPayload = jsonLd ? serializeJsonLd(jsonLd) : undefined;
 const currentPath = Astro.url.pathname;
 const barePath = stripLangPrefix(currentPath);
 const pagePath = stripLangPrefix(canonicalPath);
@@ -70,7 +75,10 @@ const alternateLinks = LOCALES.map((code) => ({
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <title>{fullTitle}</title>
-    <meta name="description" content={description} />
+    <meta name="description" content={metaDescription} />
+    {jsonLdPayload && (
+      <script type="application/ld+json" is:inline set:html={jsonLdPayload} />
+    )}
     <link rel="canonical" href={canonicalUrl} />
     {alternateLinks.map((alt) => (
       <link rel="alternate" hreflang={alt.hreflang} href={alt.href} />
@@ -82,7 +90,7 @@ const alternateLinks = LOCALES.map((code) => ({
     <meta property="og:site_name" content="Animal Status Report" />
     <meta property="og:type" content={ogType} />
     <meta property="og:title" content={fullTitle} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={metaDescription} />
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:image" content={fullOgImage} />
     <meta property="og:locale" content={lang === 'en' ? 'en_US' : lang === 'nl' ? 'nl_NL' : lang === 'es' ? 'es_ES' : 'fr_FR'} />
@@ -90,7 +98,7 @@ const alternateLinks = LOCALES.map((code) => ({
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
-    <meta name="twitter:description" content={description} />
+    <meta name="twitter:description" content={metaDescription} />
     <meta name="twitter:image" content={fullOgImage} />
 
     {gaReady && (

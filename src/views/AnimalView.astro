@@ -6,6 +6,7 @@ import IucnBadge from '../components/IucnBadge.astro';
 import { formatDate, trendSymbol } from '../lib/iucn';
 import { t } from '../i18n';
 import { localizePath, type Lang } from '../lib/i18n';
+import { articleJsonLd, breadcrumbJsonLd } from '../lib/seo';
 import type { AnimalCategory } from '../i18n/types';
 
 interface Props {
@@ -23,17 +24,34 @@ const categoryLabel = strings.categories[d.category as AnimalCategory] ?? d.cate
 const related = d.relatedAnimals
   .map((slug) => allAnimals.find((a) => a.data.slug === slug))
   .filter((a): a is NonNullable<typeof a> => Boolean(a));
+const animalPath = `/animals/${d.slug}/`;
+const animalDescription = lang === 'en'
+  ? `${d.name} IUCN Red List status (${d.iucnStatus}), habitat, ecology, threats, and conservation profile.`
+  : `${d.name} — ${strings.conservationStatus} (${d.iucnStatus}).`;
 ---
 
 <BaseLayout
   title={`${d.name} (${d.scientificName})`}
-  description={lang === 'en'
-    ? `${d.name} IUCN Red List status (${d.iucnStatus}), habitat, ecology, threats, and conservation profile.`
-    : `${d.name} — ${strings.conservationStatus} (${d.iucnStatus}).`}
-  canonicalPath={localizePath(`/animals/${d.slug}/`, lang)}
+  description={animalDescription}
+  canonicalPath={localizePath(animalPath, lang)}
   ogImage={d.heroPhoto.src}
   ogType="article"
   lang={lang}
+  jsonLd={[
+    articleJsonLd({
+      lang,
+      headline: d.name,
+      description: d.oneLiner || animalDescription,
+      dateModified: d.lastUpdated,
+      image: d.heroPhoto.src,
+      path: animalPath,
+    }),
+    breadcrumbJsonLd([
+      { name: strings.home, path: '/' },
+      { name: strings.encyclopedia, path: '/animals/' },
+      { name: d.name, path: animalPath },
+    ], lang),
+  ]}
   showAd
 >
   <section class="page-banner">

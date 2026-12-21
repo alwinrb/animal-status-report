@@ -27,7 +27,7 @@ export const es: UiStrings = {
   adLabel: 'Anuncio',
   languageSwitcher: 'Idioma',
   currentLanguage: 'Idioma actual',
-  homeTitle: 'Animal Status Report',
+  homeTitle: 'Animal Status Report — Enciclopedia de Vida Silvestre y Noticias de Conservación',
   homeDescription: 'Periodismo diario de conservación vinculado a una enciclopedia de vida silvestre alineada con la UICN. Comprenda el estado de las especies de la Tierra mediante información verificada e historia natural.',
   heroAlt: 'Atardecer dorado sobre el Parque Nacional Amboseli, en Kenia',
   heroEyebrow: 'Inteligencia global sobre vida silvestre y conservación',
