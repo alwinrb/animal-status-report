@@ -5,6 +5,7 @@ import AnimalCard from '../components/AnimalCard.astro';
 import { IUCN_CATEGORIES, getIucnCategory, type IucnCode } from '../lib/iucn';
 import { t } from '../i18n';
 import { localizePath, type Lang } from '../lib/i18n';
+import { breadcrumbJsonLd } from '../lib/seo';
 import type { AnimalCategory } from '../i18n/types';
 
 interface Props {
@@ -28,6 +29,10 @@ const statuses = ([...new Set(animals.map((a) => a.data.iucnCode))] as IucnCode[
   description={strings.encyclopediaDescription}
   canonicalPath={localizePath('/animals/', lang)}
   lang={lang}
+  jsonLd={breadcrumbJsonLd([
+    { name: strings.home, path: '/' },
+    { name: strings.encyclopedia, path: '/animals/' },
+  ], lang)}
   showAd
 >
   <section class="page-banner">

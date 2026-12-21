@@ -6,6 +6,7 @@ import IucnBadge from '../components/IucnBadge.astro';
 import { formatDate } from '../lib/iucn';
 import { interpolate, t } from '../i18n';
 import { localizePath, type Lang } from '../lib/i18n';
+import { breadcrumbJsonLd, newsArticleJsonLd } from '../lib/seo';
 
 interface Props {
   lang: Lang;
@@ -18,15 +19,31 @@ const r = report.data;
 const strings = t(lang);
 const { Content } = await render(report);
 const heroPhoto = r.heroPhoto ?? relatedAnimal?.data.heroPhoto;
+const reportPath = `/reports/${r.slug}/`;
 ---
 
 <BaseLayout
   title={r.title}
   description={r.summary}
-  canonicalPath={localizePath(`/reports/${r.slug}/`, lang)}
+  canonicalPath={localizePath(reportPath, lang)}
   ogImage={heroPhoto?.src}
   ogType="article"
   lang={lang}
+  jsonLd={[
+    newsArticleJsonLd({
+      lang,
+      headline: r.title,
+      description: r.summary,
+      datePublished: r.date,
+      image: heroPhoto?.src,
+      path: reportPath,
+    }),
+    breadcrumbJsonLd([
+      { name: strings.home, path: '/' },
+      { name: strings.reports, path: '/reports/' },
+      { name: r.title, path: reportPath },
+    ], lang),
+  ]}
   showAd
 >
   <section class="page-banner">

@@ -27,7 +27,7 @@ export const fr: UiStrings = {
   adLabel: 'Publicité',
   languageSwitcher: 'Langue',
   currentLanguage: 'Langue actuelle',
-  homeTitle: 'Animal Status Report',
+  homeTitle: 'Animal Status Report — Encyclopédie de la Faune et Actualités de la Conservation',
   homeDescription: 'Journalisme quotidien de conservation relié à une encyclopédie de la faune alignée sur l’UICN. Comprenez le statut des espèces de la Terre grâce à des informations vérifiées et à l’histoire naturelle.',
   heroAlt: 'Coucher de soleil doré sur le parc national d’Amboseli, au Kenya',
   heroEyebrow: 'Connaissance mondiale de la faune et de la conservation',

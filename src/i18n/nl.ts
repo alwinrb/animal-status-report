@@ -27,7 +27,7 @@ export const nl: UiStrings = {
   adLabel: 'Advertentie',
   languageSwitcher: 'Taal',
   currentLanguage: 'Huidige taal',
-  homeTitle: 'Animal Status Report',
+  homeTitle: 'Animal Status Report — Dierenencyclopedie & Natuurbeschermingsnieuws',
   homeDescription: 'Dagelijkse natuurbeschermingsjournalistiek, gekoppeld aan een op de IUCN afgestemde encyclopedie van wilde dieren. Begrijp de status van de soorten op aarde via geverifieerde berichtgeving en natuurlijke historie.',
   heroAlt: 'Gouden zonsondergang over Amboseli National Park in Kenia',
   heroEyebrow: 'Wereldwijde kennis over wilde dieren en natuurbescherming',

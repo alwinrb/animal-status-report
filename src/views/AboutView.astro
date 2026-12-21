@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { t } from '../i18n';
 import { localizePath, type Lang } from '../lib/i18n';
+import { breadcrumbJsonLd } from '../lib/seo';
 
 interface Props {
   lang: Lang;
@@ -16,6 +17,10 @@ const strings = t(lang);
   description={strings.aboutDescription}
   canonicalPath={localizePath('/about/', lang)}
   lang={lang}
+  jsonLd={breadcrumbJsonLd([
+    { name: strings.home, path: '/' },
+    { name: strings.aboutTitle, path: '/about/' },
+  ], lang)}
 >
   <section class="page-banner">
     <div class="container">

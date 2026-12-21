@@ -27,7 +27,7 @@ export const en: UiStrings = {
   adLabel: 'Advertisement',
   languageSwitcher: 'Language',
   currentLanguage: 'Current language',
-  homeTitle: 'Animal Status Report',
+  homeTitle: 'Animal Status Report — Wildlife Encyclopedia & Conservation News',
   homeDescription: 'Daily conservation journalism linked to an IUCN-aligned wildlife encyclopedia. Understand the status of Earth\'s species through verified reporting and natural history.',
   heroAlt: 'Golden sunset across Amboseli National Park in Kenya',
   heroEyebrow: 'Global Wildlife Intelligence & Conservation',
