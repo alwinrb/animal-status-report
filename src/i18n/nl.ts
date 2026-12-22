@@ -41,7 +41,7 @@ export const nl: UiStrings = {
   latestLead: 'Geverifieerde berichten over herstel van wilde dieren, habitatbescherming en updates van de Rode Lijst — elk rechtstreeks gekoppeld aan de soort achter het verhaal.',
   allReports: 'Alle statusrapporten',
   featuredEyebrow: 'Encyclopedie van wilde dieren',
-  featuredTitle: 'Uitgelichte soortprofielen',
+  featuredTitle: 'Uitgelichte soorten',
   featuredLead: 'Verken op de IUCN afgestemde soortdossiers over ecologie, verspreiding, bedreigingen en lopende beschermingsinspanningen op land, in zoet water en in de oceaan.',
   browseSpecies: 'Bekijk alle soorten',
   purposeEyebrow: 'Ons doel',

@@ -41,7 +41,7 @@ export const en: UiStrings = {
   latestLead: 'Verified dispatches on wildlife recoveries, habitat protection, and Red List updates — each linked directly to the species behind the story.',
   allReports: 'All Status Reports',
   featuredEyebrow: 'Wildlife Encyclopedia',
-  featuredTitle: 'Featured Species Profiles',
+  featuredTitle: 'Featured Species',
   featuredLead: 'Explore IUCN-aligned species dossiers covering ecology, distribution, threats, and active conservation efforts across land, freshwater, and ocean.',
   browseSpecies: 'Browse All Species',
   purposeEyebrow: 'Our Purpose',

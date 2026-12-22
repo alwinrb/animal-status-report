@@ -4,8 +4,16 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import AnimalCard from '../components/AnimalCard.astro';
 import ReportCard from '../components/ReportCard.astro';
 import { t } from '../i18n';
+import type { AnimalCategory } from '../i18n/types';
+import {
+  FEATURED_HOME_COUNT,
+  selectDailyFeatured,
+  serializeFeaturedJson,
+} from '../lib/featured';
 import { localizePath, type Lang } from '../lib/i18n';
+import { getIucnCategory, trendSymbol } from '../lib/iucn';
 import { homepageJsonLd } from '../lib/seo';
+import featuredRotationScript from '../scripts/featured-rotation.inline.js?raw';
 
 interface Props {
   lang: Lang;
@@ -23,7 +31,37 @@ const latestReports = (await getCollection('reports', ({ data }) => data.lang ==
   .sort((a, b) => b.data.date.localeCompare(a.data.date))
   .slice(0, 2);
 
-const featuredAnimals = allAnimals.filter((a) => a.data.featured);
+const featuredPool = [...allAnimals].sort((a, b) =>
+  a.data.slug < b.data.slug ? -1 : a.data.slug > b.data.slug ? 1 : 0,
+);
+const featuredAnimals = selectDailyFeatured(
+  featuredPool.map((animal) => ({ slug: animal.data.slug, animal })),
+  new Date(),
+  FEATURED_HOME_COUNT,
+).map((entry) => entry.animal);
+
+const featuredSpeciesPool = featuredPool.map((animal) => {
+  const d = animal.data;
+  const iucn = getIucnCategory(d.iucnCode, lang);
+  return {
+    slug: d.slug,
+    href: localizePath(`/animals/${d.slug}/`, lang),
+    name: d.name,
+    scientificName: d.scientificName,
+    oneLiner: d.oneLiner,
+    category: strings.categories[d.category as AnimalCategory] ?? d.category,
+    region: d.region,
+    trend: trendSymbol(d.populationTrend, lang),
+    photoSrc: d.heroPhoto.src,
+    photoAlt: d.heroPhoto.alt,
+    iucnCode: d.iucnCode,
+    iucnName: iucn.name,
+    iucnTitle: `${strings.iucnRedList}: ${iucn.name} (${iucn.code})`,
+    iucnBg: iucn.bg,
+    iucnColor: iucn.color,
+    iucnBorder: iucn.border,
+  };
+});
 ---
 
 <BaseLayout
@@ -90,11 +128,13 @@ const featuredAnimals = allAnimals.filter((a) => a.data.featured);
         </div>
         <a href={localizePath('/animals/', lang)} class="btn btn-outline-dark">{strings.browseSpecies} &rarr;</a>
       </div>
-      <div class="card-grid-3">
+      <div class="card-grid-3" id="featured-species-grid">
         {featuredAnimals.map((animal) => (
           <AnimalCard animal={animal} lang={lang} />
         ))}
       </div>
+      <script type="application/json" id="featured-species-pool" is:inline set:html={serializeFeaturedJson(featuredSpeciesPool)} />
+      <script is:inline set:html={featuredRotationScript} />
     </div>
   </section>
 

@@ -41,7 +41,7 @@ export const es: UiStrings = {
   latestLead: 'Despachos verificados sobre recuperaciones de fauna, protección de hábitats y actualizaciones de la Lista Roja, cada uno vinculado directamente a la especie detrás de la historia.',
   allReports: 'Todos los informes de estado',
   featuredEyebrow: 'Enciclopedia de vida silvestre',
-  featuredTitle: 'Perfiles de especies destacadas',
+  featuredTitle: 'Especies destacadas',
   featuredLead: 'Explore dosieres de especies alineados con la UICN sobre ecología, distribución, amenazas y esfuerzos de conservación activos en tierra, agua dulce y océano.',
   browseSpecies: 'Ver todas las especies',
   purposeEyebrow: 'Nuestro propósito',
