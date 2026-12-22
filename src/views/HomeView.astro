@@ -5,6 +5,7 @@ import AnimalCard from '../components/AnimalCard.astro';
 import ReportCard from '../components/ReportCard.astro';
 import { t } from '../i18n';
 import type { AnimalCategory } from '../i18n/types';
+import { CATEGORY_SLUGS } from '../lib/encyclopedia';
 import {
   FEATURED_HOME_COUNT,
   selectDailyFeatured,
@@ -34,7 +35,11 @@ const featuredPool = [...allAnimals].sort((a, b) =>
   a.data.slug < b.data.slug ? -1 : a.data.slug > b.data.slug ? 1 : 0,
 );
 const featuredAnimals = selectDailyFeatured(
-  featuredPool.map((animal) => ({ slug: animal.data.slug, animal })),
+  featuredPool.map((animal) => ({
+    slug: animal.data.slug,
+    category: CATEGORY_SLUGS[animal.data.category as AnimalCategory],
+    animal,
+  })),
   new Date(),
   FEATURED_HOME_COUNT,
 ).map((entry) => entry.animal);
@@ -44,6 +49,7 @@ const featuredSpeciesPool = featuredPool.map((animal) => {
   const iucn = getIucnCategory(d.iucnCode, lang);
   return {
     slug: d.slug,
+    categorySlug: CATEGORY_SLUGS[d.category as AnimalCategory],
     href: localizePath(`/animals/${d.slug}/`, lang),
     name: d.name,
     scientificName: d.scientificName,

@@ -55,7 +55,7 @@ export const fr: UiStrings = {
   pillarSourceTitle: 'Des sources d’abord',
   pillarSourceText: 'Aucun chiffre inventé ni affirmation non vérifiée. Chaque rapport de statut et profil d’espèce indique les sources primaires de ses faits.',
   pillarGlobalTitle: 'Conçu pour grandir dans le monde',
-  pillarGlobalText: 'L’encyclopédie est disponible en anglais, néerlandais, espagnol et français, afin que les connaissances sur la conservation atteignent un public plus large.',
+  pillarGlobalText: 'Publié en anglais, néerlandais, espagnol et français, avec l’aide de Grok pour maintenir en continu à jour les fiches d’espèces, les effectifs de population et l’actualité de la conservation à partir de sources primaires.',
   encyclopediaTitle: 'Encyclopédie de la faune',
   encyclopediaDescription: 'Recherchez dans l’encyclopédie alignée sur l’UICN ou parcourez-la par catégorie animale, puis ouvrez des profils vérifiés de mammifères, d’oiseaux, de reptiles, d’amphibiens, de vie marine et d’invertébrés.',
   encyclopediaEyebrow: 'Encyclopédie',
