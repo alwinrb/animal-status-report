@@ -7,6 +7,7 @@ import { interpolate, t } from '../i18n';
 import { localizePath, type Lang } from '../lib/i18n';
 import { breadcrumbJsonLd } from '../lib/seo';
 import { paginateList, REPORTS_PAGE_SIZE, reportsPath } from '../lib/pagination';
+import { getReportsForLang } from '../lib/reports';
 
 interface Props {
   lang: Lang;
@@ -16,8 +17,7 @@ interface Props {
 const { lang, page = 1 } = Astro.props;
 const strings = t(lang);
 
-const reports = (await getCollection('reports', ({ data }) => data.lang === lang))
-  .sort((a, b) => b.data.date.localeCompare(a.data.date) || a.data.title.localeCompare(b.data.title, lang));
+const reports = await getReportsForLang(lang);
 
 const animals = await getCollection('animals', ({ data }) => data.lang === lang);
 const animalBySlug = new Map(animals.map((a) => [a.data.slug, a]));

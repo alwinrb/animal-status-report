@@ -12,6 +12,7 @@ import {
 } from '../lib/featured';
 import { localizePath, type Lang } from '../lib/i18n';
 import { getIucnCategory, trendSymbol } from '../lib/iucn';
+import { getReportsForLang, HOME_REPORT_COUNT } from '../lib/reports';
 import { homepageJsonLd } from '../lib/seo';
 import featuredRotationScript from '../scripts/featured-rotation.inline.js?raw';
 
@@ -27,9 +28,7 @@ const allAnimals = (await getCollection('animals', ({ data }) => data.lang === l
 
 const animalBySlug = new Map(allAnimals.map((a) => [a.data.slug, a]));
 
-const latestReports = (await getCollection('reports', ({ data }) => data.lang === lang))
-  .sort((a, b) => b.data.date.localeCompare(a.data.date))
-  .slice(0, 2);
+const latestReports = (await getReportsForLang(lang)).slice(0, HOME_REPORT_COUNT);
 
 const featuredPool = [...allAnimals].sort((a, b) =>
   a.data.slug < b.data.slug ? -1 : a.data.slug > b.data.slug ? 1 : 0,
