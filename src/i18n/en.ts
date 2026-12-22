@@ -55,7 +55,7 @@ export const en: UiStrings = {
   pillarSourceTitle: 'Source-First Reporting',
   pillarSourceText: 'No invented figures or unverified claims. Every Status Report and species profile lists the primary sources behind its facts.',
   pillarGlobalTitle: 'Built to Grow Globally',
-  pillarGlobalText: 'Published in English, Dutch, Spanish, and French, with Grok helping keep species profiles, population figures, and conservation news continuously updated from primary sources.',
+  pillarGlobalText: 'Published in 4 languages. Grok helps us keep up with species population numbers and conservation news, continuously updating them from primary sources.',
   encyclopediaTitle: 'Wildlife Encyclopedia',
   encyclopediaDescription: 'Search the IUCN-aligned wildlife encyclopedia or browse by animal category, then open verified species profiles for mammals, birds, reptiles, amphibians, marine life, and invertebrates.',
   encyclopediaEyebrow: 'Encyclopedia',
