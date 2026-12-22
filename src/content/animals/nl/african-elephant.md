@@ -13,8 +13,8 @@ iucnCriteria: A2bd
 iucnAssessmentYear: 2020
 iucnPublishedYear: 2022
 populationTrend: Decreasing
-populationEstimate: "~415.000 (beide Afrikaanse soorten samen; savannepopulatie neemt af)"
-statusNote: "In 2021 splitste de IUCN Afrikaanse olifanten formeel in twee afzonderlijke soorten: de Afrikaanse savanneolifant (Loxodonta africana), opgenomen als Bedreigd (EN), en de Afrikaanse bosolifant (Loxodonta cyclotis), opgenomen als Ernstig bedreigd (CR, meest recent beoordeeld in 2026)."
+populationEstimate: "~415.000 (oudere gecombineerde schatting uit 2016 voor beide Afrikaanse soorten; savannepopulatie neemt af); het IUCN African Forest Elephant Status Report 2024 schatte 135.690 bosolifanten, plus 7.728–10.990 op basis van voorzichtige schattingen"
+statusNote: "In 2021 splitste de IUCN Afrikaanse olifanten formeel in twee afzonderlijke soorten: de Afrikaanse savanneolifant (Loxodonta africana), opgenomen als Bedreigd (EN), en de Afrikaanse bosolifant (Loxodonta cyclotis), opgenomen als Ernstig bedreigd (CR, meest recent beoordeeld in 2026). Het African Forest Elephant Status Report 2024, uitgebracht op 27 november 2025, schatte 135.690 bosolifanten, met nog eens 7.728–10.990 op basis van voorzichtige schattingen. Dat is een opwaartse bijstelling van 16% ten opzichte van de cijfers van 2016, vooral door DNA-gebaseerde telmethoden en niet door populatiegroei. L. cyclotis blijft Ernstig bedreigd."
 oneLiner: "Het grootste landzoogdier op aarde en een sleutelsoort die als ecosysteemingenieur savannes, bossen en waterpoelen in Afrika ten zuiden van de Sahara vormgeeft."
 quickFacts:
   - label: Wetenschappelijke naam
@@ -71,7 +71,13 @@ sources:
   - title: "African elephant species now Endangered and Critically Endangered"
     url: https://iucn.org/news/species/202103/african-elephant-species-now-endangered-and-critically-endangered-iucn-red-list
     publisher: IUCN
-lastUpdated: "2026-12-20"
+  - title: "DNA methods help uncover further African Forest Elephants – but species remains critically endangered"
+    url: https://iucn.org/press-release/202511/dna-methods-help-uncover-further-african-forest-elephants-species-remains
+    publisher: IUCN (27 November 2025)
+  - title: "African Forest Elephant (Loxodonta cyclotis) Status Report 2024"
+    url: https://iucn.org/resources/publication/african-forest-elephant-loxodonta-cyclotis-status-report-2024
+    publisher: IUCN SSC African Elephant Specialist Group
+lastUpdated: "2026-12-22"
 featured: true
 ---
 

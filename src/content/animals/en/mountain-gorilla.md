@@ -13,8 +13,8 @@ iucnCriteria: B1ab(iii)
 iucnAssessmentYear: 2018
 iucnPublishedYear: 2020
 populationTrend: Increasing
-populationEstimate: "About 600 mature individuals; at least 1,004 individuals in the surveys used for the assessment"
-statusNote: "Endangered (B1ab(iii)) on the IUCN Red List, assessed 31 July 2018 and published in 2020 as an amended version of the 2018 assessment, with an increasing trend and about 600 mature individuals. The subspecies lives in only two locations: the Virunga Massif and Bwindi-Sarambwe. A 2026 IUCN Green Status assessment classified mountain gorillas as Largely Depleted, with a Species Recovery Score of 25%."
+populationEstimate: "About 600 mature individuals and at least 1,004 individuals in the surveys used for the 2018 IUCN assessment; a later official transboundary total was 1,063 individuals (459 from the 2018 Bwindi-Sarambwe census and 604 from the 2015–2016 Virunga census)"
+statusNote: "Endangered (B1ab(iii)) on the IUCN Red List, assessed 31 July 2018 and published in 2020 as an amended version of the 2018 assessment, with an increasing trend and about 600 mature individuals. The subspecies lives in only two locations: the Virunga Massif and Bwindi-Sarambwe. A 2026 IUCN Green Status assessment classified mountain gorillas as Largely Depleted, with a Species Recovery Score of 25%. Combining the 2018 Bwindi-Sarambwe census (459 individuals) with the 2015–2016 Virunga census (604) gave an official global total of 1,063. GVTC and IGCP launched a new Bwindi-Sarambwe census on 6 May 2025."
 oneLiner: "The high-forest gorilla of the Virunga volcanoes and Bwindi, Endangered but increasing after decades of protection, still vulnerable because its entire range is tiny."
 quickFacts:
   - label: Scientific Name
@@ -63,6 +63,9 @@ sources:
   - title: "Gorilla beringei ssp. beringei (Mountain Gorilla) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/39999/176396749
     publisher: IUCN Red List of Threatened Species (Hickey et al., 2020 amended assessment)
+  - title: "Landmark census of great apes in Bwindi, Uganda launched"
+    url: https://igcp.org/content/uploads/2025/05/Bwindi-Sarambwe-Census-2025_PressRelease.pdf
+    publisher: Greater Virunga Transboundary Collaboration / IGCP (6 May 2025)
 lastUpdated: "2026-12-22"
 featured: false
 ---

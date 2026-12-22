@@ -14,7 +14,7 @@ iucnAssessmentYear: 2017
 iucnPublishedYear: 2019
 populationTrend: Increasing
 populationEstimate: "300–900 individuos maduros (mejor estimación unos 650)"
-statusNote: "En peligro crítico (A2bce) en la Lista Roja de la UICN, evaluado el 30 de diciembre de 2017 y publicado en 2019, con una versión de erratas el mismo año. Los muestreos de 2010–2017 estimaron unos 650 adultos maduros (rango 300–900). La tendencia poblacional es en aumento, ayudada por la protección de nidos y las sueltas, pero la especie sigue gravemente fragmentada. El Santuario Nacional del Chambal alberga alrededor del 77% de los adultos maduros. Una evaluación del Estado Verde de 2025 puntuó la recuperación en un 19% (críticamente mermada)."
+statusNote: "En peligro crítico (A2bce) en la Lista Roja de la UICN, evaluado el 30 de diciembre de 2017 y publicado en 2019, con una versión de erratas el mismo año. Los muestreos de 2010–2017 estimaron unos 650 adultos maduros (rango 300–900). La tendencia poblacional es en aumento, ayudada por la protección de nidos y las sueltas, pero la especie sigue gravemente fragmentada. El Santuario Nacional del Chambal alberga alrededor del 77% de los adultos maduros. La UICN publicó en 2025 la primera evaluación de Estado Verde para Gavialis gangeticus (e.T8966A896620262, Ajji et al. 2025), con una puntuación de recuperación del 19% (críticamente mermada)."
 oneLiner: "Un cocodriliano comedor de peces con un hocico fino como una aguja, En peligro crítico después de que presas fluviales, redes de pesca y extracción de arena borraran la mayor parte de su área."
 quickFacts:
   - label: Nombre científico
@@ -65,7 +65,7 @@ sources:
   - title: "Gavialis gangeticus (Gharial) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/8966/149227430
     publisher: IUCN Red List of Threatened Species (Lang, Chowfin & Ross, 2019)
-lastUpdated: "2026-12-20"
+lastUpdated: "2026-12-22"
 featured: false
 ---
 

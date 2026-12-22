@@ -13,7 +13,7 @@ iucnCriteria: D1
 iucnAssessmentYear: 2023
 iucnPublishedYear: 2024
 populationTrend: Increasing
-populationEstimate: "648 mature individuals in 2022"
+populationEstimate: "648 mature individuals in 2022 (2024 IUCN assessment); 2,663 individuals of all ages (1,711 adults/subadults and 952 cubs) recorded in the 2025 census"
 statusNote: "Downlisted from Endangered to Vulnerable (D1) in the 2024 IUCN Red List update, assessed 31 October 2023, with an increasing trend. The assessment counted 648 mature individuals in 2022, up from 84 mature individuals in 2005. Spain’s coordinated census later recorded 2,663 lynx of all ages in 2025, a minimum count that includes cubs. The species remains Vulnerable, and rabbit disease, road deaths, and habitat fragmentation are still serious risks."
 oneLiner: "The world’s most recovery-dependent wild cat, brought back from the edge of extinction in Spain and Portugal by rabbit recovery, breeding, and reintroduction."
 quickFacts:
@@ -71,7 +71,7 @@ sources:
   - title: "The Iberian lynx population reached 2,663 specimens in 2025"
     url: https://fundacion-biodiversidad.es/en/notas_de_prensa_mite/the-iberian-lynx-population-reached-2663-specimens-in-2025/
     publisher: Fundación Biodiversidad / MITECO (5 June 2026)
-lastUpdated: "2026-12-20"
+lastUpdated: "2026-12-22"
 featured: false
 ---
 

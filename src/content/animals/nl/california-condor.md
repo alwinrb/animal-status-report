@@ -13,8 +13,8 @@ iucnCriteria: C2a(i); D
 iucnAssessmentYear: 2020
 iucnPublishedYear: 2020
 populationTrend: Increasing
-populationEstimate: 93 volwassen dieren in maart 2020 volgens de IUCN-beoordeling; de bredere wilde en gevangen populatie is groter en blijft afhankelijk van vrijlatingen
-statusNote: Ernstig bedreigd (C2a(i); D) op de IUCN Rode Lijst, beoordeeld op 28 augustus 2020 en gepubliceerd in 2020, met een toenemende trend. De beoordeling telde 93 volwassen dieren in het wild volgens de IUCN-definitie. De soort blijft afhankelijk van intensief beheer, waaronder fok in gevangenschap en vrijlatingen. Een Green Status-beoordeling uit 2024 scoorde het herstel op 20% (ernstig uitgeput).
+populationEstimate: "93 volwassen dieren in maart 2020 volgens de IUCN-beoordeling; USFWS telde op 31 december 2025 wereldwijd 607 condors (392 wild: 216 Californië, 98 Arizona/Utah, 53 Baja California, 25 Pacific Northwest; 215 in gevangenschap), tegenover 570 in totaal en 373 wilde vogels in 2024"
+statusNote: "Ernstig bedreigd (C2a(i); D) op de IUCN Rode Lijst, beoordeeld op 28 augustus 2020 en gepubliceerd in 2020, met een toenemende trend. De beoordeling telde 93 volwassen dieren in het wild volgens de IUCN-definitie. De soort blijft afhankelijk van intensief beheer, waaronder fok in gevangenschap en vrijlatingen. Een Green Status-beoordeling uit 2024 scoorde het herstel op 20% (ernstig uitgeput). De Annual Population Status 2025 van de U.S. Fish and Wildlife Service, gepubliceerd op 25 februari 2026, telde op 31 december 2025 wereldwijd 607 condors, waarvan 392 wilde vogels en 215 in gevangenschap."
 oneLiner: De grootste vliegende vogel van Noord-Amerika, Ernstig bedreigd na een ineenstorting waardoor in 1987 geen wilde vogels meer over waren, en nog steeds afhankelijk van intensief herstelwerk.
 quickFacts:
 - label: Wetenschappelijke naam
@@ -68,7 +68,10 @@ sources:
 - title: California Condor (Gymnogyps californianus)
   url: https://www.fws.gov/species/california-condor-gymnogyps-californianus
   publisher: U.S. Fish & Wildlife Service
-lastUpdated: '2026-12-21'
+- title: 2025 California Condor Population Status Report
+  url: https://www.fws.gov/media/2025-california-condor-population-status-report
+  publisher: U.S. Fish & Wildlife Service (25 February 2026)
+lastUpdated: "2026-12-22"
 featured: false
 ---
 

@@ -13,7 +13,7 @@ iucnCriteria: D1
 iucnAssessmentYear: 2023
 iucnPublishedYear: 2024
 populationTrend: Increasing
-populationEstimate: "648 volwassen dieren in 2022"
+populationEstimate: "648 volwassen dieren in 2022 (IUCN-beoordeling 2024); 2.663 dieren van alle leeftijden (1.711 volwassen/subadulte dieren en 952 welpen) geregistreerd in de telling van 2025"
 statusNote: "In de IUCN Rode Lijst-update van 2024 verschoven van Bedreigd naar Kwetsbaar (D1), beoordeeld op 31 oktober 2023, met een toenemende trend. De beoordeling telde 648 volwassen dieren in 2022, tegenover 84 volwassen dieren in 2005. De gecoördineerde Spaanse telling registreerde later 2.663 lynxen van alle leeftijden in 2025, een minimumtelling inclusief welpen. De soort blijft Kwetsbaar, en konijnenziekte, verkeersdoden en habitatversnippering blijven ernstige risico’s."
 oneLiner: "De wilde kat die het sterkst van herstel afhangt, teruggebracht van de rand van uitsterven in Spanje en Portugal door konijnenherstel, fok en herintroductie."
 quickFacts:
@@ -71,7 +71,7 @@ sources:
   - title: "The Iberian lynx population reached 2,663 specimens in 2025"
     url: https://fundacion-biodiversidad.es/en/notas_de_prensa_mite/the-iberian-lynx-population-reached-2663-specimens-in-2025/
     publisher: Fundación Biodiversidad / MITECO (5 June 2026)
-lastUpdated: "2026-12-20"
+lastUpdated: "2026-12-22"
 featured: false
 ---
 

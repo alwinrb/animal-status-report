@@ -13,7 +13,7 @@ iucnCriteria: D1
 iucnAssessmentYear: 2023
 iucnPublishedYear: 2024
 populationTrend: Increasing
-populationEstimate: "648 individus matures en 2022"
+populationEstimate: "648 individus matures en 2022 (évaluation UICN de 2024) ; 2 663 individus de tous âges (1 711 adultes/subadultes et 952 petits) enregistrés lors du recensement de 2025"
 statusNote: "Passé d’En danger à Vulnérable (D1) dans la mise à jour de la Liste rouge de l’UICN de 2024, évalué le 31 octobre 2023, avec une tendance en augmentation. L’évaluation a compté 648 individus matures en 2022, contre 84 individus matures en 2005. Le recensement coordonné de l’Espagne a ensuite enregistré 2 663 lynx de tous âges en 2025, un dénombrement minimal qui inclut les petits. L’espèce reste Vulnérable, et la maladie du lapin, les collisions routières et la fragmentation de l’habitat restent des risques graves."
 oneLiner: "Le félin sauvage le plus dépendant du rétablissement, ramené du bord de l’extinction en Espagne et au Portugal grâce au retour du lapin, à l’élevage et à la réintroduction."
 quickFacts:
@@ -71,7 +71,7 @@ sources:
   - title: "The Iberian lynx population reached 2,663 specimens in 2025"
     url: https://fundacion-biodiversidad.es/en/notas_de_prensa_mite/the-iberian-lynx-population-reached-2663-specimens-in-2025/
     publisher: Fundación Biodiversidad / MITECO (5 June 2026)
-lastUpdated: "2026-12-20"
+lastUpdated: "2026-12-22"
 featured: false
 ---
 

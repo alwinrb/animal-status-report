@@ -14,7 +14,7 @@ iucnAssessmentYear: 2017
 iucnPublishedYear: 2019
 populationTrend: Increasing
 populationEstimate: "300–900 individus matures (meilleure estimation environ 650)"
-statusNote: "En danger critique (A2bce) sur la Liste rouge de l’UICN, évalué le 30 décembre 2017 et publié en 2019, avec une version d’errata la même année. Les inventaires de 2010–2017 ont estimé environ 650 adultes matures (fourchette 300–900). La tendance démographique est en augmentation, aidée par la protection des nids et les lâchers, mais l’espèce reste fortement fragmentée. Le sanctuaire national du Chambal abrite environ 77 % des adultes matures. Une évaluation du Statut vert de 2025 a noté le rétablissement à 19 % (critiquement appauvri)."
+statusNote: "En danger critique (A2bce) sur la Liste rouge de l’UICN, évalué le 30 décembre 2017 et publié en 2019, avec une version d’errata la même année. Les inventaires de 2010–2017 ont estimé environ 650 adultes matures (fourchette 300–900). La tendance démographique est en augmentation, aidée par la protection des nids et les lâchers, mais l’espèce reste fortement fragmentée. Le sanctuaire national du Chambal abrite environ 77 % des adultes matures. L’UICN a publié en 2025 la première évaluation du Statut vert pour Gavialis gangeticus (e.T8966A896620262, Ajji et al. 2025), avec un score de rétablissement de 19 % (critiquement appauvri)."
 oneLiner: "Un crocodilien piscivore au museau fin comme une aiguille, En danger critique après que barrages, filets de pêche et extraction de sable ont effacé la plus grande partie de son aire."
 quickFacts:
   - label: Nom scientifique
@@ -65,7 +65,7 @@ sources:
   - title: "Gavialis gangeticus (Gharial) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/8966/149227430
     publisher: IUCN Red List of Threatened Species (Lang, Chowfin & Ross, 2019)
-lastUpdated: "2026-12-20"
+lastUpdated: "2026-12-22"
 featured: false
 ---
 

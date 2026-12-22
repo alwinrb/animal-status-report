@@ -13,8 +13,8 @@ iucnCriteria: A2bd
 iucnAssessmentYear: 2020
 iucnPublishedYear: 2022
 populationTrend: Decreasing
-populationEstimate: "~415,000 (both African species combined; savanna population declining)"
-statusNote: "In 2021, the IUCN formally split African elephants into two separate species: the African savanna elephant (Loxodonta africana), listed as Endangered (EN), and the African forest elephant (Loxodonta cyclotis), listed as Critically Endangered (CR, most recently assessed in 2026)."
+populationEstimate: "~415,000 (older 2016 combined estimate for both African species; savanna population declining); the IUCN African Forest Elephant Status Report 2024 estimated 135,690 forest elephants, plus 7,728–10,990 from tentative guesses"
+statusNote: "In 2021, the IUCN formally split African elephants into two separate species: the African savanna elephant (Loxodonta africana), listed as Endangered (EN), and the African forest elephant (Loxodonta cyclotis), listed as Critically Endangered (CR, most recently assessed in 2026). The African Forest Elephant Status Report 2024, released on 27 November 2025, estimated 135,690 forest elephants, with an additional 7,728–10,990 based on tentative guesses. That is a 16% upward revision over 2016 figures, attributed mainly to DNA-based survey methods rather than population growth. L. cyclotis remains Critically Endangered."
 oneLiner: "Earth's largest land mammal and a keystone ecosystem engineer whose migrations sculpt savannas, woodlands, and waterholes across sub-Saharan Africa."
 quickFacts:
   - label: Scientific Name
@@ -71,7 +71,13 @@ sources:
   - title: "African elephant species now Endangered and Critically Endangered"
     url: https://iucn.org/news/species/202103/african-elephant-species-now-endangered-and-critically-endangered-iucn-red-list
     publisher: IUCN
-lastUpdated: "2026-12-20"
+  - title: "DNA methods help uncover further African Forest Elephants – but species remains critically endangered"
+    url: https://iucn.org/press-release/202511/dna-methods-help-uncover-further-african-forest-elephants-species-remains
+    publisher: IUCN (27 November 2025)
+  - title: "African Forest Elephant (Loxodonta cyclotis) Status Report 2024"
+    url: https://iucn.org/resources/publication/african-forest-elephant-loxodonta-cyclotis-status-report-2024
+    publisher: IUCN SSC African Elephant Specialist Group
+lastUpdated: "2026-12-22"
 featured: true
 ---
 
