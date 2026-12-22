@@ -14,8 +14,8 @@ iucnCriteria: A4bde
 iucnAssessmentYear: 2023
 iucnPublishedYear: 2023
 populationTrend: Increasing
-populationEstimate: "922 600–988 500 individus matures"
-statusNote: "Quasi menacé (A4bde) sur la Liste rouge de l’UICN, évaluée le 28 avril 2023 et publiée en 2023, avec une tendance à la hausse et 922 600–988 500 individus matures. Les effectifs au Kazakhstan, qui abrite plus de 98 % de la population mondiale, se sont fortement rétablis après 2015. L’espèce reste Quasi menacé parce que la maladie, les hivers rigoureux et le braconnage pourraient encore provoquer un déclin rapide. Une évaluation du Statut vert de 2024 a noté le rétablissement à 48 % et classé le saïga comme largement appauvri."
+populationEstimate: "922 600–988 500 individus matures dans l’évaluation UICN de 2023 ; environ 4 689 000 saïgas de tous âges dénombrés lors du recensement aérien d’avril 2026 au Kazakhstan"
+statusNote: "Quasi menacé (A4bde) sur la Liste rouge de l’UICN, évaluée le 28 avril 2023 et publiée en 2023, avec une tendance à la hausse et 922 600–988 500 individus matures. Les effectifs au Kazakhstan, qui abrite plus de 98 % de la population mondiale, se sont fortement rétablis après 2015. L’espèce reste Quasi menacé parce que la maladie, les hivers rigoureux et le braconnage pourraient encore provoquer un déclin rapide. Une évaluation du Statut vert de 2024 a noté le rétablissement à 48 % et classé le saïga comme largement appauvri. Le recensement aérien d’avril 2026 au Kazakhstan a estimé environ 4 689 000 saïgas de tous âges, soit 17,9 % de plus qu’en 2025, dont environ 2 700 000 dans la population de l’Oural, 1 870 000 à Betpak-Dala et 119 000 à Ustyurt. L’UICN a aussi publié en 2025 une évaluation régionale européenne classant l’espèce Quasi menacé."
 oneLiner: "L’antilope au nez bulbeux de la steppe eurasienne, Quasi menacé après un rétablissement spectaculaire depuis un quasi-effondrement, encore exposée aux épidémies, aux hivers rudes et au braconnage des cornes."
 quickFacts:
   - label: Nom scientifique
@@ -64,6 +64,12 @@ sources:
   - title: "Saiga tatarica (Saiga) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/19832/233712210
     publisher: IUCN Red List of Threatened Species (IUCN SSC Antelope Specialist Group, 2023)
+  - title: "Итоги авиаучета сайгаков в Казахстане: численность приблизилась к 5 миллионам, но рост популяции замедлился"
+    url: https://www.acbk.kz/article/default/view?id=699
+    publisher: Association for the Conservation of Biodiversity of Kazakhstan (17 June 2026)
+  - title: "Saiga tatarica (Europe assessment)"
+    url: https://www.iucnredlist.org/species/19832/233985067
+    publisher: IUCN Red List of Threatened Species (2025)
 lastUpdated: "2026-12-22"
 featured: false
 ---

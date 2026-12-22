@@ -13,8 +13,8 @@ iucnCriteria: B1ab(iii)
 iucnAssessmentYear: 2018
 iucnPublishedYear: 2020
 populationTrend: Increasing
-populationEstimate: "Unos 600 individuos maduros; al menos 1.004 individuos en los censos usados para la evaluación"
-statusNote: "En peligro (B1ab(iii)) en la Lista Roja de la UICN, evaluado el 31 de julio de 2018 y publicado en 2020 como versión enmendada de la evaluación de 2018, con una tendencia en aumento y unos 600 individuos maduros. La subespecie vive en solo dos localidades: el macizo de Virunga y Bwindi-Sarambwe. Una evaluación del Estado Verde de la UICN de 2026 clasificó a los gorilas de montaña como Largely Depleted, con una puntuación de recuperación del 25%."
+populationEstimate: "Unos 600 individuos maduros y al menos 1.004 individuos en los censos usados para la evaluación de la UICN de 2018; un total transfronterizo oficial posterior fue de 1.063 individuos (459 del censo de Bwindi-Sarambwe de 2018 y 604 del censo de Virunga de 2015–2016)"
+statusNote: "En peligro (B1ab(iii)) en la Lista Roja de la UICN, evaluado el 31 de julio de 2018 y publicado en 2020 como versión enmendada de la evaluación de 2018, con una tendencia en aumento y unos 600 individuos maduros. La subespecie vive en solo dos localidades: el macizo de Virunga y Bwindi-Sarambwe. Una evaluación del Estado Verde de la UICN de 2026 clasificó a los gorilas de montaña como Largely Depleted, con una puntuación de recuperación del 25%. La combinación del censo de Bwindi-Sarambwe de 2018 (459 individuos) y el censo de Virunga de 2015–2016 (604) dio un total mundial oficial de 1.063. GVTC e IGCP lanzaron un nuevo censo de Bwindi-Sarambwe el 6 de mayo de 2025."
 oneLiner: "El gorila de bosque alto de los volcanes de Virunga y Bwindi, En peligro pero en aumento tras décadas de protección, aún vulnerable porque toda su área es diminuta."
 quickFacts:
   - label: Nombre científico
@@ -63,6 +63,9 @@ sources:
   - title: "Gorilla beringei ssp. beringei (Mountain Gorilla) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/39999/176396749
     publisher: IUCN Red List of Threatened Species (Hickey et al., 2020 amended assessment)
+  - title: "Landmark census of great apes in Bwindi, Uganda launched"
+    url: https://igcp.org/content/uploads/2025/05/Bwindi-Sarambwe-Census-2025_PressRelease.pdf
+    publisher: Greater Virunga Transboundary Collaboration / IGCP (6 May 2025)
 lastUpdated: "2026-12-22"
 featured: false
 ---

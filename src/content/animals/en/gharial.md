@@ -14,7 +14,7 @@ iucnAssessmentYear: 2017
 iucnPublishedYear: 2019
 populationTrend: Increasing
 populationEstimate: "300–900 mature individuals (best estimate about 650)"
-statusNote: "Critically Endangered (A2bce) on the IUCN Red List, assessed 30 December 2017 and published in 2019, with an errata version the same year. Surveys from 2010–2017 estimated about 650 mature adults (range 300–900). The population trend is Increasing, helped by nest protection and restocking, but the species remains severely fragmented. The National Chambal Sanctuary holds about 77% of mature adults. A 2025 Green Status assessment scored recovery at 19% (Critically Depleted)."
+statusNote: "Critically Endangered (A2bce) on the IUCN Red List, assessed 30 December 2017 and published in 2019, with an errata version the same year. Surveys from 2010–2017 estimated about 650 mature adults (range 300–900). The population trend is Increasing, helped by nest protection and restocking, but the species remains severely fragmented. The National Chambal Sanctuary holds about 77% of mature adults. IUCN published the first Green Status assessment for Gavialis gangeticus in 2025 (e.T8966A896620262, Ajji et al. 2025), scoring recovery at 19% (Critically Depleted)."
 oneLiner: "A fish-eating crocodilian with a needle-thin snout, Critically Endangered after river dams, fishing nets, and sand mining erased most of its range."
 quickFacts:
   - label: Scientific Name
@@ -65,7 +65,7 @@ sources:
   - title: "Gavialis gangeticus (Gharial) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/8966/149227430
     publisher: IUCN Red List of Threatened Species (Lang, Chowfin & Ross, 2019)
-lastUpdated: "2026-12-20"
+lastUpdated: "2026-12-22"
 featured: false
 ---
 

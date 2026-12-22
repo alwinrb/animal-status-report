@@ -13,7 +13,7 @@ iucnCriteria: D1
 iucnAssessmentYear: 2023
 iucnPublishedYear: 2024
 populationTrend: Increasing
-populationEstimate: "648 individuos maduros en 2022"
+populationEstimate: "648 individuos maduros en 2022 (evaluación de la UICN de 2024); 2.663 individuos de todas las edades (1.711 adultos/subadultos y 952 cachorros) registrados en el censo de 2025"
 statusNote: "Pasó de En peligro a Vulnerable (D1) en la actualización de la Lista Roja de la UICN de 2024, evaluado el 31 de octubre de 2023, con tendencia en aumento. La evaluación contó 648 individuos maduros en 2022, frente a 84 individuos maduros en 2005. El censo coordinado de España registró después 2.663 linces de todas las edades en 2025, un recuento mínimo que incluye cachorros. La especie sigue siendo Vulnerable, y la enfermedad de los conejos, los atropellos y la fragmentación del hábitat siguen siendo riesgos graves."
 oneLiner: "El felino silvestre más dependiente de la recuperación, rescatado del borde de la extinción en España y Portugal gracias al retorno del conejo, la cría y la reintroducción."
 quickFacts:
@@ -71,7 +71,7 @@ sources:
   - title: "The Iberian lynx population reached 2,663 specimens in 2025"
     url: https://fundacion-biodiversidad.es/en/notas_de_prensa_mite/the-iberian-lynx-population-reached-2663-specimens-in-2025/
     publisher: Fundación Biodiversidad / MITECO (5 June 2026)
-lastUpdated: "2026-12-20"
+lastUpdated: "2026-12-22"
 featured: false
 ---
 

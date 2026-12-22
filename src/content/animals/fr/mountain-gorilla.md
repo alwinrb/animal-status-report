@@ -13,8 +13,8 @@ iucnCriteria: B1ab(iii)
 iucnAssessmentYear: 2018
 iucnPublishedYear: 2020
 populationTrend: Increasing
-populationEstimate: "Environ 600 individus matures ; au moins 1 004 individus dans les relevés utilisés pour l’évaluation"
-statusNote: "En danger (B1ab(iii)) sur la Liste rouge de l’UICN, évalué le 31 juillet 2018 et publié en 2020 comme version amendée de l’évaluation de 2018, avec une tendance à la hausse et environ 600 individus matures. La sous-espèce ne vit que dans deux localités : le massif des Virunga et Bwindi-Sarambwe. Une évaluation du Statut vert de l’UICN de 2026 a classé les gorilles des montagnes comme largement appauvris, avec un score de rétablissement de l’espèce de 25 %."
+populationEstimate: "Environ 600 individus matures et au moins 1 004 individus dans les relevés utilisés pour l’évaluation UICN de 2018 ; un total transfrontalier officiel ultérieur était de 1 063 individus (459 issus du recensement Bwindi-Sarambwe de 2018 et 604 du recensement des Virunga de 2015–2016)"
+statusNote: "En danger (B1ab(iii)) sur la Liste rouge de l’UICN, évalué le 31 juillet 2018 et publié en 2020 comme version amendée de l’évaluation de 2018, avec une tendance à la hausse et environ 600 individus matures. La sous-espèce ne vit que dans deux localités : le massif des Virunga et Bwindi-Sarambwe. Une évaluation du Statut vert de l’UICN de 2026 a classé les gorilles des montagnes comme largement appauvris, avec un score de rétablissement de l’espèce de 25 %. La combinaison du recensement Bwindi-Sarambwe de 2018 (459 individus) et du recensement des Virunga de 2015–2016 (604) a donné un total mondial officiel de 1 063. Le GVTC et l’IGCP ont lancé un nouveau recensement Bwindi-Sarambwe le 6 mai 2025."
 oneLiner: "Le gorille des forêts d’altitude des volcans des Virunga et de Bwindi, En danger mais en hausse après des décennies de protection, encore vulnérable parce que toute son aire est minuscule."
 quickFacts:
   - label: Nom scientifique
@@ -63,6 +63,9 @@ sources:
   - title: "Gorilla beringei ssp. beringei (Mountain Gorilla) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/39999/176396749
     publisher: IUCN Red List of Threatened Species (Hickey et al., 2020 amended assessment)
+  - title: "Landmark census of great apes in Bwindi, Uganda launched"
+    url: https://igcp.org/content/uploads/2025/05/Bwindi-Sarambwe-Census-2025_PressRelease.pdf
+    publisher: Greater Virunga Transboundary Collaboration / IGCP (6 May 2025)
 lastUpdated: "2026-12-22"
 featured: false
 ---

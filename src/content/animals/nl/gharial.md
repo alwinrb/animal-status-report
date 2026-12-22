@@ -14,7 +14,7 @@ iucnAssessmentYear: 2017
 iucnPublishedYear: 2019
 populationTrend: Increasing
 populationEstimate: "300–900 volwassen dieren (beste schatting ongeveer 650)"
-statusNote: "Ernstig bedreigd (A2bce) op de IUCN Rode Lijst, beoordeeld op 30 december 2017 en gepubliceerd in 2019, met een errataversie in hetzelfde jaar. Surveys van 2010–2017 schatten ongeveer 650 volwassen dieren (bereik 300–900). De populatietrend is toenemend, geholpen door nestbescherming en uitzetting, maar de soort blijft sterk versnipperd. Het National Chambal Sanctuary herbergt ongeveer 77% van de volwassen dieren. Een Green Status-beoordeling uit 2025 scoorde het herstel op 19% (ernstig uitgeput)."
+statusNote: "Ernstig bedreigd (A2bce) op de IUCN Rode Lijst, beoordeeld op 30 december 2017 en gepubliceerd in 2019, met een errataversie in hetzelfde jaar. Surveys van 2010–2017 schatten ongeveer 650 volwassen dieren (bereik 300–900). De populatietrend is toenemend, geholpen door nestbescherming en uitzetting, maar de soort blijft sterk versnipperd. Het National Chambal Sanctuary herbergt ongeveer 77% van de volwassen dieren. De IUCN publiceerde in 2025 de eerste Green Status-beoordeling voor Gavialis gangeticus (e.T8966A896620262, Ajji et al. 2025), met een herstelscore van 19% (ernstig uitgeput)."
 oneLiner: "Een visetende krokodilachtige met een naalddunne snuit, Ernstig bedreigd nadat rivierdammen, visnetten en zandwinning het grootste deel van zijn verspreidingsgebied uitwisten."
 quickFacts:
   - label: Wetenschappelijke naam
@@ -65,7 +65,7 @@ sources:
   - title: "Gavialis gangeticus (Gharial) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/8966/149227430
     publisher: IUCN Red List of Threatened Species (Lang, Chowfin & Ross, 2019)
-lastUpdated: "2026-12-20"
+lastUpdated: "2026-12-22"
 featured: false
 ---
 

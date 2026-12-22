@@ -14,8 +14,8 @@ iucnCriteria: A4bde
 iucnAssessmentYear: 2023
 iucnPublishedYear: 2023
 populationTrend: Increasing
-populationEstimate: "922.600–988.500 volwassen dieren"
-statusNote: "Gevoelig (A4bde) op de IUCN Rode Lijst, beoordeeld op 28 april 2023 en gepubliceerd in 2023, met een toenemende trend en 922.600–988.500 volwassen dieren. De aantallen in Kazachstan, dat meer dan 98% van de wereldpopulatie herbergt, herstelden sterk na 2015. De soort blijft Gevoelig omdat ziekte, strenge winters en stroperij nog steeds een snelle afname kunnen veroorzaken."
+populationEstimate: "922.600–988.500 volwassen dieren in de IUCN-beoordeling van 2023; ongeveer 4.689.000 saiga’s van alle leeftijden geteld in de Kazachse vliegtelling van april 2026"
+statusNote: "Gevoelig (A4bde) op de IUCN Rode Lijst, beoordeeld op 28 april 2023 en gepubliceerd in 2023, met een toenemende trend en 922.600–988.500 volwassen dieren. De aantallen in Kazachstan, dat meer dan 98% van de wereldpopulatie herbergt, herstelden sterk na 2015. De soort blijft Gevoelig omdat ziekte, strenge winters en stroperij nog steeds een snelle afname kunnen veroorzaken. De vliegtelling van april 2026 in Kazachstan schatte ongeveer 4.689.000 saiga’s van alle leeftijden, 17,9% meer dan in 2025, waaronder ongeveer 2.700.000 in de Oeralpopulatie, 1.870.000 in Betpak-Dala en 119.000 in Ustyurt. De IUCN publiceerde in 2025 ook een Europese regionale beoordeling als Gevoelig."
 oneLiner: "De antilope met de bolle neus van de Euraziatische steppe, Gevoelig na een sterk herstel, nog steeds blootgesteld aan ziekte, strenge winters en stroperij om de hoorns."
 quickFacts:
   - label: Wetenschappelijke naam
@@ -64,6 +64,12 @@ sources:
   - title: "Saiga tatarica (Saiga) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/19832/233712210
     publisher: IUCN Red List of Threatened Species (IUCN SSC Antelope Specialist Group, 2023)
+  - title: "Итоги авиаучета сайгаков в Казахстане: численность приблизилась к 5 миллионам, но рост популяции замедлился"
+    url: https://www.acbk.kz/article/default/view?id=699
+    publisher: Association for the Conservation of Biodiversity of Kazakhstan (17 June 2026)
+  - title: "Saiga tatarica (Europe assessment)"
+    url: https://www.iucnredlist.org/species/19832/233985067
+    publisher: IUCN Red List of Threatened Species (2025)
 lastUpdated: "2026-12-22"
 featured: false
 ---

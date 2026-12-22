@@ -14,8 +14,8 @@ iucnCriteria: A4bde
 iucnAssessmentYear: 2023
 iucnPublishedYear: 2023
 populationTrend: Increasing
-populationEstimate: "922,600–988,500 mature individuals"
-statusNote: "Near Threatened (A4bde) on the IUCN Red List, assessed 28 April 2023 and published in 2023, with an increasing trend and 922,600–988,500 mature individuals. Numbers in Kazakhstan, which holds more than 98% of the global population, recovered sharply after 2015. The species remains Near Threatened because disease, severe winters, and poaching could still cause rapid decline. A 2024 Green Status assessment scored recovery at 48% and classified the saiga as Largely Depleted."
+populationEstimate: "922,600–988,500 mature individuals in the 2023 IUCN assessment; about 4,689,000 saigas of all ages counted in the April 2026 Kazakhstan aerial census"
+statusNote: "Near Threatened (A4bde) on the IUCN Red List, assessed 28 April 2023 and published in 2023, with an increasing trend and 922,600–988,500 mature individuals. Numbers in Kazakhstan, which holds more than 98% of the global population, recovered sharply after 2015. The species remains Near Threatened because disease, severe winters, and poaching could still cause rapid decline. A 2024 Green Status assessment scored recovery at 48% and classified the saiga as Largely Depleted. The April 2026 aerial census in Kazakhstan estimated about 4,689,000 saigas of all ages, 17.9% above 2025, including about 2,700,000 in the Ural population, 1,870,000 in Betpak-Dala, and 119,000 in Ustyurt. IUCN also published a 2025 Europe regional assessment listing the species as Near Threatened."
 oneLiner: "The bulbous-nosed antelope of the Eurasian steppe, Near Threatened after a dramatic recovery from near-collapse, still exposed to disease outbreaks, harsh winters, and horn poaching."
 quickFacts:
   - label: Scientific Name
@@ -64,6 +64,12 @@ sources:
   - title: "Saiga tatarica (Saiga) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/19832/233712210
     publisher: IUCN Red List of Threatened Species (IUCN SSC Antelope Specialist Group, 2023)
+  - title: "Итоги авиаучета сайгаков в Казахстане: численность приблизилась к 5 миллионам, но рост популяции замедлился"
+    url: https://www.acbk.kz/article/default/view?id=699
+    publisher: Association for the Conservation of Biodiversity of Kazakhstan (17 June 2026)
+  - title: "Saiga tatarica (Europe assessment)"
+    url: https://www.iucnredlist.org/species/19832/233985067
+    publisher: IUCN Red List of Threatened Species (2025)
 lastUpdated: "2026-12-22"
 featured: false
 ---
