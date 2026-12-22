@@ -104,7 +104,40 @@ const catalogs = {
       );
     }
 
-    document.querySelectorAll('.lang-switch a, .lang-switch span').forEach((el) => {
+    document.querySelectorAll('.lang-switch').forEach((el) => {
+      el.setAttribute('aria-label', strings.languageSwitcher);
+    });
+    document.querySelectorAll('.lang-dropdown-toggle .visually-hidden').forEach((el) => {
+      el.textContent = strings.languageSwitcher;
+    });
+    const dropdownCode = document.querySelector('.lang-dropdown-code');
+    if (dropdownCode) dropdownCode.textContent = lang.toUpperCase();
+
+    document.querySelectorAll('.lang-dropdown-menu [data-lang]').forEach((el) => {
+      const code = el.getAttribute('data-lang');
+      if (!code) return;
+      const text = (el.textContent || '').trim();
+      if (code === lang) {
+        if (el.tagName !== 'SPAN') {
+          const span = document.createElement('span');
+          span.setAttribute('aria-current', 'true');
+          span.setAttribute('data-lang', code);
+          span.textContent = text;
+          el.replaceWith(span);
+        }
+      } else if (el.tagName === 'SPAN') {
+        const a = document.createElement('a');
+        const target = code === 'en' ? '/' : `/${code}/`;
+        a.setAttribute('href', target);
+        a.setAttribute('data-lang', code);
+        a.textContent = text;
+        el.replaceWith(a);
+      } else {
+        el.setAttribute('href', code === 'en' ? '/' : `/${code}/`);
+      }
+    });
+
+    document.querySelectorAll('.lang-switch-footer a, .lang-switch-footer span').forEach((el) => {
       const text = (el.textContent || '').trim();
       const map = { English: 'en', Nederlands: 'nl', Español: 'es', Français: 'fr' };
       const code = map[text];

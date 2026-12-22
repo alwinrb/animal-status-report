@@ -154,22 +154,23 @@ const alternateLinks = LOCALES.map((code) => ({
           </span>
         </a>
 
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" id="menu-toggle">
-          {strings.menu}
-        </button>
+        <div class="header-end">
+          <nav aria-label={strings.navPrimary}>
+            <ul class="nav-links" id="primary-nav">
+              <li><a href={homeHref} aria-current={barePath === '/' ? 'page' : undefined}>{strings.navHome}</a></li>
+              <li><a href={animalsHref} aria-current={barePath.startsWith('/animals') ? 'page' : undefined}>{strings.navEncyclopedia}</a></li>
+              <li><a href={reportsHref} aria-current={barePath.startsWith('/reports') ? 'page' : undefined}>{strings.navReports}</a></li>
+              <li><a href={methodologyHref} aria-current={barePath.startsWith('/methodology') ? 'page' : undefined}>{strings.navMethodology}</a></li>
+              <li><a href={aboutHref} aria-current={barePath.startsWith('/about') ? 'page' : undefined}>{strings.navAbout}</a></li>
+            </ul>
+          </nav>
 
-        <nav aria-label={strings.navPrimary}>
-          <ul class="nav-links" id="primary-nav">
-            <li><a href={homeHref} aria-current={barePath === '/' ? 'page' : undefined}>{strings.navHome}</a></li>
-            <li><a href={animalsHref} aria-current={barePath.startsWith('/animals') ? 'page' : undefined}>{strings.navEncyclopedia}</a></li>
-            <li><a href={reportsHref} aria-current={barePath.startsWith('/reports') ? 'page' : undefined}>{strings.navReports}</a></li>
-            <li><a href={methodologyHref} aria-current={barePath.startsWith('/methodology') ? 'page' : undefined}>{strings.navMethodology}</a></li>
-            <li><a href={aboutHref} aria-current={barePath.startsWith('/about') ? 'page' : undefined}>{strings.navAbout}</a></li>
-            <li class="nav-lang">
-              <LanguageSwitcher lang={lang} currentPath={currentPath} variant="header" />
-            </li>
-          </ul>
-        </nav>
+          <LanguageSwitcher lang={lang} currentPath={currentPath} variant="header" />
+
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" id="menu-toggle">
+            {strings.menu}
+          </button>
+        </div>
       </div>
     </header>
 
@@ -232,12 +233,43 @@ const alternateLinks = LOCALES.map((code) => ({
     <script>
       const btn = document.getElementById('menu-toggle');
       const nav = document.getElementById('primary-nav');
+      const langDropdowns = document.querySelectorAll('[data-lang-dropdown]');
+
+      const closeLangDropdowns = (except?: Element | null) => {
+        langDropdowns.forEach((dropdown) => {
+          if (dropdown !== except) dropdown.removeAttribute('open');
+        });
+      };
+
       if (btn && nav) {
         btn.addEventListener('click', () => {
           const open = nav.classList.toggle('open');
           btn.setAttribute('aria-expanded', String(open));
+          closeLangDropdowns();
         });
       }
+
+      langDropdowns.forEach((dropdown) => {
+        dropdown.addEventListener('toggle', () => {
+          if (dropdown.hasAttribute('open')) closeLangDropdowns(dropdown);
+        });
+      });
+
+      document.addEventListener('click', (event) => {
+        const target = event.target;
+        if (!(target instanceof Node)) return;
+        const clickedInside = Array.from(langDropdowns).some((dropdown) => dropdown.contains(target));
+        if (!clickedInside) closeLangDropdowns();
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key !== 'Escape') return;
+        const openDropdown = Array.from(langDropdowns).find((dropdown) => dropdown.hasAttribute('open'));
+        if (!openDropdown) return;
+        openDropdown.removeAttribute('open');
+        const summary = openDropdown.querySelector('summary');
+        if (summary instanceof HTMLElement) summary.focus();
+      });
     </script>
   </body>
 </html>

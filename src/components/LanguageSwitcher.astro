@@ -10,24 +10,63 @@ interface Props {
 
 const { lang, currentPath, variant = 'header' } = Astro.props;
 const strings = t(lang);
+const currentCode = lang.toUpperCase();
 ---
 
-<nav class={`lang-switch lang-switch-${variant}`} aria-label={strings.languageSwitcher}>
-  <ul>
-    {LOCALES.map((code) => {
-      const href = switchLanguagePath(currentPath, code);
-      const isCurrent = code === lang;
-      return (
-        <li>
-          {isCurrent ? (
-            <span aria-current="true" title={strings.currentLanguage}>{LANG_META[code].nativeName}</span>
-          ) : (
-            <a href={href} hreflang={LANG_META[code].hreflang} lang={LANG_META[code].htmlLang}>
-              {LANG_META[code].nativeName}
-            </a>
-          )}
-        </li>
-      );
-    })}
-  </ul>
-</nav>
+{variant === 'header' ? (
+  <nav class="lang-switch lang-switch-header" aria-label={strings.languageSwitcher}>
+    <details class="lang-dropdown" data-lang-dropdown>
+      <summary class="lang-dropdown-toggle">
+        <span class="visually-hidden">{strings.languageSwitcher}</span>
+        <svg class="lang-dropdown-globe" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"></circle>
+          <path d="M3 12h18M12 3c2.6 2.8 3.9 5.8 3.9 9s-1.3 6.2-3.9 9c-2.6-2.8-3.9-5.8-3.9-9S9.4 5.8 12 3z" fill="none" stroke="currentColor" stroke-width="1.7"></path>
+        </svg>
+        <span class="lang-dropdown-code">{currentCode}</span>
+        <svg class="lang-dropdown-caret" viewBox="0 0 12 12" aria-hidden="true" focusable="false">
+          <path d="M2.2 4.2 6 8l3.8-3.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </summary>
+      <ul class="lang-dropdown-menu">
+        {LOCALES.map((code) => {
+          const href = switchLanguagePath(currentPath, code);
+          const isCurrent = code === lang;
+          const label = `${LANG_META[code].nativeName} (${code.toUpperCase()})`;
+          return (
+            <li>
+              {isCurrent ? (
+                <span aria-current="true" title={strings.currentLanguage} lang={LANG_META[code].htmlLang} data-lang={code}>
+                  {label}
+                </span>
+              ) : (
+                <a href={href} hreflang={LANG_META[code].hreflang} lang={LANG_META[code].htmlLang} data-lang={code}>
+                  {label}
+                </a>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+    </details>
+  </nav>
+) : (
+  <nav class="lang-switch lang-switch-footer" aria-label={strings.languageSwitcher}>
+    <ul>
+      {LOCALES.map((code) => {
+        const href = switchLanguagePath(currentPath, code);
+        const isCurrent = code === lang;
+        return (
+          <li>
+            {isCurrent ? (
+              <span aria-current="true" title={strings.currentLanguage}>{LANG_META[code].nativeName}</span>
+            ) : (
+              <a href={href} hreflang={LANG_META[code].hreflang} lang={LANG_META[code].htmlLang}>
+                {LANG_META[code].nativeName}
+              </a>
+            )}
+          </li>
+        );
+      })}
+    </ul>
+  </nav>
+)}
