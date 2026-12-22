@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import CategoryCard from '../components/CategoryCard.astro';
+import EncyclopediaSearch from '../components/EncyclopediaSearch.astro';
 import { t } from '../i18n';
 import { localizePath, type Lang } from '../lib/i18n';
 import { breadcrumbJsonLd } from '../lib/seo';
@@ -10,7 +11,6 @@ import {
   getAnimalsForLang,
   representativeAnimal,
 } from '../lib/encyclopedia';
-import type { AnimalCategory } from '../i18n/types';
 
 interface Props {
   lang: Lang;
@@ -26,16 +26,6 @@ const categoryCards = ANIMAL_CATEGORIES.flatMap((category) => {
   if (grouped.length === 0 || !representative) return [];
   return [{ category, count: grouped.length, representative }];
 });
-
-const searchIndex = animals.map((animal) => ({
-  name: animal.data.name,
-  scientific: animal.data.scientificName,
-  summary: animal.data.oneLiner,
-  category: strings.categories[animal.data.category as AnimalCategory] ?? animal.data.category,
-  href: localizePath(`/animals/${animal.data.slug}/`, lang),
-  image: animal.data.heroPhoto.src,
-  alt: animal.data.heroPhoto.alt,
-}));
 ---
 
 <BaseLayout
@@ -59,17 +49,7 @@ const searchIndex = animals.map((animal) => ({
 
   <section class="section">
     <div class="container">
-      <div class="encyclopedia-search" role="search" aria-label={strings.searchLabel}>
-        <label for="search-input">{strings.searchLabel}</label>
-        <input
-          id="search-input"
-          type="search"
-          placeholder={strings.searchPlaceholder}
-          autocomplete="off"
-        />
-      </div>
-
-      <div id="category-overview">
+      <EncyclopediaSearch lang={lang} animals={animals} mode="landing">
         <div class="section-head encyclopedia-section-head">
           <div>
             <h2>{strings.categoriesHeading}</h2>
@@ -87,161 +67,7 @@ const searchIndex = animals.map((animal) => ({
             />
           ))}
         </div>
-      </div>
-
-      <div id="search-results" hidden>
-        <p
-          class="results-summary"
-          id="results-summary"
-          aria-live="polite"
-          data-template={strings.showingSpecies}
-        ></p>
-        <div class="search-results-grid" id="search-results-grid"></div>
-        <div id="empty-state" class="empty-state" hidden>
-          <h3>{strings.noMatchesTitle}</h3>
-          <p>{strings.noMatchesText}</p>
-        </div>
-      </div>
+      </EncyclopediaSearch>
     </div>
   </section>
-
-  <script type="application/json" id="encyclopedia-search-index" set:html={JSON.stringify(searchIndex).replace(/</g, '\\u003c')} />
-
-  <script>
-  type SearchItem = {
-    name: string;
-    scientific: string;
-    summary: string;
-    category: string;
-    href: string;
-    image: string;
-    alt: string;
-  };
-
-  const searchInput = document.getElementById('search-input') as HTMLInputElement | null;
-  const overview = document.getElementById('category-overview');
-  const results = document.getElementById('search-results');
-  const resultsGrid = document.getElementById('search-results-grid');
-  const summary = document.getElementById('results-summary');
-  const emptyState = document.getElementById('empty-state');
-  const indexEl = document.getElementById('encyclopedia-search-index');
-  const template = summary?.dataset.template || 'Showing {visible} of {total} species';
-  const index: SearchItem[] = indexEl ? JSON.parse(indexEl.textContent || '[]') : [];
-
-  function escapeHtml(value: string): string {
-    return value
-      .replaceAll('&', '&amp;')
-      .replaceAll('<', '&lt;')
-      .replaceAll('>', '&gt;')
-      .replaceAll('"', '&quot;');
-  }
-
-  function renderResults(matches: SearchItem[]) {
-    if (!resultsGrid) return;
-    resultsGrid.innerHTML = matches.map((item) => `
-      <article class="card search-result-card">
-        <a href="${escapeHtml(item.href)}" class="card-media" tabindex="-1">
-          <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.alt)}" loading="lazy" />
-        </a>
-        <div class="card-body">
-          <div class="card-meta"><span>${escapeHtml(item.category)}</span></div>
-          <h3 class="card-title"><a href="${escapeHtml(item.href)}">${escapeHtml(item.name)}</a></h3>
-          <p class="card-latin">${escapeHtml(item.scientific)}</p>
-          <p class="card-excerpt">${escapeHtml(item.summary)}</p>
-        </div>
-      </article>
-    `).join('');
-  }
-
-  function applySearch() {
-    const query = (searchInput?.value || '').trim().toLowerCase();
-    const searching = query.length > 0;
-
-    if (overview) overview.hidden = searching;
-    if (results) results.hidden = !searching;
-    if (!searching) return;
-
-    const matches = index.filter((item) =>
-      item.name.toLowerCase().includes(query) ||
-      item.scientific.toLowerCase().includes(query) ||
-      item.summary.toLowerCase().includes(query) ||
-      item.category.toLowerCase().includes(query)
-    );
-
-    renderResults(matches);
-
-    if (summary) {
-      summary.textContent = template
-        .replace('{visible}', String(matches.length))
-        .replace('{total}', String(index.length));
-    }
-    if (emptyState) emptyState.hidden = matches.length > 0;
-    if (resultsGrid) resultsGrid.hidden = matches.length === 0;
-  }
-
-  searchInput?.addEventListener('input', applySearch);
-</script>
 </BaseLayout>
-
-<style>
-  .encyclopedia-search {
-    display: flex;
-    flex-direction: column;
-    gap: 0.4rem;
-    max-width: 36rem;
-    margin: 0 0 2.25rem;
-  }
-  .encyclopedia-search label {
-    font-size: 0.78rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--ink-muted);
-  }
-  .encyclopedia-search input {
-    width: 100%;
-    padding: 0.72rem 0.95rem;
-    border-radius: 8px;
-    border: 1px solid var(--border);
-    background: var(--surface);
-    color: var(--ink);
-    font-family: var(--font-sans);
-    font-size: 0.98rem;
-  }
-  .encyclopedia-search input:focus {
-    outline: 2px solid var(--gold);
-    outline-offset: 1px;
-    border-color: var(--gold);
-  }
-  .encyclopedia-section-head {
-    margin-bottom: 1.75rem;
-  }
-  .results-summary {
-    font-size: 0.92rem;
-    color: var(--ink-muted);
-    margin: 0 0 1.35rem;
-  }
-  .search-results-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.75rem;
-  }
-  .empty-state {
-    text-align: center;
-    padding: 3rem 1.5rem;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
-    margin-top: 1.5rem;
-  }
-  @media (max-width: 960px) {
-    .search-results-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-  }
-  @media (max-width: 700px) {
-    .search-results-grid {
-      grid-template-columns: 1fr;
-    }
-  }
-</style>

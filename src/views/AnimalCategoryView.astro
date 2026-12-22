@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import AnimalCard from '../components/AnimalCard.astro';
+import EncyclopediaSearch from '../components/EncyclopediaSearch.astro';
 import Pagination from '../components/Pagination.astro';
 import { interpolate, t } from '../i18n';
 import { localizePath, type Lang } from '../lib/i18n';
@@ -81,28 +82,30 @@ const countLabel = animals.length === 1
 
   <section class="section">
     <div class="container">
-      <p class="results-summary">
-        {interpolate(strings.showingCategorySpecies, {
-          start: paginated.start,
-          end: paginated.end,
-          total: paginated.total,
-        })}
-      </p>
+      <EncyclopediaSearch lang={lang} animals={animals} mode="category">
+        <p class="results-summary">
+          {interpolate(strings.showingCategorySpecies, {
+            start: paginated.start,
+            end: paginated.end,
+            total: paginated.total,
+          })}
+        </p>
 
-      <div class="card-grid-3">
-        {paginated.items.map((animal) => (
-          <AnimalCard animal={animal} lang={lang} />
-        ))}
-      </div>
+        <div class="card-grid-3">
+          {paginated.items.map((animal) => (
+            <AnimalCard animal={animal} lang={lang} />
+          ))}
+        </div>
 
-      <Pagination
-        lang={lang}
-        currentPage={paginated.currentPage}
-        lastPage={paginated.lastPage}
-        firstPageHref={firstPageHref}
-        pagedHrefPrefix={pagedHrefPrefix}
-        ariaLabel={strings.paginationAria}
-      />
+        <Pagination
+          lang={lang}
+          currentPage={paginated.currentPage}
+          lastPage={paginated.lastPage}
+          firstPageHref={firstPageHref}
+          pagedHrefPrefix={pagedHrefPrefix}
+          ariaLabel={strings.paginationAria}
+        />
+      </EncyclopediaSearch>
     </div>
   </section>
 </BaseLayout>
@@ -125,10 +128,5 @@ const countLabel = animals.length === 1
   }
   .category-banner-copy {
     margin-top: 0.85rem;
-  }
-  .results-summary {
-    font-size: 0.92rem;
-    color: var(--ink-muted);
-    margin: 0 0 1.35rem;
   }
 </style>
