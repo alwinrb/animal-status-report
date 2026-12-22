@@ -55,7 +55,7 @@ export const nl: UiStrings = {
   pillarSourceTitle: 'Bronnen eerst',
   pillarSourceText: 'Geen verzonnen cijfers of ongecontroleerde claims. Elk statusrapport en soortprofiel vermeldt de primaire bronnen achter de feiten.',
   pillarGlobalTitle: 'Gebouwd om wereldwijd te groeien',
-  pillarGlobalText: 'Beschikbaar in het Engels, Nederlands, Spaans en Frans, met hulp van Grok om soortprofielen, populatiecijfers en natuurbeschermingsnieuws continu actueel te houden op basis van primaire bronnen.',
+  pillarGlobalText: 'Gepubliceerd in 4 talen. Grok helpt ons om populatiecijfers van soorten en natuurbeschermingsnieuws bij te houden en continu bij te werken vanuit primaire bronnen.',
   encyclopediaTitle: 'Encyclopedie van wilde dieren',
   encyclopediaDescription: 'Zoek in de op de IUCN afgestemde encyclopedie of blader per diercategorie en open daarna geverifieerde soortprofielen van zoogdieren, vogels, reptielen, amfibieën, zeeleven en ongewervelden.',
   encyclopediaEyebrow: 'Encyclopedie',
