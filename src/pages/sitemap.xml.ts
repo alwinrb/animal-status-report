@@ -1,6 +1,13 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { LOCALES, localizePath, type Lang } from '../lib/i18n';
+import {
+  ANIMAL_CATEGORIES,
+  animalsInCategory,
+  categoryPath,
+  PAGE_SIZE,
+} from '../lib/encyclopedia';
+import { pageCount, REPORTS_PAGE_SIZE, reportsPath } from '../lib/pagination';
 
 export const GET: APIRoute = async () => {
   const site = 'https://www.animalstatusreport.com';
@@ -21,6 +28,32 @@ export const GET: APIRoute = async () => {
   for (const lang of LOCALES) {
     for (const p of staticPaths) {
       urls.push({ loc: site + localizePath(p, lang), lastmod: '2026-12-20', lang, bare: p });
+    }
+
+    const langAnimals = animals.filter((animal) => animal.data.lang === lang);
+    for (const category of ANIMAL_CATEGORIES) {
+      const grouped = animalsInCategory(langAnimals, category);
+      if (grouped.length === 0) continue;
+      const lastmod = grouped
+        .map((animal) => animal.data.lastUpdated)
+        .sort()
+        .at(-1) ?? '2026-12-22';
+      const lastPage = pageCount(grouped.length, PAGE_SIZE);
+      for (let page = 1; page <= lastPage; page += 1) {
+        const bare = categoryPath(category, page);
+        urls.push({ loc: site + localizePath(bare, lang), lastmod, lang, bare });
+      }
+    }
+
+    const langReports = reports.filter((report) => report.data.lang === lang);
+    const reportsLastPage = pageCount(langReports.length, REPORTS_PAGE_SIZE);
+    const reportsLastmod = langReports
+      .map((report) => report.data.date)
+      .sort()
+      .at(-1) ?? '2026-12-22';
+    for (let page = 2; page <= reportsLastPage; page += 1) {
+      const bare = reportsPath(page);
+      urls.push({ loc: site + localizePath(bare, lang), lastmod: reportsLastmod, lang, bare });
     }
   }
 

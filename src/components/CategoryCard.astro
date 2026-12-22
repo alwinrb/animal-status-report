@@ -1,0 +1,39 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { t } from '../i18n';
+import { localizePath, type Lang } from '../lib/i18n';
+import { categoryPath } from '../lib/encyclopedia';
+import type { AnimalCategory } from '../i18n/types';
+
+interface Props {
+  lang: Lang;
+  category: AnimalCategory;
+  count: number;
+  representative: CollectionEntry<'animals'>;
+}
+
+const { lang, category, count, representative } = Astro.props;
+const strings = t(lang);
+const href = localizePath(categoryPath(category), lang);
+const title = strings.categories[category];
+const description = strings.categoryDescriptions[category];
+const countLabel = count === 1
+  ? strings.speciesCountOne
+  : strings.speciesCountMany.replace('{count}', String(count));
+const photo = representative.data.heroPhoto;
+---
+
+<a class="category-card" href={href}>
+  <div class="category-card-media">
+    <img src={photo.src} alt={photo.alt} loading="lazy" />
+  </div>
+  <div class="category-card-body">
+    <p class="category-card-count">{countLabel}</p>
+    <h2>{title}</h2>
+    <p>{description}</p>
+    <span class="card-footer-link">
+      {strings.browseCategory} <span aria-hidden="true">&rarr;</span>
+    </span>
+    <span class="category-card-credit">{strings.photo} {photo.credit}</span>
+  </div>
+</a>

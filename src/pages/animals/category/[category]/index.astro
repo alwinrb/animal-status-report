@@ -1,0 +1,17 @@
+---
+import AnimalCategoryView from '../../../../views/AnimalCategoryView.astro';
+import { categoryFromSlug, categoryStaticPaths } from '../../../../lib/encyclopedia';
+
+export async function getStaticPaths() {
+  return categoryStaticPaths('en', { firstPageOnly: true });
+}
+
+const { category: categorySlugParam } = Astro.params;
+const { category, animals, page } = Astro.props;
+
+if (!categoryFromSlug(categorySlugParam) || categoryFromSlug(categorySlugParam) !== category) {
+  throw new Error(`Unknown category: ${categorySlugParam}`);
+}
+---
+
+<AnimalCategoryView lang="en" category={category} animals={animals} page={page} />

@@ -2,37 +2,57 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ReportCard from '../components/ReportCard.astro';
-import { t } from '../i18n';
+import Pagination from '../components/Pagination.astro';
+import { interpolate, t } from '../i18n';
 import { localizePath, type Lang } from '../lib/i18n';
 import { breadcrumbJsonLd } from '../lib/seo';
+import { paginateList, REPORTS_PAGE_SIZE, reportsPath } from '../lib/pagination';
 
 interface Props {
   lang: Lang;
+  page?: number;
 }
 
-const { lang } = Astro.props;
+const { lang, page = 1 } = Astro.props;
 const strings = t(lang);
 
 const reports = (await getCollection('reports', ({ data }) => data.lang === lang))
-  .sort((a, b) => b.data.date.localeCompare(a.data.date));
+  .sort((a, b) => b.data.date.localeCompare(a.data.date) || a.data.title.localeCompare(b.data.title, lang));
 
 const animals = await getCollection('animals', ({ data }) => data.lang === lang);
 const animalBySlug = new Map(animals.map((a) => [a.data.slug, a]));
+const paginated = paginateList(reports, page, REPORTS_PAGE_SIZE);
+const path = reportsPath(paginated.currentPage);
+const pageTitle = paginated.currentPage > 1
+  ? `${strings.reportsTitle} — ${interpolate(strings.paginationPage, { page: paginated.currentPage })}`
+  : strings.reportsTitle;
 ---
 
 <BaseLayout
-  title={strings.reportsTitle}
+  title={pageTitle}
   description={strings.reportsDescription}
-  canonicalPath={localizePath('/reports/', lang)}
+  canonicalPath={localizePath(path, lang)}
   lang={lang}
   jsonLd={breadcrumbJsonLd([
     { name: strings.home, path: '/' },
     { name: strings.reports, path: '/reports/' },
+    ...(paginated.currentPage > 1
+      ? [{ name: interpolate(strings.paginationPage, { page: paginated.currentPage }), path }]
+      : []),
   ], lang)}
   showAd
 >
   <section class="page-banner">
     <div class="container">
+      {paginated.currentPage > 1 && (
+        <nav aria-label={strings.breadcrumb} class="breadcrumb">
+          <a href={localizePath('/', lang)}>{strings.home}</a>
+          <span>/</span>
+          <a href={localizePath('/reports/', lang)}>{strings.reports}</a>
+          <span>/</span>
+          <span>{interpolate(strings.paginationPage, { page: paginated.currentPage })}</span>
+        </nav>
+      )}
       <span class="eyebrow eyebrow-light">{strings.reportsEyebrow}</span>
       <h1>{strings.reportsTitle}</h1>
       <p>{strings.reportsLead}</p>
@@ -41,8 +61,18 @@ const animalBySlug = new Map(animals.map((a) => [a.data.slug, a]));
 
   <section class="section">
     <div class="container">
+      {paginated.total > REPORTS_PAGE_SIZE && (
+        <p class="results-summary">
+          {interpolate(strings.showingReports, {
+            start: paginated.start,
+            end: paginated.end,
+            total: paginated.total,
+          })}
+        </p>
+      )}
+
       <div class="card-grid-2">
-        {reports.map((report) => (
+        {paginated.items.map((report) => (
           <ReportCard
             report={report}
             animal={animalBySlug.get(report.data.relatedAnimalSlug)}
@@ -50,6 +80,39 @@ const animalBySlug = new Map(animals.map((a) => [a.data.slug, a]));
           />
         ))}
       </div>
+
+      <Pagination
+        lang={lang}
+        currentPage={paginated.currentPage}
+        lastPage={paginated.lastPage}
+        firstPageHref={localizePath('/reports/', lang)}
+        pagedHrefPrefix={localizePath('/reports/page/', lang)}
+        ariaLabel={strings.reportsPaginationAria}
+      />
     </div>
   </section>
 </BaseLayout>
+
+<style>
+  .breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    font-size: 0.86rem;
+    color: rgba(247, 243, 236, 0.72);
+    margin-bottom: 0.85rem;
+  }
+  .breadcrumb a {
+    color: var(--gold-light);
+    text-decoration: none;
+  }
+  .breadcrumb a:hover {
+    text-decoration: underline;
+  }
+  .results-summary {
+    font-size: 0.92rem;
+    color: var(--ink-muted);
+    margin: 0 0 1.35rem;
+  }
+</style>

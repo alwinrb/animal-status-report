@@ -1,11 +1,15 @@
 ---
-import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import AnimalCard from '../components/AnimalCard.astro';
-import { IUCN_CATEGORIES, getIucnCategory, type IucnCode } from '../lib/iucn';
+import CategoryCard from '../components/CategoryCard.astro';
 import { t } from '../i18n';
 import { localizePath, type Lang } from '../lib/i18n';
 import { breadcrumbJsonLd } from '../lib/seo';
+import {
+  ANIMAL_CATEGORIES,
+  animalsInCategory,
+  getAnimalsForLang,
+  representativeAnimal,
+} from '../lib/encyclopedia';
 import type { AnimalCategory } from '../i18n/types';
 
 interface Props {
@@ -14,14 +18,24 @@ interface Props {
 
 const { lang } = Astro.props;
 const strings = t(lang);
+const animals = await getAnimalsForLang(lang);
 
-const animals = (await getCollection('animals', ({ data }) => data.lang === lang))
-  .sort((a, b) => a.data.name.localeCompare(b.data.name, lang));
+const categoryCards = ANIMAL_CATEGORIES.flatMap((category) => {
+  const grouped = animalsInCategory(animals, category);
+  const representative = representativeAnimal(animals, category);
+  if (grouped.length === 0 || !representative) return [];
+  return [{ category, count: grouped.length, representative }];
+});
 
-const categories = [...new Set(animals.map((a) => a.data.category))].sort();
-const regions = [...new Set(animals.flatMap((a) => a.data.regions))].sort((a, b) => a.localeCompare(b, lang));
-const statuses = ([...new Set(animals.map((a) => a.data.iucnCode))] as IucnCode[])
-  .sort((a, b) => IUCN_CATEGORIES[a].severityOrder - IUCN_CATEGORIES[b].severityOrder);
+const searchIndex = animals.map((animal) => ({
+  name: animal.data.name,
+  scientific: animal.data.scientificName,
+  summary: animal.data.oneLiner,
+  category: strings.categories[animal.data.category as AnimalCategory] ?? animal.data.category,
+  href: localizePath(`/animals/${animal.data.slug}/`, lang),
+  image: animal.data.heroPhoto.src,
+  alt: animal.data.heroPhoto.alt,
+}));
 ---
 
 <BaseLayout
@@ -45,187 +59,172 @@ const statuses = ([...new Set(animals.map((a) => a.data.iucnCode))] as IucnCode[
 
   <section class="section">
     <div class="container">
-      <div class="filter-bar" role="search" aria-label={strings.filterAria}>
-        <div class="filter-field filter-search">
-          <label for="search-input">{strings.searchLabel}</label>
-          <input
-            id="search-input"
-            type="search"
-            placeholder={strings.searchPlaceholder}
-            autocomplete="off"
-          />
-        </div>
-
-        <div class="filter-field">
-          <label for="category-select">{strings.categoryLabel}</label>
-          <select id="category-select">
-            <option value="">{strings.allCategories}</option>
-            {categories.map((cat) => (
-              <option value={cat}>{strings.categories[cat as AnimalCategory] ?? cat}</option>
-            ))}
-          </select>
-        </div>
-
-        <div class="filter-field">
-          <label for="status-select">{strings.statusLabel}</label>
-          <select id="status-select">
-            <option value="">{strings.allStatuses}</option>
-            {statuses.map((code) => (
-              <option value={code}>{code} — {getIucnCategory(code, lang).name}</option>
-            ))}
-          </select>
-        </div>
-
-        <div class="filter-field">
-          <label for="region-select">{strings.regionLabel}</label>
-          <select id="region-select">
-            <option value="">{strings.allRegions}</option>
-            {regions.map((reg) => (
-              <option value={reg}>{reg}</option>
-            ))}
-          </select>
-        </div>
-
-        <button id="reset-filters" type="button" class="btn btn-outline-dark filter-reset">
-          {strings.resetFilters}
-        </button>
+      <div class="encyclopedia-search" role="search" aria-label={strings.searchLabel}>
+        <label for="search-input">{strings.searchLabel}</label>
+        <input
+          id="search-input"
+          type="search"
+          placeholder={strings.searchPlaceholder}
+          autocomplete="off"
+        />
       </div>
 
-      <p
-        class="results-summary"
-        id="results-summary"
-        aria-live="polite"
-        data-template={strings.showingSpecies}
-      >
-        {strings.showingSpecies.replace('{visible}', String(animals.length)).replace('{total}', String(animals.length))}
-      </p>
-
-      <div class="card-grid-3" id="animal-grid">
-        {animals.map((animal) => (
-          <div
-            class="animal-grid-item"
-            data-name={animal.data.name.toLowerCase()}
-            data-scientific={animal.data.scientificName.toLowerCase()}
-            data-summary={animal.data.oneLiner.toLowerCase()}
-            data-category={animal.data.category}
-            data-status={animal.data.iucnCode}
-            data-regions={animal.data.regions.join('|')}
-          >
-            <AnimalCard animal={animal} lang={lang} />
+      <div id="category-overview">
+        <div class="section-head encyclopedia-section-head">
+          <div>
+            <h2>{strings.categoriesHeading}</h2>
+            <p>{strings.categoriesLead}</p>
           </div>
-        ))}
+        </div>
+
+        <div class="category-grid">
+          {categoryCards.map((card) => (
+            <CategoryCard
+              lang={lang}
+              category={card.category}
+              count={card.count}
+              representative={card.representative}
+            />
+          ))}
+        </div>
       </div>
 
-      <div id="empty-state" class="empty-state" hidden>
-        <h3>{strings.noMatchesTitle}</h3>
-        <p>{strings.noMatchesText}</p>
+      <div id="search-results" hidden>
+        <p
+          class="results-summary"
+          id="results-summary"
+          aria-live="polite"
+          data-template={strings.showingSpecies}
+        ></p>
+        <div class="search-results-grid" id="search-results-grid"></div>
+        <div id="empty-state" class="empty-state" hidden>
+          <h3>{strings.noMatchesTitle}</h3>
+          <p>{strings.noMatchesText}</p>
+        </div>
       </div>
     </div>
   </section>
-</BaseLayout>
 
-<script>
+  <script type="application/json" id="encyclopedia-search-index" set:html={JSON.stringify(searchIndex).replace(/</g, '\\u003c')} />
+
+  <script>
+  type SearchItem = {
+    name: string;
+    scientific: string;
+    summary: string;
+    category: string;
+    href: string;
+    image: string;
+    alt: string;
+  };
+
   const searchInput = document.getElementById('search-input') as HTMLInputElement | null;
-  const categorySelect = document.getElementById('category-select') as HTMLSelectElement | null;
-  const statusSelect = document.getElementById('status-select') as HTMLSelectElement | null;
-  const regionSelect = document.getElementById('region-select') as HTMLSelectElement | null;
-  const resetBtn = document.getElementById('reset-filters');
+  const overview = document.getElementById('category-overview');
+  const results = document.getElementById('search-results');
+  const resultsGrid = document.getElementById('search-results-grid');
   const summary = document.getElementById('results-summary');
   const emptyState = document.getElementById('empty-state');
-  const items = Array.from(document.querySelectorAll<HTMLElement>('.animal-grid-item'));
+  const indexEl = document.getElementById('encyclopedia-search-index');
   const template = summary?.dataset.template || 'Showing {visible} of {total} species';
+  const index: SearchItem[] = indexEl ? JSON.parse(indexEl.textContent || '[]') : [];
 
-  function applyFilters() {
-    const q = (searchInput?.value || '').trim().toLowerCase();
-    const cat = categorySelect?.value || '';
-    const st = statusSelect?.value || '';
-    const reg = regionSelect?.value || '';
+  function escapeHtml(value: string): string {
+    return value
+      .replaceAll('&', '&amp;')
+      .replaceAll('<', '&lt;')
+      .replaceAll('>', '&gt;')
+      .replaceAll('"', '&quot;');
+  }
 
-    let visible = 0;
-    for (const el of items) {
-      const matchText =
-        !q ||
-        (el.dataset.name || '').includes(q) ||
-        (el.dataset.scientific || '').includes(q) ||
-        (el.dataset.summary || '').includes(q);
-      const matchCat = !cat || el.dataset.category === cat;
-      const matchStatus = !st || el.dataset.status === st;
-      const matchReg = !reg || (el.dataset.regions || '').split('|').includes(reg);
+  function renderResults(matches: SearchItem[]) {
+    if (!resultsGrid) return;
+    resultsGrid.innerHTML = matches.map((item) => `
+      <article class="card search-result-card">
+        <a href="${escapeHtml(item.href)}" class="card-media" tabindex="-1">
+          <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.alt)}" loading="lazy" />
+        </a>
+        <div class="card-body">
+          <div class="card-meta"><span>${escapeHtml(item.category)}</span></div>
+          <h3 class="card-title"><a href="${escapeHtml(item.href)}">${escapeHtml(item.name)}</a></h3>
+          <p class="card-latin">${escapeHtml(item.scientific)}</p>
+          <p class="card-excerpt">${escapeHtml(item.summary)}</p>
+        </div>
+      </article>
+    `).join('');
+  }
 
-      const show = matchText && matchCat && matchStatus && matchReg;
-      el.hidden = !show;
-      if (show) visible++;
-    }
+  function applySearch() {
+    const query = (searchInput?.value || '').trim().toLowerCase();
+    const searching = query.length > 0;
+
+    if (overview) overview.hidden = searching;
+    if (results) results.hidden = !searching;
+    if (!searching) return;
+
+    const matches = index.filter((item) =>
+      item.name.toLowerCase().includes(query) ||
+      item.scientific.toLowerCase().includes(query) ||
+      item.summary.toLowerCase().includes(query) ||
+      item.category.toLowerCase().includes(query)
+    );
+
+    renderResults(matches);
 
     if (summary) {
       summary.textContent = template
-        .replace('{visible}', String(visible))
-        .replace('{total}', String(items.length));
+        .replace('{visible}', String(matches.length))
+        .replace('{total}', String(index.length));
     }
-    if (emptyState) {
-      emptyState.hidden = visible > 0;
-    }
+    if (emptyState) emptyState.hidden = matches.length > 0;
+    if (resultsGrid) resultsGrid.hidden = matches.length === 0;
   }
 
-  searchInput?.addEventListener('input', applyFilters);
-  categorySelect?.addEventListener('change', applyFilters);
-  statusSelect?.addEventListener('change', applyFilters);
-  regionSelect?.addEventListener('change', applyFilters);
-  resetBtn?.addEventListener('click', () => {
-    if (searchInput) searchInput.value = '';
-    if (categorySelect) categorySelect.value = '';
-    if (statusSelect) statusSelect.value = '';
-    if (regionSelect) regionSelect.value = '';
-    applyFilters();
-  });
+  searchInput?.addEventListener('input', applySearch);
 </script>
+</BaseLayout>
 
 <style>
-  .filter-bar {
-    display: grid;
-    grid-template-columns: 1.6fr 1fr 1fr 1fr auto;
-    gap: 1rem;
-    align-items: end;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
-    padding: 1.25rem 1.35rem;
-    box-shadow: var(--shadow-sm);
-    margin-bottom: 1.5rem;
-  }
-  .filter-field {
+  .encyclopedia-search {
     display: flex;
     flex-direction: column;
-    gap: 0.35rem;
+    gap: 0.4rem;
+    max-width: 36rem;
+    margin: 0 0 2.25rem;
   }
-  .filter-field label {
+  .encyclopedia-search label {
     font-size: 0.78rem;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.08em;
     color: var(--ink-muted);
   }
-  .filter-field input,
-  .filter-field select {
+  .encyclopedia-search input {
     width: 100%;
-    padding: 0.62rem 0.85rem;
+    padding: 0.72rem 0.95rem;
     border-radius: 8px;
     border: 1px solid var(--border);
-    background: var(--bg);
+    background: var(--surface);
     color: var(--ink);
     font-family: var(--font-sans);
-    font-size: 0.95rem;
+    font-size: 0.98rem;
   }
-  .filter-field input:focus,
-  .filter-field select:focus {
+  .encyclopedia-search input:focus {
     outline: 2px solid var(--gold);
     outline-offset: 1px;
     border-color: var(--gold);
+  }
+  .encyclopedia-section-head {
+    margin-bottom: 1.75rem;
   }
   .results-summary {
     font-size: 0.92rem;
     color: var(--ink-muted);
     margin: 0 0 1.35rem;
+  }
+  .search-results-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.75rem;
   }
   .empty-state {
     text-align: center;
@@ -236,15 +235,12 @@ const statuses = ([...new Set(animals.map((a) => a.data.iucnCode))] as IucnCode[
     margin-top: 1.5rem;
   }
   @media (max-width: 960px) {
-    .filter-bar {
-      grid-template-columns: 1fr 1fr;
-    }
-    .filter-search {
-      grid-column: 1 / -1;
+    .search-results-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
   }
-  @media (max-width: 560px) {
-    .filter-bar {
+  @media (max-width: 700px) {
+    .search-results-grid {
       grid-template-columns: 1fr;
     }
   }

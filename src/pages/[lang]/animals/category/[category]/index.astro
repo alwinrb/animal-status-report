@@ -1,0 +1,31 @@
+---
+import AnimalCategoryView from '../../../../../views/AnimalCategoryView.astro';
+import { categoryFromSlug, categoryStaticPaths } from '../../../../../lib/encyclopedia';
+import { isTranslatedLang, TRANSLATED_LOCALES } from '../../../../../lib/i18n';
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const lang of TRANSLATED_LOCALES) {
+    const categoryPaths = await categoryStaticPaths(lang, { firstPageOnly: true });
+    for (const entry of categoryPaths) {
+      paths.push({
+        params: { lang, category: entry.params.category },
+        props: entry.props,
+      });
+    }
+  }
+  return paths;
+}
+
+const { lang, category: categorySlugParam } = Astro.params;
+const { category, animals, page } = Astro.props;
+
+if (!isTranslatedLang(lang)) {
+  throw new Error(`Unsupported locale: ${lang}`);
+}
+if (!categoryFromSlug(categorySlugParam) || categoryFromSlug(categorySlugParam) !== category) {
+  throw new Error(`Unknown category: ${categorySlugParam}`);
+}
+---
+
+<AnimalCategoryView lang={lang} category={category} animals={animals} page={page} />

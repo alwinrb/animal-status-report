@@ -1,0 +1,134 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AnimalCard from '../components/AnimalCard.astro';
+import Pagination from '../components/Pagination.astro';
+import { interpolate, t } from '../i18n';
+import { localizePath, type Lang } from '../lib/i18n';
+import { breadcrumbJsonLd } from '../lib/seo';
+import {
+  categoryPath,
+  categorySlug,
+  PAGE_SIZE,
+  type AnimalEntry,
+} from '../lib/encyclopedia';
+import { paginateList } from '../lib/pagination';
+import type { AnimalCategory } from '../i18n/types';
+
+interface Props {
+  lang: Lang;
+  category: AnimalCategory;
+  animals: AnimalEntry[];
+  page: number;
+}
+
+const { lang, category, animals, page } = Astro.props;
+const strings = t(lang);
+const categoryLabel = strings.categories[category];
+const description = strings.categoryDescriptions[category];
+const paginated = paginateList(animals, page, PAGE_SIZE);
+const path = categoryPath(category, paginated.currentPage);
+const firstPageHref = localizePath(categoryPath(category), lang);
+const pagedHrefPrefix = localizePath(`/animals/category/${categorySlug(category)}/`, lang);
+const pageTitle = paginated.currentPage > 1
+  ? `${categoryLabel} — ${interpolate(strings.paginationPage, { page: paginated.currentPage })}`
+  : categoryLabel;
+const metaDescription = interpolate(strings.categoryPageDescription, { category: categoryLabel });
+const countLabel = animals.length === 1
+  ? strings.speciesCountOne
+  : strings.speciesCountMany.replace('{count}', String(animals.length));
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={metaDescription}
+  canonicalPath={localizePath(path, lang)}
+  ogImage={animals[0]?.data.heroPhoto.src}
+  lang={lang}
+  jsonLd={breadcrumbJsonLd([
+    { name: strings.home, path: '/' },
+    { name: strings.encyclopedia, path: '/animals/' },
+    { name: categoryLabel, path: categoryPath(category) },
+    ...(paginated.currentPage > 1
+      ? [{ name: interpolate(strings.paginationPage, { page: paginated.currentPage }), path }]
+      : []),
+  ], lang)}
+  showAd
+>
+  <section class="page-banner">
+    <div class="container">
+      <nav aria-label={strings.breadcrumb} class="breadcrumb">
+        <a href={localizePath('/', lang)}>{strings.home}</a>
+        <span>/</span>
+        <a href={localizePath('/animals/', lang)}>{strings.encyclopedia}</a>
+        <span>/</span>
+        {paginated.currentPage > 1 ? (
+          <>
+            <a href={firstPageHref}>{categoryLabel}</a>
+            <span>/</span>
+            <span>{interpolate(strings.paginationPage, { page: paginated.currentPage })}</span>
+          </>
+        ) : (
+          <span>{categoryLabel}</span>
+        )}
+      </nav>
+      <div class="category-banner-copy">
+        <span class="eyebrow eyebrow-light">{strings.encyclopedia} · {countLabel}</span>
+        <h1>{categoryLabel}</h1>
+        <p>{description}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="results-summary">
+        {interpolate(strings.showingCategorySpecies, {
+          start: paginated.start,
+          end: paginated.end,
+          total: paginated.total,
+        })}
+      </p>
+
+      <div class="card-grid-3">
+        {paginated.items.map((animal) => (
+          <AnimalCard animal={animal} lang={lang} />
+        ))}
+      </div>
+
+      <Pagination
+        lang={lang}
+        currentPage={paginated.currentPage}
+        lastPage={paginated.lastPage}
+        firstPageHref={firstPageHref}
+        pagedHrefPrefix={pagedHrefPrefix}
+        ariaLabel={strings.paginationAria}
+      />
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    font-size: 0.86rem;
+    color: rgba(247, 243, 236, 0.72);
+  }
+  .breadcrumb a {
+    color: var(--gold-light);
+    text-decoration: none;
+  }
+  .breadcrumb a:hover {
+    text-decoration: underline;
+  }
+  .category-banner-copy {
+    margin-top: 0.85rem;
+  }
+  .results-summary {
+    font-size: 0.92rem;
+    color: var(--ink-muted);
+    margin: 0 0 1.35rem;
+  }
+</style>
