@@ -1002,7 +1002,7 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); font-weight: 600; }
   .nav-links {
     display: none;
     position: absolute;
-    top: 82px;
+    top: 100%;
     left: 0;
     right: 0;
     background: var(--forest);
@@ -1047,6 +1047,41 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); font-weight: 600; }
   .site-footer .brand-mark {
     width: 50px;
     height: 50px;
+  }
+}
+
+@media (max-width: 640px) {
+  .site-header .container {
+    padding-left: 0.9rem;
+    padding-right: 0.9rem;
+  }
+  .header-inner {
+    min-height: 72px;
+    gap: 0.55rem;
+  }
+  .site-header .brand {
+    gap: 0.5rem;
+  }
+  .site-header .brand-mark {
+    width: 40px;
+    height: 40px;
+  }
+  .site-header .brand-title {
+    font-size: 1.02rem;
+    white-space: nowrap;
+  }
+  .site-header .brand-sub {
+    display: none;
+  }
+  .header-end {
+    gap: 0.4rem;
+  }
+  .lang-dropdown-toggle {
+    min-width: 4.4rem;
+    padding: 0.4rem 0.58rem;
+  }
+  .menu-toggle {
+    padding: 0.45rem 0.65rem;
   }
 }
 
