@@ -684,10 +684,10 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); font-weight: 600; }
 
 /* Encyclopedia search & filters */
 .filter-bar {
-  display: grid;
-  grid-template-columns: minmax(0, 1.7fr) repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-  align-items: end;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1.05rem;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
@@ -696,19 +696,13 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); font-weight: 600; }
   margin-bottom: 1.5rem;
   min-width: 0;
 }
-.filter-bar.is-expanded {
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  gap: 1.05rem;
-}
 .filter-controls {
-  display: contents;
-}
-.filter-bar.is-expanded .filter-controls {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 1rem;
+}
+.filter-bar.is-category .filter-controls {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 .filter-field {
   display: flex;
@@ -736,7 +730,7 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); font-weight: 600; }
   font-family: var(--font-sans);
   font-size: 0.95rem;
 }
-.filter-bar.is-expanded .filter-search input {
+.filter-search input {
   padding: 0.82rem 1rem;
   font-size: 1.02rem;
 }
@@ -789,24 +783,19 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); font-weight: 600; }
   margin-bottom: 1.75rem;
 }
 @media (max-width: 1100px) {
-  .filter-bar.is-expanded .filter-controls {
+  .filter-controls {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 @media (max-width: 960px) {
-  .filter-bar {
-    grid-template-columns: 1fr 1fr;
-  }
-  .filter-search {
-    grid-column: 1 / -1;
-  }
-  .filter-bar.is-expanded .filter-controls {
+  .filter-controls,
+  .filter-bar.is-category .filter-controls {
     grid-template-columns: 1fr 1fr;
   }
 }
 @media (max-width: 560px) {
-  .filter-bar,
-  .filter-bar.is-expanded .filter-controls {
+  .filter-controls,
+  .filter-bar.is-category .filter-controls {
     grid-template-columns: 1fr;
   }
   .filter-footer {

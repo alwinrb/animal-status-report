@@ -36,7 +36,7 @@ const config = {
 
 <div class="encyclopedia-search-shell" data-encyclopedia-search>
   <form
-    class:list={['filter-bar', isLanding && 'is-expanded']}
+    class:list={['filter-bar', 'is-expanded', !isLanding && 'is-category']}
     role="search"
     aria-label={strings.filterAria}
     onsubmit="return false;"
