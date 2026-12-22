@@ -41,7 +41,7 @@ export const fr: UiStrings = {
   latestLead: 'Des dépêches vérifiées sur les rétablissements de la faune, la protection des habitats et les mises à jour de la Liste rouge — chacune reliée directement à l’espèce au cœur du récit.',
   allReports: 'Tous les rapports de statut',
   featuredEyebrow: 'Encyclopédie de la faune',
-  featuredTitle: 'Profils d’espèces à la une',
+  featuredTitle: 'Espèces à la une',
   featuredLead: 'Explorez des dossiers d’espèces alignés sur l’UICN, couvrant l’écologie, la répartition, les menaces et les efforts de conservation en cours sur terre, en eau douce et dans l’océan.',
   browseSpecies: 'Parcourir toutes les espèces',
   purposeEyebrow: 'Notre raison d’être',
