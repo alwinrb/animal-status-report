@@ -3,6 +3,7 @@ lang: nl
 slug: wisdom-returns-midway-2026
 title: "Wisdom, de oudst bekende geringde wilde vogel, keert terug naar Midway"
 date: "2026-12-22"
+publishedAt: "2026-12-22T07:56:35.000Z"
 summary: "Wisdom, de laysanalbatros met pootring Z333, keerde op 6 december 2026 terug naar Midway. Ze is waarschijnlijk minstens 75 jaar oud."
 relatedAnimalSlug: laysan-albatross
 region: Noordelijke Stille Oceaan

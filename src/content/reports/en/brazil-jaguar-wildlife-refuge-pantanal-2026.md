@@ -3,6 +3,7 @@ lang: en
 slug: brazil-jaguar-wildlife-refuge-pantanal-2026
 title: Brazil Creates a Jaguar Wildlife Refuge That Completes a Pantanal Conservation Link
 date: "2026-12-22"
+publishedAt: "2026-12-22T19:35:00.000Z"
 summary: On 10 December 2026, Mato Grosso created the Onça-Pintada (Jaguar) Wildlife Refuge, protecting 45,000 hectares in Brazil’s northern Pantanal and closing a gap in a wider Brazil–Bolivia corridor.
 relatedAnimalSlug: jaguar
 region: South America (Brazil)

@@ -3,6 +3,7 @@ lang: en
 slug: wisdom-returns-midway-2026
 title: "Wisdom, the World’s Oldest Known Banded Wild Bird, Returns to Midway Atoll"
 date: "2026-12-22"
+publishedAt: "2026-12-22T07:56:35.000Z"
 summary: "Wisdom, the Laysan albatross with leg band Z333, returned to Midway Atoll on 6 December 2026. She is likely at least 75 years old."
 relatedAnimalSlug: laysan-albatross
 region: North Pacific

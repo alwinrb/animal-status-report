@@ -3,6 +3,7 @@ lang: es
 slug: wisdom-returns-midway-2026
 title: "Wisdom, el ave silvestre anillada más longeva conocida, regresa a Midway"
 date: "2026-12-22"
+publishedAt: "2026-12-22T07:56:35.000Z"
 summary: "Wisdom, el albatros de Laysan con anilla Z333, regresó a Midway el 6 de diciembre de 2026. Es probable que tenga al menos 75 años."
 relatedAnimalSlug: laysan-albatross
 region: Pacífico Norte

@@ -3,6 +3,7 @@ lang: fr
 slug: wisdom-returns-midway-2026
 title: "Wisdom, le plus vieil oiseau sauvage bagué connu, revient à Midway"
 date: "2026-12-22"
+publishedAt: "2026-12-22T07:56:35.000Z"
 summary: "Wisdom, l’albatros de Laysan bagué Z333, est revenue à Midway le 6 décembre 2026. Elle a probablement au moins 75 ans."
 relatedAnimalSlug: laysan-albatross
 region: Pacifique Nord

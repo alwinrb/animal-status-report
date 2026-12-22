@@ -65,6 +65,7 @@ const reports = defineCollection({
     slug: z.string(),
     title: z.string(),
     date: z.string(),
+    publishedAt: z.string().optional(),
     summary: z.string(),
     relatedAnimalSlug: z.string(),
     conservationContext: z.string(),
