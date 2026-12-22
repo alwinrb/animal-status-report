@@ -1,0 +1,19 @@
+---
+import ReportsIndexView from '../../../views/ReportsIndexView.astro';
+import { reportsLaterPagePaths } from '../../../lib/reports';
+import { parsePageParam } from '../../../lib/pagination';
+
+export async function getStaticPaths() {
+  return reportsLaterPagePaths('en');
+}
+
+const { page: pageParam } = Astro.params;
+const { page } = Astro.props;
+const parsedPage = parsePageParam(pageParam);
+
+if (!parsedPage || parsedPage < 2 || parsedPage !== page) {
+  throw new Error(`Invalid reports page: ${pageParam}`);
+}
+---
+
+<ReportsIndexView lang="en" page={page} />

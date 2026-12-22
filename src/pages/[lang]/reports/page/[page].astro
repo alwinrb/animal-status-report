@@ -1,0 +1,33 @@
+---
+import ReportsIndexView from '../../../../views/ReportsIndexView.astro';
+import { reportsLaterPagePaths } from '../../../../lib/reports';
+import { isTranslatedLang, TRANSLATED_LOCALES } from '../../../../lib/i18n';
+import { parsePageParam } from '../../../../lib/pagination';
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const lang of TRANSLATED_LOCALES) {
+    const pagePaths = await reportsLaterPagePaths(lang);
+    for (const entry of pagePaths) {
+      paths.push({
+        params: { lang, page: entry.params.page },
+        props: entry.props,
+      });
+    }
+  }
+  return paths;
+}
+
+const { lang, page: pageParam } = Astro.params;
+const { page } = Astro.props;
+const parsedPage = parsePageParam(pageParam);
+
+if (!isTranslatedLang(lang)) {
+  throw new Error(`Unsupported locale: ${lang}`);
+}
+if (!parsedPage || parsedPage < 2 || parsedPage !== page) {
+  throw new Error(`Invalid reports page: ${pageParam}`);
+}
+---
+
+<ReportsIndexView lang={lang} page={page} />

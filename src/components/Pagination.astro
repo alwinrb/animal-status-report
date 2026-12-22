@@ -1,0 +1,73 @@
+---
+import { interpolate, t } from '../i18n';
+import type { Lang } from '../lib/i18n';
+import { paginationItems } from '../lib/pagination';
+
+interface Props {
+  lang: Lang;
+  currentPage: number;
+  lastPage: number;
+  firstPageHref: string;
+  pagedHrefPrefix: string;
+  ariaLabel?: string;
+}
+
+const { lang, currentPage, lastPage, firstPageHref, pagedHrefPrefix, ariaLabel } = Astro.props;
+const strings = t(lang);
+const items = paginationItems(currentPage, lastPage);
+
+function hrefFor(page: number): string {
+  if (page <= 1) return firstPageHref;
+  return `${pagedHrefPrefix}${page}/`;
+}
+---
+
+{lastPage > 1 && (
+  <nav class="pagination" aria-label={ariaLabel ?? strings.paginationAria}>
+    {currentPage > 1 ? (
+      <a class="pagination-btn" href={hrefFor(currentPage - 1)} rel="prev">
+        <span aria-hidden="true">&larr;</span>
+        {strings.paginationPrev}
+      </a>
+    ) : (
+      <span class="pagination-btn is-disabled" aria-disabled="true">
+        <span aria-hidden="true">&larr;</span>
+        {strings.paginationPrev}
+      </span>
+    )}
+
+    <ol class="pagination-pages">
+      {items.map((item) => (
+        <li>
+          {item === 'ellipsis' ? (
+            <span class="pagination-ellipsis" aria-hidden="true">&hellip;</span>
+          ) : item === currentPage ? (
+            <span class="pagination-page is-current" aria-current="page">
+              {item}
+            </span>
+          ) : (
+            <a
+              class="pagination-page"
+              href={hrefFor(item)}
+              aria-label={interpolate(strings.paginationPage, { page: item })}
+            >
+              {item}
+            </a>
+          )}
+        </li>
+      ))}
+    </ol>
+
+    {currentPage < lastPage ? (
+      <a class="pagination-btn" href={hrefFor(currentPage + 1)} rel="next">
+        {strings.paginationNext}
+        <span aria-hidden="true">&rarr;</span>
+      </a>
+    ) : (
+      <span class="pagination-btn is-disabled" aria-disabled="true">
+        {strings.paginationNext}
+        <span aria-hidden="true">&rarr;</span>
+      </span>
+    )}
+  </nav>
+)}
