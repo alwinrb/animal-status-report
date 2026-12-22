@@ -1,0 +1,142 @@
+---
+import { t } from '../i18n';
+import type { Lang } from '../lib/i18n';
+import { getIucnCategory } from '../lib/iucn';
+import type { AnimalEntry } from '../lib/encyclopedia';
+import {
+  POPULATION_TRENDS,
+  buildSearchIndex,
+  categoriesForAnimals,
+  regionsForAnimals,
+  serializeSearchIndex,
+  statusesForAnimals,
+} from '../lib/encyclopedia-search';
+
+interface Props {
+  lang: Lang;
+  animals: AnimalEntry[];
+  mode: 'landing' | 'category';
+}
+
+const { lang, animals, mode } = Astro.props;
+const strings = t(lang);
+const isLanding = mode === 'landing';
+const regions = regionsForAnimals(animals, lang);
+const statuses = statusesForAnimals(animals);
+const categories = categoriesForAnimals(animals);
+const index = buildSearchIndex(animals, lang, { includeThreats: isLanding });
+const config = {
+  mode,
+  lang,
+  showingSpecies: strings.showingSpecies,
+  readSpeciesProfile: strings.readSpeciesProfile,
+  iucnRedList: strings.iucnRedList,
+};
+---
+
+<div class="encyclopedia-search-shell" data-encyclopedia-search>
+  <form
+    class:list={['filter-bar', 'is-expanded', !isLanding && 'is-category']}
+    role="search"
+    aria-label={strings.filterAria}
+    onsubmit="return false;"
+  >
+    <div class="filter-field filter-search">
+      <label for="search-input">{strings.searchLabel}</label>
+      <input
+        id="search-input"
+        type="search"
+        placeholder={isLanding ? strings.landingSearchPlaceholder : strings.searchPlaceholder}
+        autocomplete="off"
+        enterkeyhint="search"
+      />
+    </div>
+
+    <div class="filter-controls">
+      {isLanding && (
+        <div class="filter-field">
+          <label for="category-select">{strings.categoryLabel}</label>
+          <select id="category-select">
+            <option value="">{strings.allCategories}</option>
+            {categories.map((category) => (
+              <option value={category}>{strings.categories[category]}</option>
+            ))}
+          </select>
+        </div>
+      )}
+
+      <div class="filter-field">
+        <label for="region-select">{strings.regionLabel}</label>
+        <select id="region-select">
+          <option value="">{strings.allRegions}</option>
+          {regions.map((region) => (
+            <option value={region}>{region}</option>
+          ))}
+        </select>
+      </div>
+
+      <div class="filter-field">
+        <label for="status-select">{strings.statusLabel}</label>
+        <select id="status-select">
+          <option value="">{strings.allStatuses}</option>
+          {statuses.map((code) => (
+            <option value={code}>{code} — {getIucnCategory(code, lang).name}</option>
+          ))}
+        </select>
+      </div>
+
+      <div class="filter-field">
+        <label for="trend-select">{strings.trendFilterLabel}</label>
+        <select id="trend-select">
+          <option value="">{strings.allTrends}</option>
+          {POPULATION_TRENDS.map((trend) => (
+            <option value={trend}>{strings.trends[trend]}</option>
+          ))}
+        </select>
+      </div>
+
+      {isLanding && (
+        <div class="filter-field">
+          <label for="sort-select">{strings.sortLabel}</label>
+          <select id="sort-select">
+            <option value="az">{strings.sortAz}</option>
+            <option value="threatened">{strings.sortThreatened}</option>
+            <option value="updated">{strings.sortUpdated}</option>
+          </select>
+        </div>
+      )}
+    </div>
+
+    <div class="filter-footer">
+      <p
+        class="results-summary filter-live-count"
+        id="filter-live-count"
+        aria-live="polite"
+        hidden
+      ></p>
+      <button id="reset-filters" type="button" class="btn btn-outline-dark filter-reset" hidden>
+        {strings.clearFilters}
+      </button>
+    </div>
+  </form>
+
+  <div id="encyclopedia-default">
+    <slot />
+  </div>
+
+  <div id="encyclopedia-results" hidden>
+    <div class="card-grid-3" id="encyclopedia-results-grid"></div>
+    <div id="empty-state" class="empty-state" hidden>
+      <h3>{strings.noMatchesTitle}</h3>
+      <p>{strings.noMatchesText}</p>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="encyclopedia-search-config" set:html={JSON.stringify(config).replace(/</g, '\\u003c')} />
+<script type="application/json" id="encyclopedia-search-index" set:html={serializeSearchIndex(index)} />
+
+<script>
+  import { initEncyclopediaSearch } from '../scripts/encyclopedia-search';
+  initEncyclopediaSearch();
+</script>
