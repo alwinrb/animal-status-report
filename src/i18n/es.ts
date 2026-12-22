@@ -55,7 +55,7 @@ export const es: UiStrings = {
   pillarSourceTitle: 'Información basada en fuentes',
   pillarSourceText: 'Sin cifras inventadas ni afirmaciones no verificadas. Cada informe de estado y perfil de especie enumera las fuentes primarias de sus datos.',
   pillarGlobalTitle: 'Pensado para crecer en el mundo',
-  pillarGlobalText: 'La enciclopedia está disponible en inglés, neerlandés, español y francés, para que el conocimiento sobre conservación llegue a un público más amplio.',
+  pillarGlobalText: 'Publicado en inglés, neerlandés, español y francés, con la ayuda de Grok para mantener actualizados de forma continua los perfiles de especies, las cifras de población y las noticias de conservación a partir de fuentes primarias.',
   encyclopediaTitle: 'Enciclopedia de vida silvestre',
   encyclopediaDescription: 'Busque en la enciclopedia alineada con la UICN o recórrala por categoría animal y abra después perfiles verificados de mamíferos, aves, reptiles, anfibios, vida marina e invertebrados.',
   encyclopediaEyebrow: 'Enciclopedia',

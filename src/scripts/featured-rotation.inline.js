@@ -1,5 +1,20 @@
 (function rotateFeaturedSpecies() {
   var COUNT = 6;
+  var CATEGORIES = ['mammals', 'birds', 'reptiles', 'amphibians', 'marine-life', 'invertebrates'];
+  var CATEGORY_TO_SLUG = {
+    Mammals: 'mammals',
+    Birds: 'birds',
+    Reptiles: 'reptiles',
+    Amphibians: 'amphibians',
+    'Marine Life': 'marine-life',
+    Invertebrates: 'invertebrates',
+    mammals: 'mammals',
+    birds: 'birds',
+    reptiles: 'reptiles',
+    amphibians: 'amphibians',
+    'marine-life': 'marine-life',
+    invertebrates: 'invertebrates'
+  };
   var grid = document.getElementById('featured-species-grid');
   var poolEl = document.getElementById('featured-species-pool');
   if (!grid || !poolEl) return;
@@ -12,24 +27,86 @@
   }
   if (!Array.isArray(pool) || pool.length === 0) return;
 
-  function utcDayIndex(date) {
-    return Math.floor(
-      Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate()) / 86400000
-    );
+  function utcDateKey(date) {
+    var year = date.getUTCFullYear();
+    var month = String(date.getUTCMonth() + 1).padStart(2, '0');
+    var day = String(date.getUTCDate()).padStart(2, '0');
+    return year + '-' + month + '-' + day;
+  }
+
+  function featuredCategorySlug(category) {
+    return CATEGORY_TO_SLUG[category] || category;
+  }
+
+  function hashSeed(input) {
+    var hash = 0x811c9dc5;
+    for (var i = 0; i < input.length; i += 1) {
+      hash ^= input.charCodeAt(i);
+      hash = Math.imul(hash, 0x01000193);
+    }
+    return hash >>> 0;
+  }
+
+  function compareSlug(a, b) {
+    return a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0;
+  }
+
+  function pickBySeed(items, seed) {
+    return items[hashSeed(seed) % items.length];
+  }
+
+  function shuffleByDate(items, dateKey) {
+    var result = items.slice();
+    for (var i = result.length - 1; i > 0; i -= 1) {
+      var j = hashSeed(dateKey + ':order:' + i) % (i + 1);
+      var current = result[i];
+      result[i] = result[j];
+      result[j] = current;
+    }
+    return result;
   }
 
   function selectDailyFeatured(items, date) {
-    var sorted = items.slice().sort(function (a, b) {
-      return a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0;
-    });
-    var poolSize = sorted.length;
-    var take = Math.min(COUNT, poolSize);
-    var start = (utcDayIndex(date) * take) % poolSize;
-    var selected = [];
-    for (var i = 0; i < take; i += 1) {
-      selected.push(sorted[(start + i) % poolSize]);
+    if (!items.length) return [];
+    var dateKey = utcDateKey(date);
+    var take = Math.min(COUNT, items.length);
+    var byCategory = {};
+    var i;
+    for (i = 0; i < items.length; i += 1) {
+      var slug = featuredCategorySlug(items[i].categorySlug || items[i].category);
+      if (!byCategory[slug]) byCategory[slug] = [];
+      byCategory[slug].push(items[i]);
     }
-    return selected;
+    Object.keys(byCategory).forEach(function (key) {
+      byCategory[key].sort(compareSlug);
+    });
+
+    var selected = [];
+    var selectedSlugs = {};
+    for (i = 0; i < CATEGORIES.length; i += 1) {
+      if (selected.length >= take) break;
+      var group = byCategory[CATEGORIES[i]] || [];
+      if (!group.length) continue;
+      var pick = pickBySeed(group, dateKey + ':' + CATEGORIES[i]);
+      selected.push(pick);
+      selectedSlugs[pick.slug] = true;
+    }
+
+    if (selected.length < take) {
+      var remaining = items.filter(function (item) {
+        return !selectedSlugs[item.slug];
+      }).sort(compareSlug);
+      var fallbackIndex = 0;
+      while (selected.length < take && remaining.length) {
+        var pickIndex = hashSeed(dateKey + ':fallback:' + fallbackIndex) % remaining.length;
+        var fallbackPick = remaining.splice(pickIndex, 1)[0];
+        selected.push(fallbackPick);
+        selectedSlugs[fallbackPick.slug] = true;
+        fallbackIndex += 1;
+      }
+    }
+
+    return shuffleByDate(selected, dateKey);
   }
 
   function fillCard(card, item) {
@@ -76,8 +153,8 @@
   if (cards.length !== selected.length) return;
 
   var alreadyCurrent = true;
-  for (var i = 0; i < selected.length; i += 1) {
-    if (cards[i].getAttribute('data-featured-slug') !== selected[i].slug) {
+  for (var n = 0; n < selected.length; n += 1) {
+    if (cards[n].getAttribute('data-featured-slug') !== selected[n].slug) {
       alreadyCurrent = false;
       break;
     }
