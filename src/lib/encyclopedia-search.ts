@@ -2,14 +2,7 @@ import type { AnimalCategory, PopulationTrend } from '../i18n/types';
 import { t } from '../i18n';
 import { localizePath, type Lang } from './i18n';
 import { getIucnCategory, trendSymbol, type IucnCode } from './iucn';
-import { ANIMAL_CATEGORIES, type AnimalEntry } from './encyclopedia';
-
-export const POPULATION_TRENDS: PopulationTrend[] = [
-  'Increasing',
-  'Stable',
-  'Decreasing',
-  'Unknown',
-];
+import type { AnimalEntry } from './encyclopedia';
 
 export const FILTER_IUCN_CODES: IucnCode[] = ['CR', 'EN', 'VU', 'NT', 'LC'];
 
@@ -105,11 +98,6 @@ export function regionsForAnimals(animals: AnimalEntry[], lang: Lang): string[] 
 export function statusesForAnimals(animals: AnimalEntry[]): IucnCode[] {
   const present = new Set(animals.map((animal) => animal.data.iucnCode));
   return FILTER_IUCN_CODES.filter((code) => present.has(code));
-}
-
-export function categoriesForAnimals(animals: AnimalEntry[]): AnimalCategory[] {
-  const present = new Set(animals.map((animal) => animal.data.category));
-  return ANIMAL_CATEGORIES.filter((category) => present.has(category));
 }
 
 export function buildSearchIndex(

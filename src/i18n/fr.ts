@@ -76,8 +76,6 @@ export const fr: UiStrings = {
   allStatuses: 'Tous les statuts',
   regionLabel: 'Région',
   allRegions: 'Toutes les régions',
-  trendFilterLabel: 'Tendance de population',
-  allTrends: 'Toutes les tendances',
   sortLabel: 'Trier',
   sortAz: 'A–Z',
   sortThreatened: 'Les plus menacées d’abord',
