@@ -1269,6 +1269,46 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); font-weight: 600; }
   color: rgba(247, 243, 236, 0.68);
 }
 
+.footer-follow-heading {
+  margin-top: 1.35rem;
+}
+
+.footer-social {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.45rem;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  color: rgba(247, 243, 236, 0.72);
+  border: 1px solid rgba(198, 151, 73, 0.28);
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.footer-social a:hover,
+.footer-social a:focus-visible {
+  color: var(--gold-light);
+  border-color: rgba(226, 188, 114, 0.72);
+}
+
+.footer-social a:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 2px;
+}
+
+.footer-social svg {
+  width: 0.92rem;
+  height: 0.92rem;
+  display: block;
+}
+
 /* Responsive */
 @media (max-width: 960px) {
   .card-grid-3, .related-animals-grid, .category-grid {

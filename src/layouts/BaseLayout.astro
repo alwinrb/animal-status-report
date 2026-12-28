@@ -3,6 +3,7 @@ import '../styles/global.css';
 import AdSlot from '../components/AdSlot.astro';
 import BrandMark from '../components/BrandMark.astro';
 import LanguageSwitcher from '../components/LanguageSwitcher.astro';
+import SocialLinks from '../components/SocialLinks.astro';
 import { adsense, hasAdSensePublisherId } from '../config/adsense';
 import { analytics, CONSENT_REQUIRED_REGIONS, hasGaMeasurementId } from '../config/analytics';
 import { t } from '../i18n';
@@ -220,6 +221,8 @@ const alternateLinks = LOCALES.map((code) => ({
           <div>
             <h3 class="footer-heading">{strings.footerLanguages}</h3>
             <LanguageSwitcher lang={lang} currentPath={currentPath} variant="footer" />
+            <h3 class="footer-heading footer-follow-heading">{strings.footerFollow}</h3>
+            <SocialLinks lang={lang} />
           </div>
         </div>
 

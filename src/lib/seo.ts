@@ -5,6 +5,11 @@ export const SITE_NAME = 'Animal Status Report';
 export const SITE_LOGO_PATH = '/brand/emblem-256.png';
 export const SITE_EMAIL = 'contact@animalstatusreport.com';
 export const DEFAULT_OG_IMAGE = '/images/og-animal-status-report-1200.jpg';
+export const SOCIAL_PROFILES = {
+  x: 'https://x.com/Animalstatusrep',
+  facebook: 'https://www.facebook.com/animal.status.report',
+} as const;
+export const ORGANIZATION_SAME_AS = [SOCIAL_PROFILES.x, SOCIAL_PROFILES.facebook];
 
 export type JsonLd = Record<string, unknown>;
 
@@ -47,6 +52,7 @@ function publisherOrganization(): JsonLd {
       '@type': 'ImageObject',
       url: absoluteUrl(SITE_LOGO_PATH),
     },
+    sameAs: ORGANIZATION_SAME_AS,
   };
 }
 
@@ -60,6 +66,7 @@ export function homepageJsonLd(lang: Lang): JsonLd[] {
       url: SITE_URL,
       logo: absoluteUrl(SITE_LOGO_PATH),
       email: SITE_EMAIL,
+      sameAs: ORGANIZATION_SAME_AS,
     },
     {
       '@context': 'https://schema.org',
