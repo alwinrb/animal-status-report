@@ -32,6 +32,8 @@ export interface UiStrings {
   footerSocial: string;
   footerSocialX: string;
   footerSocialFacebook: string;
+  footerRss: string;
+  rssFeedTitle: string;
   adLabel: string;
   languageSwitcher: string;
   currentLanguage: string;

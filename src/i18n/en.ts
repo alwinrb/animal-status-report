@@ -28,6 +28,8 @@ export const en: UiStrings = {
   footerSocial: 'Social media',
   footerSocialX: 'Animal Status Report on X',
   footerSocialFacebook: 'Animal Status Report on Facebook',
+  footerRss: 'RSS Feed',
+  rssFeedTitle: 'Animal Status Report Status Reports RSS Feed',
   adLabel: 'Advertisement',
   languageSwitcher: 'Language',
   currentLanguage: 'Current language',

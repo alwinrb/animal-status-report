@@ -111,6 +111,16 @@ const catalogs = {
     if (socialX) socialX.setAttribute('aria-label', strings.footerSocialX);
     const socialFacebook = document.querySelector('.footer-social a[data-social="facebook"]');
     if (socialFacebook) socialFacebook.setAttribute('aria-label', strings.footerSocialFacebook);
+    const socialRss = document.querySelector('.footer-social a[data-social="rss"]');
+    if (socialRss) {
+      socialRss.setAttribute('aria-label', strings.footerRss);
+      socialRss.setAttribute('title', strings.footerRss);
+      socialRss.setAttribute('href', `${prefix}/rss.xml`);
+    }
+    document.querySelectorAll('link[rel="alternate"][type="application/rss+xml"]').forEach((link) => {
+      link.setAttribute('title', strings.rssFeedTitle);
+      link.setAttribute('href', `https://www.animalstatusreport.com${prefix}/rss.xml`);
+    });
 
     document.querySelectorAll('.lang-switch').forEach((el) => {
       el.setAttribute('aria-label', strings.languageSwitcher);

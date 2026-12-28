@@ -16,6 +16,7 @@ import {
   stripLangPrefix,
   type Lang,
 } from '../lib/i18n';
+import { rssFeedPath } from '../lib/rss';
 import { serializeJsonLd, trimMetaDescription, type JsonLd } from '../lib/seo';
 
 interface Props {
@@ -64,6 +65,7 @@ const alternateLinks = LOCALES.map((code) => ({
   hreflang: LANG_META[code].hreflang,
   href: new URL(localizePath(pagePath, code), siteUrl).toString(),
 }));
+const rssHref = new URL(rssFeedPath(lang), siteUrl).toString();
 ---
 
 <!doctype html>
@@ -85,6 +87,7 @@ const alternateLinks = LOCALES.map((code) => ({
       <link rel="alternate" hreflang={alt.hreflang} href={alt.href} />
     ))}
     <link rel="alternate" hreflang="x-default" href={new URL(localizePath(stripLangPrefix(canonicalPath), 'en'), siteUrl).toString()} />
+    <link rel="alternate" type="application/rss+xml" title={strings.rssFeedTitle} href={rssHref} />
     <meta name="generator" content={Astro.generator} />
 
     <!-- Open Graph -->

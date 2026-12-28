@@ -1,6 +1,7 @@
 ---
 import { t } from '../i18n';
 import type { Lang } from '../lib/i18n';
+import { rssFeedPath } from '../lib/rss';
 import { SOCIAL_PROFILES } from '../lib/seo';
 
 interface Props {
@@ -9,6 +10,7 @@ interface Props {
 
 const { lang } = Astro.props;
 const strings = t(lang);
+const rssHref = rssFeedPath(lang);
 ---
 
 <nav class="footer-social" aria-label={strings.footerSocial}>
@@ -37,6 +39,20 @@ const strings = t(lang);
       <path
         fill="currentColor"
         d="M22 12.07C22 6.48 17.52 2 11.93 2S1.86 6.48 1.86 12.07c0 5.02 3.66 9.18 8.44 9.93v-7.03H7.9v-2.9h2.4V9.86c0-2.37 1.4-3.68 3.56-3.68 1.03 0 2.11.18 2.11.18v2.32h-1.19c-1.17 0-1.54.73-1.54 1.48v1.78h2.62l-.42 2.9h-2.2V22c4.78-.75 8.44-4.91 8.44-9.93z"
+      />
+    </svg>
+  </a>
+  <a
+    href={rssHref}
+    aria-label={strings.footerRss}
+    title={strings.footerRss}
+    data-social="rss"
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <circle cx="6.18" cy="17.82" r="2.18" fill="currentColor" />
+      <path
+        fill="currentColor"
+        d="M4 4.44v2.83c7.03 0 12.73 5.7 12.73 12.73h2.83C19.56 10.97 12.59 4 4 4.44zm0 5.66v2.83c3.9 0 7.07 3.17 7.07 7.07h2.83c0-5.47-4.43-9.9-9.9-9.9z"
       />
     </svg>
   </a>
