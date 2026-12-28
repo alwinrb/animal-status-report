@@ -36,7 +36,7 @@ quickFacts:
 heroPhoto:
   src: /images/mallorcan-midwife-toad-hero.jpg
   alt: "Mallorcaanse vroedmeesterpad op een bleke rots, met een gevlekt bruin en crème patroon"
-  caption: "Mallorcaanse vroedmeesterpad (*Alytes muletensis*), plaatselijk ferreret genoemd. Volwassen dieren zijn klein en camouflerend getekend."
+  caption: "Mallorcaanse vroedmeesterpad (Alytes muletensis), plaatselijk ferreret genoemd. Volwassen dieren zijn klein en camouflerend getekend."
   credit: tuurio and wallie
   license: CC BY-SA 3.0
   sourceUrl: https://commons.wikimedia.org/wiki/File%3AAlytes_muletensis.JPG

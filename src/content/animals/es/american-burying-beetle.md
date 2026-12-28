@@ -36,7 +36,7 @@ quickFacts:
 heroPhoto:
   src: /images/american-burying-beetle-hero.jpg
   alt: "Escarabajo enterrador americano sobre hierba, con cuerpo negro, pronoto rojo anaranjado y manchas naranjas en los élitros"
-  caption: "Hembra de escarabajo enterrador americano (*Nicrophorus americanus*) en Block Island, Rhode Island. El pronoto rojo anaranjado ayuda a distinguir la especie."
+  caption: "Hembra de escarabajo enterrador americano (Nicrophorus americanus) en Block Island, Rhode Island. El pronoto rojo anaranjado ayuda a distinguir la especie."
   credit: Blocky1OOO
   license: CC BY-SA 4.0
   sourceUrl: https://commons.wikimedia.org/wiki/File%3ANicrophorus_americanus%2C_American_Burying_Beetle_%28female%29_%E2%80%94_resting_on_grass.jpg

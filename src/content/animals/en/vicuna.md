@@ -35,7 +35,7 @@ quickFacts:
 heroPhoto:
   src: /images/vicuna-hero.jpg
   alt: "Young vicuña cria sitting on dry ground, showing a slender neck and pale chest"
-  caption: Young vicuña (*Vicugna vicugna*). Calves are born with the same slender build and cinnamon-and-white coat as adults.
+  caption: Young vicuña (Vicugna vicugna). Calves are born with the same slender build and cinnamon-and-white coat as adults.
   credit: Kitty Terwolbeck
   license: CC BY 2.0
   sourceUrl: https://commons.wikimedia.org/wiki/File%3AVicugna_vicugna_%2829055158034%29.jpg

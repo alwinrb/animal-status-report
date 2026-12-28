@@ -36,7 +36,7 @@ quickFacts:
 heroPhoto:
   src: /images/american-burying-beetle-hero.jpg
   alt: "Nécrophore américain sur l'herbe, montrant un corps noir, un pronotum rouge orangé et des taches orange sur les élytres"
-  caption: "Nécrophore américain femelle (*Nicrophorus americanus*) sur Block Island, Rhode Island. Le pronotum rouge orangé aide à distinguer l'espèce."
+  caption: "Nécrophore américain femelle (Nicrophorus americanus) sur Block Island, Rhode Island. Le pronotum rouge orangé aide à distinguer l'espèce."
   credit: Blocky1OOO
   license: CC BY-SA 4.0
   sourceUrl: https://commons.wikimedia.org/wiki/File%3ANicrophorus_americanus%2C_American_Burying_Beetle_%28female%29_%E2%80%94_resting_on_grass.jpg

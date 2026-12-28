@@ -35,7 +35,7 @@ quickFacts:
 heroPhoto:
   src: /images/vicuna-hero.jpg
   alt: "Jeune vigogne assise sur un sol sec, avec un cou fin et une poitrine claire"
-  caption: Jeune vigogne (*Vicugna vicugna*). Les petits naissent avec la même silhouette fine et le pelage cannelle et blanc des adultes.
+  caption: Jeune vigogne (Vicugna vicugna). Les petits naissent avec la même silhouette fine et le pelage cannelle et blanc des adultes.
   credit: Kitty Terwolbeck
   license: CC BY 2.0
   sourceUrl: https://commons.wikimedia.org/wiki/File%3AVicugna_vicugna_%2829055158034%29.jpg

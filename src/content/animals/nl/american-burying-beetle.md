@@ -36,7 +36,7 @@ quickFacts:
 heroPhoto:
   src: /images/american-burying-beetle-hero.jpg
   alt: "Amerikaanse doodgraver op gras, met een zwart lichaam, oranjerood halsschild en oranje vlekken op de dekschilden"
-  caption: "Vrouwelijke Amerikaanse doodgraver (*Nicrophorus americanus*) op Block Island, Rhode Island. Het oranjerode halsschild helpt de soort te onderscheiden."
+  caption: "Vrouwelijke Amerikaanse doodgraver (Nicrophorus americanus) op Block Island, Rhode Island. Het oranjerode halsschild helpt de soort te onderscheiden."
   credit: Blocky1OOO
   license: CC BY-SA 4.0
   sourceUrl: https://commons.wikimedia.org/wiki/File%3ANicrophorus_americanus%2C_American_Burying_Beetle_%28female%29_%E2%80%94_resting_on_grass.jpg

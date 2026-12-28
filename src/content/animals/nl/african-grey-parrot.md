@@ -36,7 +36,7 @@ quickFacts:
 heroPhoto:
   src: /images/african-grey-parrot-hero.jpg
   alt: "Close-up van een grijze roodstaartpapegaai met licht gezicht, donkere snavel en geschubd grijs verenkleed"
-  caption: "Grijze roodstaartpapegaai (*Psittacus erithacus*). Het lichte gezicht, de zwarte snavel en de grijze geschubde veren zijn typisch voor de Congo-grijze papegaai."
+  caption: "Grijze roodstaartpapegaai (Psittacus erithacus). Het lichte gezicht, de zwarte snavel en de grijze geschubde veren zijn typisch voor de Congo-grijze papegaai."
   credit: Bloopityboop
   license: CC BY-SA 4.0
   sourceUrl: https://commons.wikimedia.org/wiki/File%3ACongo_Grey_01.jpg
@@ -54,7 +54,7 @@ galleryPhotos:
     license: CC BY-SA 3.0 de
     sourceUrl: https://commons.wikimedia.org/wiki/File%3APsittacus_erithacus_-flying-8a.jpg
 didYouKnow:
-  - "De Timnehpapegaai, vroeger als ondersoort behandeld, wordt nu meestal als aparte soort *Psittacus timneh* erkend."
+  - "De Timnehpapegaai, vroeger als ondersoort behandeld, wordt nu meestal als aparte soort Psittacus timneh erkend."
   - Grijze roodstaartpapegaaien zijn beroemd om vocale mimicry en probleemoplossing.
   - Internationale commerciële handel in wilde vogels is verboden onder CITES-bijlage I.
 relatedAnimals:

@@ -36,7 +36,7 @@ quickFacts:
 heroPhoto:
   src: /images/mugger-crocodile-hero.jpg
   alt: Mugger crocodile resting on a muddy bank beside still water in Ranthambore
-  caption: "Mugger crocodile (*Crocodylus palustris*) in Ranthambore National Park, India. The broad snout is typical of this marsh crocodile."
+  caption: "Mugger crocodile (Crocodylus palustris) in Ranthambore National Park, India. The broad snout is typical of this marsh crocodile."
   credit: Giles Laurent
   license: CC BY-SA 4.0
   sourceUrl: https://commons.wikimedia.org/wiki/File%3A070_Mugger_crocodile_in_Ranthambore_National_Park_Photo_by_Giles_Laurent.jpg

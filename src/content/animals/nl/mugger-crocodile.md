@@ -36,7 +36,7 @@ quickFacts:
 heroPhoto:
   src: /images/mugger-crocodile-hero.jpg
   alt: Moeraskrokodil rustend op een modderige oever naast stil water in Ranthambore
-  caption: "Moeraskrokodil (*Crocodylus palustris*) in Nationaal Park Ranthambore, India. De brede snuit is typisch voor deze moeraskrokodil."
+  caption: "Moeraskrokodil (Crocodylus palustris) in Nationaal Park Ranthambore, India. De brede snuit is typisch voor deze moeraskrokodil."
   credit: Giles Laurent
   license: CC BY-SA 4.0
   sourceUrl: https://commons.wikimedia.org/wiki/File%3A070_Mugger_crocodile_in_Ranthambore_National_Park_Photo_by_Giles_Laurent.jpg

@@ -36,7 +36,7 @@ quickFacts:
 heroPhoto:
   src: /images/american-burying-beetle-hero.jpg
   alt: "American burying beetle on grass, showing a black body, orange-red pronotum, and orange spots on the wing cases"
-  caption: "Female American burying beetle (*Nicrophorus americanus*) on Block Island, Rhode Island. The orange-red pronotum helps distinguish the species."
+  caption: "Female American burying beetle (Nicrophorus americanus) on Block Island, Rhode Island. The orange-red pronotum helps distinguish the species."
   credit: Blocky1OOO
   license: CC BY-SA 4.0
   sourceUrl: https://commons.wikimedia.org/wiki/File%3ANicrophorus_americanus%2C_American_Burying_Beetle_%28female%29_%E2%80%94_resting_on_grass.jpg

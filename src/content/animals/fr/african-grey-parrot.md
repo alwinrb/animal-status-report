@@ -36,7 +36,7 @@ quickFacts:
 heroPhoto:
   src: /images/african-grey-parrot-hero.jpg
   alt: "Gros plan d'un perroquet gris du Gabon montrant la face claire, le bec sombre et le plumage gris écaillé"
-  caption: "Perroquet gris du Gabon (*Psittacus erithacus*). La face claire, le bec noir et les plumes grises écaillées sont typiques du perroquet gris du Congo."
+  caption: "Perroquet gris du Gabon (Psittacus erithacus). La face claire, le bec noir et les plumes grises écaillées sont typiques du perroquet gris du Congo."
   credit: Bloopityboop
   license: CC BY-SA 4.0
   sourceUrl: https://commons.wikimedia.org/wiki/File%3ACongo_Grey_01.jpg
@@ -54,7 +54,7 @@ galleryPhotos:
     license: CC BY-SA 3.0 de
     sourceUrl: https://commons.wikimedia.org/wiki/File%3APsittacus_erithacus_-flying-8a.jpg
 didYouKnow:
-  - "Le perroquet timneh, autrefois traité comme sous-espèce, est désormais généralement reconnu comme une espèce distincte, *Psittacus timneh*."
+  - "Le perroquet timneh, autrefois traité comme sous-espèce, est désormais généralement reconnu comme une espèce distincte, Psittacus timneh."
   - "Les perroquets gris du Gabon sont célèbres pour l'imitation vocale et la résolution de problèmes."
   - "Le commerce international commercial d'oiseaux sauvages est interdit au titre de l'Annexe I de la CITES."
 relatedAnimals:

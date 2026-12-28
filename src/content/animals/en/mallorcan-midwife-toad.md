@@ -36,7 +36,7 @@ quickFacts:
 heroPhoto:
   src: /images/mallorcan-midwife-toad-hero.jpg
   alt: "Mallorcan midwife toad on a pale rock, showing a mottled brown and cream pattern"
-  caption: "Mallorcan midwife toad (*Alytes muletensis*), known locally as the ferreret. Adults are small and cryptically patterned."
+  caption: "Mallorcan midwife toad (Alytes muletensis), known locally as the ferreret. Adults are small and cryptically patterned."
   credit: tuurio and wallie
   license: CC BY-SA 3.0
   sourceUrl: https://commons.wikimedia.org/wiki/File%3AAlytes_muletensis.JPG

@@ -36,7 +36,7 @@ quickFacts:
 heroPhoto:
   src: /images/mugger-crocodile-hero.jpg
   alt: Cocodrilo de las marismas descansando en una orilla fangosa junto a agua quieta en Ranthambore
-  caption: "Cocodrilo de las marismas (*Crocodylus palustris*) en el Parque Nacional de Ranthambore, India. El hocico ancho es típico de este cocodrilo de marisma."
+  caption: "Cocodrilo de las marismas (Crocodylus palustris) en el Parque Nacional de Ranthambore, India. El hocico ancho es típico de este cocodrilo de marisma."
   credit: Giles Laurent
   license: CC BY-SA 4.0
   sourceUrl: https://commons.wikimedia.org/wiki/File%3A070_Mugger_crocodile_in_Ranthambore_National_Park_Photo_by_Giles_Laurent.jpg

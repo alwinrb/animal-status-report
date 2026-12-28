@@ -35,7 +35,7 @@ quickFacts:
 heroPhoto:
   src: /images/vicuna-hero.jpg
   alt: "Jonge vicuña-cria zittend op droge grond, met een slanke nek en lichte borst"
-  caption: Jonge vicuña (*Vicugna vicugna*). Kalveren worden geboren met dezelfde slanke bouw en kaneel-witte vacht als volwassen dieren.
+  caption: Jonge vicuña (Vicugna vicugna). Kalveren worden geboren met dezelfde slanke bouw en kaneel-witte vacht als volwassen dieren.
   credit: Kitty Terwolbeck
   license: CC BY 2.0
   sourceUrl: https://commons.wikimedia.org/wiki/File%3AVicugna_vicugna_%2829055158034%29.jpg

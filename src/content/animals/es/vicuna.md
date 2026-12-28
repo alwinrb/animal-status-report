@@ -35,7 +35,7 @@ quickFacts:
 heroPhoto:
   src: /images/vicuna-hero.jpg
   alt: "Cría joven de vicuña sentada en suelo seco, con cuello esbelto y pecho claro"
-  caption: Cría de vicuña (*Vicugna vicugna*). Las crías nacen con la misma complexión esbelta y el pelaje canela y blanco de los adultos.
+  caption: Cría de vicuña (Vicugna vicugna). Las crías nacen con la misma complexión esbelta y el pelaje canela y blanco de los adultos.
   credit: Kitty Terwolbeck
   license: CC BY 2.0
   sourceUrl: https://commons.wikimedia.org/wiki/File%3AVicugna_vicugna_%2829055158034%29.jpg

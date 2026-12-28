@@ -36,7 +36,7 @@ quickFacts:
 heroPhoto:
   src: /images/african-grey-parrot-hero.jpg
   alt: "Close-up of an African grey parrot showing the pale face, dark bill, and scalloped grey plumage"
-  caption: "African grey parrot (*Psittacus erithacus*). The pale face, black bill, and grey scalloped feathers are typical of the Congo grey parrot."
+  caption: "African grey parrot (Psittacus erithacus). The pale face, black bill, and grey scalloped feathers are typical of the Congo grey parrot."
   credit: Bloopityboop
   license: CC BY-SA 4.0
   sourceUrl: https://commons.wikimedia.org/wiki/File%3ACongo_Grey_01.jpg
@@ -54,7 +54,7 @@ galleryPhotos:
     license: CC BY-SA 3.0 de
     sourceUrl: https://commons.wikimedia.org/wiki/File%3APsittacus_erithacus_-flying-8a.jpg
 didYouKnow:
-  - "The Timneh parrot, once treated as a subspecies, is now usually recognised as a separate species, *Psittacus timneh*."
+  - "The Timneh parrot, once treated as a subspecies, is now usually recognised as a separate species, Psittacus timneh."
   - African grey parrots are famous for vocal mimicry and problem-solving.
   - International commercial trade in wild birds is prohibited under CITES Appendix I.
 relatedAnimals:

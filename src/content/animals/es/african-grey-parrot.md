@@ -36,7 +36,7 @@ quickFacts:
 heroPhoto:
   src: /images/african-grey-parrot-hero.jpg
   alt: "Primer plano de un loro gris africano con cara clara, pico oscuro y plumaje gris escamado"
-  caption: "Loro gris africano (*Psittacus erithacus*). La cara clara, el pico negro y las plumas grises escamadas son típicos del loro gris del Congo."
+  caption: "Loro gris africano (Psittacus erithacus). La cara clara, el pico negro y las plumas grises escamadas son típicos del loro gris del Congo."
   credit: Bloopityboop
   license: CC BY-SA 4.0
   sourceUrl: https://commons.wikimedia.org/wiki/File%3ACongo_Grey_01.jpg
@@ -54,7 +54,7 @@ galleryPhotos:
     license: CC BY-SA 3.0 de
     sourceUrl: https://commons.wikimedia.org/wiki/File%3APsittacus_erithacus_-flying-8a.jpg
 didYouKnow:
-  - "El loro timneh, antes tratado como subespecie, se reconoce ahora por lo general como especie distinta, *Psittacus timneh*."
+  - "El loro timneh, antes tratado como subespecie, se reconoce ahora por lo general como especie distinta, Psittacus timneh."
   - Los loros grises africanos son famosos por la imitación vocal y la resolución de problemas.
   - El comercio internacional comercial de aves silvestres está prohibido bajo el Apéndice I de la CITES.
 relatedAnimals:

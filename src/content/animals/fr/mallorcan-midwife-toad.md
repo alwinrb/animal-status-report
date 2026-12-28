@@ -36,7 +36,7 @@ quickFacts:
 heroPhoto:
   src: /images/mallorcan-midwife-toad-hero.jpg
   alt: "Alyte de Majorque sur une roche pâle, montrant un motif marbré brun et crème"
-  caption: "Alyte de Majorque (*Alytes muletensis*), appelé localement ferreret. Les adultes sont petits et cryptiquement marqués."
+  caption: "Alyte de Majorque (Alytes muletensis), appelé localement ferreret. Les adultes sont petits et cryptiquement marqués."
   credit: tuurio and wallie
   license: CC BY-SA 3.0
   sourceUrl: https://commons.wikimedia.org/wiki/File%3AAlytes_muletensis.JPG
