@@ -76,8 +76,6 @@ export const en: UiStrings = {
   allStatuses: 'All statuses',
   regionLabel: 'Region',
   allRegions: 'All regions',
-  trendFilterLabel: 'Population Trend',
-  allTrends: 'All trends',
   sortLabel: 'Sort',
   sortAz: 'A–Z',
   sortThreatened: 'Most threatened first',

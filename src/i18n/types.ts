@@ -80,8 +80,6 @@ export interface UiStrings {
   allStatuses: string;
   regionLabel: string;
   allRegions: string;
-  trendFilterLabel: string;
-  allTrends: string;
   sortLabel: string;
   sortAz: string;
   sortThreatened: string;

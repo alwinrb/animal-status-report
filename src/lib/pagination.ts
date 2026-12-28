@@ -33,27 +33,27 @@ export function paginateList<T>(
   };
 }
 
-export function paginationItems(current: number, last: number): PaginationItem[] {
-  if (last <= 7) {
+function windowedPaginationItems(
+  current: number,
+  last: number,
+  options: { siblingCount: number; boundaryCount: number; showAllUpTo: number },
+): PaginationItem[] {
+  if (last <= options.showAllUpTo) {
     return Array.from({ length: last }, (_, index) => index + 1);
   }
 
-  const pages = new Set<number>([1, last, current]);
-  for (let page = current - 1; page <= current + 1; page += 1) {
-    if (page > 1 && page < last) pages.add(page);
+  const pages = new Set<number>();
+  for (let page = 1; page <= Math.min(options.boundaryCount, last); page += 1) {
+    pages.add(page);
   }
-  if (current <= 3) {
-    pages.add(2);
-    pages.add(3);
-    pages.add(4);
+  for (let page = Math.max(1, last - options.boundaryCount + 1); page <= last; page += 1) {
+    pages.add(page);
   }
-  if (current >= last - 2) {
-    pages.add(last - 1);
-    pages.add(last - 2);
-    pages.add(last - 3);
+  for (let page = current - options.siblingCount; page <= current + options.siblingCount; page += 1) {
+    if (page >= 1 && page <= last) pages.add(page);
   }
 
-  const sorted = [...pages].filter((page) => page >= 1 && page <= last).sort((a, b) => a - b);
+  const sorted = [...pages].sort((a, b) => a - b);
   const items: PaginationItem[] = [];
   for (let index = 0; index < sorted.length; index += 1) {
     if (index > 0 && sorted[index] - sorted[index - 1] > 1) {
@@ -62,6 +62,29 @@ export function paginationItems(current: number, last: number): PaginationItem[]
     items.push(sorted[index]);
   }
   return items;
+}
+
+export function paginationItems(current: number, last: number): PaginationItem[] {
+  return windowedPaginationItems(current, last, {
+    siblingCount: 1,
+    boundaryCount: 1,
+    showAllUpTo: 7,
+  });
+}
+
+/** Compact window for narrow screens: at most `1 … current … last`. */
+export function compactPaginationItems(current: number, last: number): PaginationItem[] {
+  if (last <= 4) {
+    return Array.from({ length: last }, (_, index) => index + 1);
+  }
+
+  if (current <= 2) {
+    return [1, 2, 3, 'ellipsis', last];
+  }
+  if (current >= last - 1) {
+    return [1, 'ellipsis', last - 2, last - 1, last];
+  }
+  return [1, 'ellipsis', current, 'ellipsis', last];
 }
 
 export function reportsPath(page = 1): string {

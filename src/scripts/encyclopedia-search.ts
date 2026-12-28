@@ -31,6 +31,9 @@ interface SearchConfig {
   showingSpecies: string;
   readSpeciesProfile: string;
   iucnRedList: string;
+  currentCategory: string;
+  encyclopediaHref: string;
+  categoryHrefs: Record<string, string>;
 }
 
 function fold(value: string): string {
@@ -119,6 +122,9 @@ export function initEncyclopediaSearch(): void {
     showingSpecies: 'Showing {visible} of {total} species',
     readSpeciesProfile: 'Read species profile',
     iucnRedList: 'IUCN Red List',
+    currentCategory: '',
+    encyclopediaHref: '/animals/',
+    categoryHrefs: {},
   });
   const index = readJson<SearchItem[]>('encyclopedia-search-index', []);
 
@@ -126,7 +132,6 @@ export function initEncyclopediaSearch(): void {
   const categorySelect = document.getElementById('category-select') as HTMLSelectElement | null;
   const regionSelect = document.getElementById('region-select') as HTMLSelectElement | null;
   const statusSelect = document.getElementById('status-select') as HTMLSelectElement | null;
-  const trendSelect = document.getElementById('trend-select') as HTMLSelectElement | null;
   const sortSelect = document.getElementById('sort-select') as HTMLSelectElement | null;
   const resetBtn = document.getElementById('reset-filters') as HTMLButtonElement | null;
   const liveCount = document.getElementById('filter-live-count');
@@ -138,16 +143,20 @@ export function initEncyclopediaSearch(): void {
   function currentState() {
     return {
       query: fold((searchInput?.value || '').trim()),
-      category: categorySelect?.value || '',
+      category: config.mode === 'landing' ? (categorySelect?.value || '') : '',
       region: regionSelect?.value || '',
       status: statusSelect?.value || '',
-      trend: trendSelect?.value || '',
       sort: (sortSelect?.value || 'az') as SortMode,
     };
   }
 
   function isActive(state: ReturnType<typeof currentState>): boolean {
-    return Boolean(state.query || state.category || state.region || state.status || state.trend);
+    return Boolean(state.query || state.category || state.region || state.status);
+  }
+
+  function navigateToCategory(value: string) {
+    const href = value ? config.categoryHrefs[value] : config.encyclopediaHref;
+    if (href) window.location.assign(href);
   }
 
   function applyFilters() {
@@ -170,8 +179,7 @@ export function initEncyclopediaSearch(): void {
         const matchCategory = !state.category || item.category === state.category;
         const matchRegion = !state.region || item.regions.includes(state.region);
         const matchStatus = !state.status || item.iucnCode === state.status;
-        const matchTrend = !state.trend || item.trend === state.trend;
-        return matchText && matchCategory && matchRegion && matchStatus && matchTrend;
+        return matchText && matchCategory && matchRegion && matchStatus;
       }),
       config.mode === 'landing' ? state.sort : 'az',
       config.lang,
@@ -192,17 +200,23 @@ export function initEncyclopediaSearch(): void {
   }
 
   searchInput?.addEventListener('input', applyFilters);
-  categorySelect?.addEventListener('change', applyFilters);
+  categorySelect?.addEventListener('change', () => {
+    if (config.mode === 'category') {
+      navigateToCategory(categorySelect.value);
+      return;
+    }
+    applyFilters();
+  });
   regionSelect?.addEventListener('change', applyFilters);
   statusSelect?.addEventListener('change', applyFilters);
-  trendSelect?.addEventListener('change', applyFilters);
   sortSelect?.addEventListener('change', applyFilters);
   resetBtn?.addEventListener('click', () => {
     if (searchInput) searchInput.value = '';
-    if (categorySelect) categorySelect.value = '';
+    if (categorySelect) {
+      categorySelect.value = config.mode === 'category' ? config.currentCategory : '';
+    }
     if (regionSelect) regionSelect.value = '';
     if (statusSelect) statusSelect.value = '';
-    if (trendSelect) trendSelect.value = '';
     if (sortSelect) sortSelect.value = 'az';
     applyFilters();
     searchInput?.focus();

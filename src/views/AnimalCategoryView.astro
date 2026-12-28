@@ -82,7 +82,7 @@ const countLabel = animals.length === 1
 
   <section class="section">
     <div class="container">
-      <EncyclopediaSearch lang={lang} animals={animals} mode="category">
+      <EncyclopediaSearch lang={lang} animals={animals} mode="category" currentCategory={category}>
         <p class="results-summary">
           {interpolate(strings.showingCategorySpecies, {
             start: paginated.start,

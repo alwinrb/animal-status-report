@@ -1,7 +1,7 @@
 ---
 import { interpolate, t } from '../i18n';
 import type { Lang } from '../lib/i18n';
-import { paginationItems } from '../lib/pagination';
+import { compactPaginationItems, paginationItems, type PaginationItem } from '../lib/pagination';
 
 interface Props {
   lang: Lang;
@@ -15,6 +15,7 @@ interface Props {
 const { lang, currentPage, lastPage, firstPageHref, pagedHrefPrefix, ariaLabel } = Astro.props;
 const strings = t(lang);
 const items = paginationItems(currentPage, lastPage);
+const compactItems = compactPaginationItems(currentPage, lastPage);
 
 function hrefFor(page: number): string {
   if (page <= 1) return firstPageHref;
@@ -25,19 +26,41 @@ function hrefFor(page: number): string {
 {lastPage > 1 && (
   <nav class="pagination" aria-label={ariaLabel ?? strings.paginationAria}>
     {currentPage > 1 ? (
-      <a class="pagination-btn" href={hrefFor(currentPage - 1)} rel="prev">
+      <a class="pagination-btn" href={hrefFor(currentPage - 1)} rel="prev" aria-label={strings.paginationPrev}>
         <span aria-hidden="true">&larr;</span>
-        {strings.paginationPrev}
+        <span class="pagination-label">{strings.paginationPrev}</span>
       </a>
     ) : (
-      <span class="pagination-btn is-disabled" aria-disabled="true">
+      <span class="pagination-btn is-disabled" aria-disabled="true" aria-label={strings.paginationPrev}>
         <span aria-hidden="true">&larr;</span>
-        {strings.paginationPrev}
+        <span class="pagination-label">{strings.paginationPrev}</span>
       </span>
     )}
 
-    <ol class="pagination-pages">
-      {items.map((item) => (
+    <ol class="pagination-pages pagination-pages-wide">
+      {items.map((item: PaginationItem) => (
+        <li>
+          {item === 'ellipsis' ? (
+            <span class="pagination-ellipsis" aria-hidden="true">&hellip;</span>
+          ) : item === currentPage ? (
+            <span class="pagination-page is-current" aria-current="page">
+              {item}
+            </span>
+          ) : (
+            <a
+              class="pagination-page"
+              href={hrefFor(item)}
+              aria-label={interpolate(strings.paginationPage, { page: item })}
+            >
+              {item}
+            </a>
+          )}
+        </li>
+      ))}
+    </ol>
+
+    <ol class="pagination-pages pagination-pages-compact">
+      {compactItems.map((item: PaginationItem) => (
         <li>
           {item === 'ellipsis' ? (
             <span class="pagination-ellipsis" aria-hidden="true">&hellip;</span>
@@ -59,13 +82,13 @@ function hrefFor(page: number): string {
     </ol>
 
     {currentPage < lastPage ? (
-      <a class="pagination-btn" href={hrefFor(currentPage + 1)} rel="next">
-        {strings.paginationNext}
+      <a class="pagination-btn" href={hrefFor(currentPage + 1)} rel="next" aria-label={strings.paginationNext}>
+        <span class="pagination-label">{strings.paginationNext}</span>
         <span aria-hidden="true">&rarr;</span>
       </a>
     ) : (
-      <span class="pagination-btn is-disabled" aria-disabled="true">
-        {strings.paginationNext}
+      <span class="pagination-btn is-disabled" aria-disabled="true" aria-label={strings.paginationNext}>
+        <span class="pagination-label">{strings.paginationNext}</span>
         <span aria-hidden="true">&rarr;</span>
       </span>
     )}
