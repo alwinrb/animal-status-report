@@ -30,7 +30,7 @@ quickFacts:
   - label: Área de distribución
     value: Endémico de Madagascar
   - label: Localidades
-    value: 1
+    value: "1"
   - label: Movimiento
     value: No migratoria
 heroPhoto:

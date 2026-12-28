@@ -26,7 +26,7 @@ quickFacts:
   - label: Altitud
     value: "867–1.065 m"
   - label: Localidades
-    value: 2
+    value: "2"
   - label: Área de ocupación
     value: 152 km²
   - label: Hábitat principal

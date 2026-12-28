@@ -48,11 +48,11 @@ galleryPhotos:
     license: CC BY-SA 4.0
     sourceUrl: https://commons.wikimedia.org/wiki/File:Sumatran_Orangutan_(Pongo_abelii)_at_Perth_Zoo,_October_2024_02.jpg
   - src: /images/sumatran-orangutan-2.jpg
-    alt: Orangután de Sumatra trepando en un recinto de zoo
-    caption: "Orangután de Sumatra en el zoo de Perth, febrero de 2023."
-    credit: Calistemon
+    alt: Madre y cría de orangután de Sumatra sentadas juntas en un árbol
+    caption: "Madre y cría de orangután de Sumatra semilibres, abril de 2017."
+    credit: Simonsiregar
     license: CC BY-SA 4.0
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Sumatran_Orangutan_(Pongo_abelii)_at_Perth_Zoo,_February_2023_10.jpg
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Orang_Utan_Sumatra.jpg
 didYouKnow:
   - Los orangutanes de Sumatra son casi exclusivamente arborícolas; las hembras prácticamente nunca se desplazan por el suelo.
   - "La estimación poblacional de 2016 es más alta que una cifra anterior de unos 6.600 porque los censos encontraron orangutanes a mayor altitud y en más fragmentos de bosque, no porque la población hubiera crecido."

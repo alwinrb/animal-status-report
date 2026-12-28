@@ -17,7 +17,7 @@ sources:
     url: https://baovanhoa.vn/dau-moc-lich-su-o-cat-ba-chu-vooc-thu-100-chao-doi-giua-dai-ngan.html
     publisher: Báo Văn Hóa (25 December 2026)
   - title: "Tín hiệu vui cuối năm 2026: Quần thể Voọc Cát Bà tiếp tục gia tăng, ghi nhận thêm cá thể mới chào đời"
-    url: https://vuonquocgiacatba.com.vn/tin-tuc-chung
+    url: https://vuonquocgiacatba.com.vn/tin-hieu-vui-cuoi-nam-2026-quan-the-vooc-cat-ba-tiep-tuc-gia-tang-ghi-nhan-them-ca-the-moi-chao-doi
     publisher: Cat Ba National Park (24 December 2026)
   - title: Trachypithecus poliocephalus (Cat Ba Langur) — IUCN Red List Assessment
     url: https://www.iucnredlist.org/species/39871/17959804

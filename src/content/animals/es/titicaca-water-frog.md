@@ -30,7 +30,7 @@ quickFacts:
   - label: Área de distribución
     value: Cuenca del lago Titicaca en Perú y Bolivia
   - label: Localidades
-    value: 1
+    value: "1"
   - label: CITES
     value: Incluido en el Apéndice I de CITES
 heroPhoto:
