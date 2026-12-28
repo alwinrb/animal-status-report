@@ -33,8 +33,13 @@ const config = {
   mode,
   lang,
   showingSpecies: strings.showingSpecies,
+  showingCategorySpecies: strings.showingCategorySpecies,
   readSpeciesProfile: strings.readSpeciesProfile,
   iucnRedList: strings.iucnRedList,
+  paginationAria: strings.paginationAria,
+  paginationPrev: strings.paginationPrev,
+  paginationNext: strings.paginationNext,
+  paginationPage: strings.paginationPage,
   currentCategory: currentCategory ?? '',
   encyclopediaHref: localizePath('/animals/', lang),
   categoryHrefs: Object.fromEntries(
@@ -123,6 +128,7 @@ const config = {
 
   <div id="encyclopedia-results" hidden>
     <div class="card-grid-3" id="encyclopedia-results-grid"></div>
+    <div id="encyclopedia-results-pagination"></div>
     <div id="empty-state" class="empty-state" hidden>
       <h3>{strings.noMatchesTitle}</h3>
       <p>{strings.noMatchesText}</p>
