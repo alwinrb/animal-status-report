@@ -21,6 +21,7 @@ export const nl: UiStrings = {
   footerPrivacy: 'Privacybeleid',
   footerSitemap: 'Sitemap',
   footerLanguages: 'Talen',
+  footerFollow: 'Volg ons',
   footerDefault: 'Standaard',
   footerCopyright: 'Beschermingsstatussen afgestemd op de IUCN Rode Lijst van bedreigde soorten.',
   footerAdNote: 'Advertenties helpen de kosten van deze website te dekken en, waar mogelijk, de bescherming van dieren in het wild te steunen.',

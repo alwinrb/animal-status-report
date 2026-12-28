@@ -21,6 +21,7 @@ export const es: UiStrings = {
   footerPrivacy: 'Política de privacidad',
   footerSitemap: 'Mapa del sitio',
   footerLanguages: 'Idiomas',
+  footerFollow: 'Síguenos',
   footerDefault: 'Predeterminado',
   footerCopyright: 'Los estados de conservación están alineados con la Lista Roja de Especies Amenazadas de la UICN.',
   footerAdNote: 'La publicidad ayuda a cubrir los costes de este sitio y, cuando es posible, a apoyar la protección de los animales en libertad.',

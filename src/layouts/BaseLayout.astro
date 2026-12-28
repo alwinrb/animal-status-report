@@ -221,12 +221,13 @@ const alternateLinks = LOCALES.map((code) => ({
           <div>
             <h3 class="footer-heading">{strings.footerLanguages}</h3>
             <LanguageSwitcher lang={lang} currentPath={currentPath} variant="footer" />
+            <h3 class="footer-heading footer-follow-heading">{strings.footerFollow}</h3>
+            <SocialLinks lang={lang} />
           </div>
         </div>
 
         <div class="footer-bottom">
           <span>&copy; {new Date().getUTCFullYear()} Animal Status Report. {strings.footerCopyright}</span>
-          <SocialLinks lang={lang} />
           <span>animalstatusreport.com &middot; animalstatusreport.org</span>
         </div>
       </div>

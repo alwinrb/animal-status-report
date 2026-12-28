@@ -1259,23 +1259,24 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); font-weight: 600; }
 }
 
 .footer-bottom {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  display: flex;
   align-items: center;
-  gap: 1rem 1.25rem;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
   padding-top: 1.5rem;
   font-size: 0.84rem;
   color: rgba(247, 243, 236, 0.68);
 }
 
-.footer-bottom > span:last-child {
-  justify-self: end;
-  text-align: right;
+.footer-follow-heading {
+  margin-top: 1.35rem;
 }
 
 .footer-social {
   display: flex;
   align-items: center;
+  justify-content: flex-start;
   gap: 0.45rem;
 }
 
@@ -1378,14 +1379,6 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); font-weight: 600; }
 }
 
 @media (max-width: 640px) {
-  .footer-bottom {
-    grid-template-columns: 1fr;
-    justify-items: start;
-  }
-  .footer-bottom > span:last-child {
-    justify-self: start;
-    text-align: left;
-  }
   .site-header .container {
     padding-left: 0.85rem;
     padding-right: 0.85rem;

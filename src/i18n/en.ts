@@ -21,6 +21,7 @@ export const en: UiStrings = {
   footerPrivacy: 'Privacy Policy',
   footerSitemap: 'Sitemap',
   footerLanguages: 'Languages',
+  footerFollow: 'Follow Us',
   footerDefault: 'Default',
   footerCopyright: 'Conservation statuses aligned with the IUCN Red List of Threatened Species.',
   footerAdNote: 'Advertising helps cover the costs of running this site and, where possible, helps support the protection of animals in the wild.',

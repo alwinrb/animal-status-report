@@ -25,6 +25,7 @@ export interface UiStrings {
   footerPrivacy: string;
   footerSitemap: string;
   footerLanguages: string;
+  footerFollow: string;
   footerDefault: string;
   footerCopyright: string;
   footerAdNote: string;
