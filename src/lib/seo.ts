@@ -7,7 +7,7 @@ export const SITE_EMAIL = 'contact@animalstatusreport.com';
 export const DEFAULT_OG_IMAGE = '/images/og-animal-status-report-1200.jpg';
 export const SOCIAL_PROFILES = {
   x: 'https://x.com/Animalstatusrep',
-  facebook: 'https://www.facebook.com/animal.status.report',
+  facebook: 'https://www.facebook.com/AnimalStatusReport/',
 } as const;
 export const ORGANIZATION_SAME_AS = [SOCIAL_PROFILES.x, SOCIAL_PROFILES.facebook];
 
