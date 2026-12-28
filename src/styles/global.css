@@ -766,6 +766,9 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); font-weight: 600; }
 #encyclopedia-results-grid[hidden] {
   display: none !important;
 }
+#encyclopedia-results {
+  scroll-margin-top: 6rem;
+}
 .results-summary {
   font-size: 0.92rem;
   color: var(--ink-muted);
@@ -854,6 +857,18 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); font-weight: 600; }
   font-weight: 600;
   font-size: 0.92rem;
   gap: 0.35rem;
+}
+
+button.pagination-btn,
+button.pagination-page {
+  margin: 0;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 0.92rem;
+  line-height: 1.2;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
 }
 
 .pagination-btn:hover,

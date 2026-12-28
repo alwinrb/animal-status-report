@@ -1,3 +1,11 @@
+import {
+  ANIMALS_PAGE_SIZE,
+  compactPaginationItems,
+  pageCount,
+  paginationItems,
+  type PaginationItem,
+} from '../lib/pagination';
+
 type SearchMode = 'landing' | 'category';
 type SortMode = 'az' | 'threatened' | 'updated';
 
@@ -29,8 +37,13 @@ interface SearchConfig {
   mode: SearchMode;
   lang: string;
   showingSpecies: string;
+  showingCategorySpecies: string;
   readSpeciesProfile: string;
   iucnRedList: string;
+  paginationAria: string;
+  paginationPrev: string;
+  paginationNext: string;
+  paginationPage: string;
   currentCategory: string;
   encyclopediaHref: string;
   categoryHrefs: Record<string, string>;
@@ -98,6 +111,56 @@ function cardHtml(item: SearchItem, config: SearchConfig): string {
   `;
 }
 
+function pageButtonLabel(template: string, page: number): string {
+  return escapeHtml(template.replace('{page}', String(page)));
+}
+
+function pageListHtml(items: PaginationItem[], current: number, pageTemplate: string): string {
+  return items.map((item) => {
+    if (item === 'ellipsis') {
+      return '<li><span class="pagination-ellipsis" aria-hidden="true">&hellip;</span></li>';
+    }
+    if (item === current) {
+      return `<li><span class="pagination-page is-current" aria-current="page">${item}</span></li>`;
+    }
+    return `<li><button type="button" class="pagination-page" data-page="${item}" aria-label="${pageButtonLabel(pageTemplate, item)}">${item}</button></li>`;
+  }).join('');
+}
+
+function paginationControlHtml(
+  direction: 'prev' | 'next',
+  current: number,
+  last: number,
+  label: string,
+): string {
+  const isPrev = direction === 'prev';
+  const enabled = isPrev ? current > 1 : current < last;
+  const page = isPrev ? current - 1 : current + 1;
+  const safeLabel = escapeHtml(label);
+  const arrow = isPrev ? '&larr;' : '&rarr;';
+  const inner = isPrev
+    ? `<span aria-hidden="true">${arrow}</span><span class="pagination-label">${safeLabel}</span>`
+    : `<span class="pagination-label">${safeLabel}</span><span aria-hidden="true">${arrow}</span>`;
+  if (!enabled) {
+    return `<span class="pagination-btn is-disabled" aria-disabled="true" aria-label="${safeLabel}">${inner}</span>`;
+  }
+  return `<button type="button" class="pagination-btn" data-page="${page}" aria-label="${safeLabel}">${inner}</button>`;
+}
+
+function paginationHtml(current: number, last: number, config: SearchConfig): string {
+  if (last <= 1) return '';
+  const wide = pageListHtml(paginationItems(current, last), current, config.paginationPage);
+  const compact = pageListHtml(compactPaginationItems(current, last), current, config.paginationPage);
+  return `
+    <nav class="pagination" aria-label="${escapeHtml(config.paginationAria)}">
+      ${paginationControlHtml('prev', current, last, config.paginationPrev)}
+      <ol class="pagination-pages pagination-pages-wide">${wide}</ol>
+      <ol class="pagination-pages pagination-pages-compact">${compact}</ol>
+      ${paginationControlHtml('next', current, last, config.paginationNext)}
+    </nav>
+  `;
+}
+
 function sortItems(items: SearchItem[], sort: SortMode, lang: string): SearchItem[] {
   const sorted = [...items];
   if (sort === 'threatened') {
@@ -120,8 +183,13 @@ export function initEncyclopediaSearch(): void {
     mode: 'landing',
     lang: 'en',
     showingSpecies: 'Showing {visible} of {total} species',
+    showingCategorySpecies: 'Showing {start}–{end} of {total} species',
     readSpeciesProfile: 'Read species profile',
     iucnRedList: 'IUCN Red List',
+    paginationAria: 'Pagination',
+    paginationPrev: 'Previous',
+    paginationNext: 'Next',
+    paginationPage: 'Page {page}',
     currentCategory: '',
     encyclopediaHref: '/animals/',
     categoryHrefs: {},
@@ -138,7 +206,9 @@ export function initEncyclopediaSearch(): void {
   const defaultView = document.getElementById('encyclopedia-default');
   const resultsView = document.getElementById('encyclopedia-results');
   const resultsGrid = document.getElementById('encyclopedia-results-grid');
+  const paginationEl = document.getElementById('encyclopedia-results-pagination');
   const emptyState = document.getElementById('empty-state');
+  let currentPage = 1;
 
   function currentState() {
     return {
@@ -159,7 +229,15 @@ export function initEncyclopediaSearch(): void {
     if (href) window.location.assign(href);
   }
 
-  function applyFilters() {
+  function scrollToResults() {
+    if (!resultsView) return;
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    resultsView.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+  }
+
+  function applyFilters(options: { resetPage?: boolean; scrollToResults?: boolean } = {}) {
+    if (options.resetPage !== false) currentPage = 1;
+
     const state = currentState();
     const active = isActive(state);
 
@@ -167,9 +245,11 @@ export function initEncyclopediaSearch(): void {
     if (liveCount) liveCount.hidden = !active;
 
     if (!active) {
+      currentPage = 1;
       if (defaultView) defaultView.hidden = false;
       if (resultsView) resultsView.hidden = true;
       if (resultsGrid) resultsGrid.innerHTML = '';
+      if (paginationEl) paginationEl.innerHTML = '';
       return;
     }
 
@@ -185,21 +265,46 @@ export function initEncyclopediaSearch(): void {
       config.lang,
     );
 
+    const lastPage = pageCount(matches.length, ANIMALS_PAGE_SIZE);
+    if (currentPage > lastPage) currentPage = lastPage;
+    const startIndex = (currentPage - 1) * ANIMALS_PAGE_SIZE;
+    const pageItems = matches.slice(startIndex, startIndex + ANIMALS_PAGE_SIZE);
+
     if (defaultView) defaultView.hidden = true;
     if (resultsView) resultsView.hidden = false;
     if (resultsGrid) {
-      resultsGrid.innerHTML = matches.map((item) => cardHtml(item, config)).join('');
+      resultsGrid.innerHTML = pageItems.map((item) => cardHtml(item, config)).join('');
       resultsGrid.hidden = matches.length === 0;
+    }
+    if (paginationEl) {
+      paginationEl.innerHTML = matches.length > 0
+        ? paginationHtml(currentPage, lastPage, config)
+        : '';
     }
     if (emptyState) emptyState.hidden = matches.length > 0;
     if (liveCount) {
-      liveCount.textContent = config.showingSpecies
-        .replace('{visible}', String(matches.length))
-        .replace('{total}', String(index.length));
+      liveCount.textContent = matches.length === 0
+        ? config.showingSpecies
+          .replace('{visible}', '0')
+          .replace('{total}', String(index.length))
+        : config.showingCategorySpecies
+          .replace('{start}', String(startIndex + 1))
+          .replace('{end}', String(startIndex + pageItems.length))
+          .replace('{total}', String(matches.length));
     }
+    if (options.scrollToResults && matches.length > 0) scrollToResults();
   }
 
-  searchInput?.addEventListener('input', applyFilters);
+  paginationEl?.addEventListener('click', (event) => {
+    const button = (event.target as HTMLElement).closest<HTMLButtonElement>('button[data-page]');
+    if (!button || !paginationEl?.contains(button)) return;
+    const nextPage = Number(button.dataset.page);
+    if (!Number.isFinite(nextPage) || nextPage < 1 || nextPage === currentPage) return;
+    currentPage = nextPage;
+    applyFilters({ resetPage: false, scrollToResults: true });
+  });
+
+  searchInput?.addEventListener('input', () => applyFilters());
   categorySelect?.addEventListener('change', () => {
     if (config.mode === 'category') {
       navigateToCategory(categorySelect.value);
@@ -207,9 +312,9 @@ export function initEncyclopediaSearch(): void {
     }
     applyFilters();
   });
-  regionSelect?.addEventListener('change', applyFilters);
-  statusSelect?.addEventListener('change', applyFilters);
-  sortSelect?.addEventListener('change', applyFilters);
+  regionSelect?.addEventListener('change', () => applyFilters());
+  statusSelect?.addEventListener('change', () => applyFilters());
+  sortSelect?.addEventListener('change', () => applyFilters());
   resetBtn?.addEventListener('click', () => {
     if (searchInput) searchInput.value = '';
     if (categorySelect) {
