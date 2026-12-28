@@ -28,6 +28,9 @@ export interface UiStrings {
   footerDefault: string;
   footerCopyright: string;
   footerAdNote: string;
+  footerSocial: string;
+  footerSocialX: string;
+  footerSocialFacebook: string;
   adLabel: string;
   languageSwitcher: string;
   currentLanguage: string;

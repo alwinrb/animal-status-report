@@ -3,6 +3,7 @@ import '../styles/global.css';
 import AdSlot from '../components/AdSlot.astro';
 import BrandMark from '../components/BrandMark.astro';
 import LanguageSwitcher from '../components/LanguageSwitcher.astro';
+import SocialLinks from '../components/SocialLinks.astro';
 import { adsense, hasAdSensePublisherId } from '../config/adsense';
 import { analytics, CONSENT_REQUIRED_REGIONS, hasGaMeasurementId } from '../config/analytics';
 import { t } from '../i18n';
@@ -225,6 +226,7 @@ const alternateLinks = LOCALES.map((code) => ({
 
         <div class="footer-bottom">
           <span>&copy; {new Date().getUTCFullYear()} Animal Status Report. {strings.footerCopyright}</span>
+          <SocialLinks lang={lang} />
           <span>animalstatusreport.com &middot; animalstatusreport.org</span>
         </div>
       </div>

@@ -104,6 +104,13 @@ const catalogs = {
       );
     }
 
+    const socialNav = document.querySelector('.footer-social');
+    if (socialNav) socialNav.setAttribute('aria-label', strings.footerSocial);
+    const socialX = document.querySelector('.footer-social a[data-social="x"]');
+    if (socialX) socialX.setAttribute('aria-label', strings.footerSocialX);
+    const socialFacebook = document.querySelector('.footer-social a[data-social="facebook"]');
+    if (socialFacebook) socialFacebook.setAttribute('aria-label', strings.footerSocialFacebook);
+
     document.querySelectorAll('.lang-switch').forEach((el) => {
       el.setAttribute('aria-label', strings.languageSwitcher);
     });
