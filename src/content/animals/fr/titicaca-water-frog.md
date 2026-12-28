@@ -30,7 +30,7 @@ quickFacts:
   - label: Aire géographique
     value: Bassin du lac Titicaca au Pérou et en Bolivie
   - label: Localités
-    value: 1
+    value: "1"
   - label: CITES
     value: Inscrite à l’Annexe I de la CITES
 heroPhoto:

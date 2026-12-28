@@ -26,7 +26,7 @@ quickFacts:
   - label: Altitude
     value: 867–1 065 m
   - label: Localités
-    value: 2
+    value: "2"
   - label: Zone d’occupation
     value: 152 km²
   - label: Habitat principal

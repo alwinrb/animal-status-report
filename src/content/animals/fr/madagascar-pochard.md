@@ -30,7 +30,7 @@ quickFacts:
   - label: Aire géographique
     value: Endémique de Madagascar
   - label: Localités
-    value: 1
+    value: "1"
   - label: Déplacements
     value: Non migrateur
 heroPhoto:
