@@ -1,12 +1,15 @@
 ---
 import { t } from '../i18n';
-import type { Lang } from '../lib/i18n';
+import type { AnimalCategory } from '../i18n/types';
+import { localizePath, type Lang } from '../lib/i18n';
 import { getIucnCategory } from '../lib/iucn';
-import type { AnimalEntry } from '../lib/encyclopedia';
 import {
-  POPULATION_TRENDS,
+  ANIMAL_CATEGORIES,
+  categoryPath,
+  type AnimalEntry,
+} from '../lib/encyclopedia';
+import {
   buildSearchIndex,
-  categoriesForAnimals,
   regionsForAnimals,
   serializeSearchIndex,
   statusesForAnimals,
@@ -16,21 +19,32 @@ interface Props {
   lang: Lang;
   animals: AnimalEntry[];
   mode: 'landing' | 'category';
+  currentCategory?: AnimalCategory;
 }
 
-const { lang, animals, mode } = Astro.props;
+const { lang, animals, mode, currentCategory } = Astro.props;
 const strings = t(lang);
 const isLanding = mode === 'landing';
 const regions = regionsForAnimals(animals, lang);
 const statuses = statusesForAnimals(animals);
-const categories = categoriesForAnimals(animals);
+const categories = ANIMAL_CATEGORIES;
 const index = buildSearchIndex(animals, lang, { includeThreats: isLanding });
 const config = {
   mode,
   lang,
   showingSpecies: strings.showingSpecies,
+  showingCategorySpecies: strings.showingCategorySpecies,
   readSpeciesProfile: strings.readSpeciesProfile,
   iucnRedList: strings.iucnRedList,
+  paginationAria: strings.paginationAria,
+  paginationPrev: strings.paginationPrev,
+  paginationNext: strings.paginationNext,
+  paginationPage: strings.paginationPage,
+  currentCategory: currentCategory ?? '',
+  encyclopediaHref: localizePath('/animals/', lang),
+  categoryHrefs: Object.fromEntries(
+    categories.map((category) => [category, localizePath(categoryPath(category), lang)]),
+  ),
 };
 ---
 
@@ -53,17 +67,15 @@ const config = {
     </div>
 
     <div class="filter-controls">
-      {isLanding && (
-        <div class="filter-field">
-          <label for="category-select">{strings.categoryLabel}</label>
-          <select id="category-select">
-            <option value="">{strings.allCategories}</option>
-            {categories.map((category) => (
-              <option value={category}>{strings.categories[category]}</option>
-            ))}
-          </select>
-        </div>
-      )}
+      <div class="filter-field">
+        <label for="category-select">{strings.categoryLabel}</label>
+        <select id="category-select">
+          <option value="" selected={!currentCategory}>{strings.allCategories}</option>
+          {categories.map((category) => (
+            <option value={category} selected={category === currentCategory}>{strings.categories[category]}</option>
+          ))}
+        </select>
+      </div>
 
       <div class="filter-field">
         <label for="region-select">{strings.regionLabel}</label>
@@ -81,16 +93,6 @@ const config = {
           <option value="">{strings.allStatuses}</option>
           {statuses.map((code) => (
             <option value={code}>{code} — {getIucnCategory(code, lang).name}</option>
-          ))}
-        </select>
-      </div>
-
-      <div class="filter-field">
-        <label for="trend-select">{strings.trendFilterLabel}</label>
-        <select id="trend-select">
-          <option value="">{strings.allTrends}</option>
-          {POPULATION_TRENDS.map((trend) => (
-            <option value={trend}>{strings.trends[trend]}</option>
           ))}
         </select>
       </div>
@@ -126,6 +128,7 @@ const config = {
 
   <div id="encyclopedia-results" hidden>
     <div class="card-grid-3" id="encyclopedia-results-grid"></div>
+    <div id="encyclopedia-results-pagination"></div>
     <div id="empty-state" class="empty-state" hidden>
       <h3>{strings.noMatchesTitle}</h3>
       <p>{strings.noMatchesText}</p>

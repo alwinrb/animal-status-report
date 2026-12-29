@@ -69,7 +69,7 @@ sources:
     url: https://news.tuoitre.vn/vietnams-cat-ba-langur-population-reaches-100-as-newborn-spotted-in-the-wild-10326122512365263.htm
     publisher: Tuoi Tre News (25 December 2026)
   - title: "Tín hiệu vui cuối năm 2026: Quần thể Voọc Cát Bà tiếp tục gia tăng, ghi nhận thêm cá thể mới chào đời"
-    url: https://vuonquocgiacatba.com.vn/tin-tuc-chung
+    url: https://vuonquocgiacatba.com.vn/tin-hieu-vui-cuoi-nam-2026-quan-the-vooc-cat-ba-tiep-tuc-gia-tang-ghi-nhan-them-ca-the-moi-chao-doi
     publisher: Cat Ba National Park (24 December 2026)
 lastUpdated: "2026-12-28"
 featured: false

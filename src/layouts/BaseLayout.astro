@@ -3,6 +3,7 @@ import '../styles/global.css';
 import AdSlot from '../components/AdSlot.astro';
 import BrandMark from '../components/BrandMark.astro';
 import LanguageSwitcher from '../components/LanguageSwitcher.astro';
+import SocialLinks from '../components/SocialLinks.astro';
 import { adsense, hasAdSensePublisherId } from '../config/adsense';
 import { analytics, CONSENT_REQUIRED_REGIONS, hasGaMeasurementId } from '../config/analytics';
 import { t } from '../i18n';
@@ -15,7 +16,8 @@ import {
   stripLangPrefix,
   type Lang,
 } from '../lib/i18n';
-import { serializeJsonLd, trimMetaDescription, type JsonLd } from '../lib/seo';
+import { rssFeedPath } from '../lib/rss';
+import { serializeJsonLd, SOCIAL_PROFILES, trimMetaDescription, type JsonLd } from '../lib/seo';
 
 interface Props {
   title: string;
@@ -63,6 +65,7 @@ const alternateLinks = LOCALES.map((code) => ({
   hreflang: LANG_META[code].hreflang,
   href: new URL(localizePath(pagePath, code), siteUrl).toString(),
 }));
+const rssHref = new URL(rssFeedPath(lang), siteUrl).toString();
 ---
 
 <!doctype html>
@@ -84,6 +87,7 @@ const alternateLinks = LOCALES.map((code) => ({
       <link rel="alternate" hreflang={alt.hreflang} href={alt.href} />
     ))}
     <link rel="alternate" hreflang="x-default" href={new URL(localizePath(stripLangPrefix(canonicalPath), 'en'), siteUrl).toString()} />
+    <link rel="alternate" type="application/rss+xml" title={strings.rssFeedTitle} href={rssHref} />
     <meta name="generator" content={Astro.generator} />
 
     <!-- Open Graph -->
@@ -94,6 +98,7 @@ const alternateLinks = LOCALES.map((code) => ({
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:image" content={fullOgImage} />
     <meta property="og:locale" content={lang === 'en' ? 'en_US' : lang === 'nl' ? 'nl_NL' : lang === 'es' ? 'es_ES' : 'fr_FR'} />
+    <meta property="article:publisher" content={SOCIAL_PROFILES.facebook} />
 
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -220,6 +225,8 @@ const alternateLinks = LOCALES.map((code) => ({
           <div>
             <h3 class="footer-heading">{strings.footerLanguages}</h3>
             <LanguageSwitcher lang={lang} currentPath={currentPath} variant="footer" />
+            <h3 class="footer-heading footer-follow-heading">{strings.footerFollow}</h3>
+            <SocialLinks lang={lang} />
           </div>
         </div>
 

@@ -48,11 +48,11 @@ galleryPhotos:
     license: CC BY-SA 4.0
     sourceUrl: https://commons.wikimedia.org/wiki/File:Sumatran_Orangutan_(Pongo_abelii)_at_Perth_Zoo,_October_2024_02.jpg
   - src: /images/sumatran-orangutan-2.jpg
-    alt: Orang-outan de Sumatra grimpant dans un enclos de zoo
-    caption: "Orang-outan de Sumatra au zoo de Perth, février 2023."
-    credit: Calistemon
+    alt: Mère et petit orang-outan de Sumatra assis ensemble dans un arbre
+    caption: "Mère et petit orang-outan de Sumatra semi-sauvages, avril 2017."
+    credit: Simonsiregar
     license: CC BY-SA 4.0
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Sumatran_Orangutan_(Pongo_abelii)_at_Perth_Zoo,_February_2023_10.jpg
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Orang_Utan_Sumatra.jpg
 didYouKnow:
   - "Les orangs-outans de Sumatra sont presque exclusivement arboricoles ; les femelles ne se déplacent pratiquement jamais au sol."
   - "L’estimation de population de 2016 est plus élevée qu’un chiffre antérieur d’environ 6 600 parce que les inventaires ont trouvé des orangs-outans à plus haute altitude et dans davantage de parcelles forestières, et non parce que la population avait augmenté."

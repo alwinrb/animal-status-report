@@ -25,9 +25,15 @@ export interface UiStrings {
   footerPrivacy: string;
   footerSitemap: string;
   footerLanguages: string;
+  footerFollow: string;
   footerDefault: string;
   footerCopyright: string;
   footerAdNote: string;
+  footerSocial: string;
+  footerSocialX: string;
+  footerSocialFacebook: string;
+  footerRss: string;
+  rssFeedTitle: string;
   adLabel: string;
   languageSwitcher: string;
   currentLanguage: string;
@@ -74,8 +80,6 @@ export interface UiStrings {
   allStatuses: string;
   regionLabel: string;
   allRegions: string;
-  trendFilterLabel: string;
-  allTrends: string;
   sortLabel: string;
   sortAz: string;
   sortThreatened: string;
