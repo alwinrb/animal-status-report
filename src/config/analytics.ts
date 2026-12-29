@@ -17,7 +17,7 @@
  * so the published consent message can update analytics_storage.
  */
 export const analytics = {
-  measurementId: 'G-6LWQ22YDSK',
+  measurementId: 'G-5SBKHR4ESM',
 } as const;
 
 const MEASUREMENT_ID_PATTERN = /^G-[A-Z0-9]+$/;
