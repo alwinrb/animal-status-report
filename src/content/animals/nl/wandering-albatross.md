@@ -20,7 +20,7 @@ quickFacts:
   - label: Wetenschappelijke naam
     value: Diomedea exulans
   - label: Spanwijdte
-    value: Ongeveer 2,5–3,5 m, een van de langste van alle vogels
+    value: Ongeveer 2,5–3,5 m; de grootste van alle levende vogels
   - label: Lengte
     value: Ongeveer 107–135 cm
   - label: Dieet
@@ -65,7 +65,12 @@ sources:
   - title: "Diomedea exulans (Snowy Albatross) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/22698305/132640680
     publisher: IUCN Red List of Threatened Species (BirdLife International, 2018)
-lastUpdated: "2026-12-22"
+  - title: "Grootste spanwijdte van een levende vogelsoort"
+    url: https://www.guinnessworldrecords.com/world-records/69469-largest-wingspan-of-any-living-species-of-bird
+    publisher: "Guinness World Records"
+seoTitle: "Grote albatros: spanwijdte, leefgebied en bedreiging"
+seoDescription: "De grote albatros (Diomedea exulans) heeft de grootste spanwijdte van alle vogels. Spanwijdte, leefgebied, voortplanting en status: Kwetsbaar."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -96,6 +101,12 @@ Als topaaseter en predator van de oceaan verbindt de grote albatros verre delen 
 Volwassen vogels keren rond november terug naar de kolonies, en eieren worden in december en januari gelegd. De meeste kuikens komen in maart uit en vliegen de volgende december uit. Vogels keren meestal op 5–7-jarige leeftijd terug naar de kolonies en beginnen doorgaans op 10–12-jarige leeftijd te broeden. Succesvolle paren broeden meestal om het jaar.
 
 De IUCN-beoordeling gebruikt een generatielengte van 23,3 jaar. Traag broeden betekent dat sterfte van volwassen vogels door vistuig een langdurig effect heeft.
+
+## Spanwijdte van de grote albatros
+
+De grote albatros heeft de grootste spanwijdte van alle levende vogels. Guinness World Records vermeldt een mannetje dat in 1965 in de Tasmanzee werd gevangen met een spanwijdte van 3,63 m. De meeste volwassen vogels hebben een spanwijdte van ongeveer 2,5–3,5 m. Met de lange, smalle vleugels kan de vogel lange tijd boven de Zuidelijke Oceaan zweven met weinig vleugelslagen.
+
+Hij broedt op Zuid-Georgia en op de eilanden Prince Edward, Crozet, Kerguelen en Macquarie, meestal om het jaar. Hij staat als Kwetsbaar op de Rode Lijst, vooral door sterfte aan haken van de longlinevisserij.
 
 ## Bedreigingen
 

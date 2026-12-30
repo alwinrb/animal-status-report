@@ -20,7 +20,7 @@ quickFacts:
   - label: Scientific Name
     value: Diomedea exulans
   - label: Wingspan
-    value: About 2.5–3.5 m, among the longest of any bird
+    value: About 2.5–3.5 m; the largest of any living bird
   - label: Length
     value: About 107–135 cm
   - label: Diet
@@ -65,7 +65,12 @@ sources:
   - title: "Diomedea exulans (Snowy Albatross) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/22698305/132640680
     publisher: IUCN Red List of Threatened Species (BirdLife International, 2018)
-lastUpdated: "2026-12-22"
+  - title: "Largest wingspan for a bird species (living)"
+    url: https://www.guinnessworldrecords.com/world-records/69469-largest-wingspan-of-any-living-species-of-bird
+    publisher: "Guinness World Records"
+seoTitle: "Wandering Albatross: Wingspan, Habitat and Threats"
+seoDescription: "The wandering albatross (Diomedea exulans) has the largest wingspan of any bird. Wingspan, range, breeding and IUCN status: Vulnerable."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -96,6 +101,12 @@ As a top oceanic scavenger and predator, the wandering albatross links distant p
 Adults return to colonies around November, and eggs are laid in December and January. Most chicks hatch in March and fledge the following December. Birds usually return to colonies at 5–7 years and typically start breeding at 10–12 years. Successful pairs usually breed every other year.
 
 The IUCN assessment uses a generation length of 23.3 years. Slow breeding means adult deaths from fishing gear have a lasting effect.
+
+## Wingspan of the wandering albatross
+
+The wandering albatross has the largest wingspan of any living bird. Guinness World Records records a male caught in the Tasman Sea in 1965 with a wingspan of 3.63 m. Most adults span about 2.5–3.5 m. Long, narrow wings let the bird glide over the Southern Ocean for long periods with little flapping.
+
+It breeds on South Georgia and on the Prince Edward, Crozet, Kerguelen and Macquarie Islands, usually every other year. It is listed as Vulnerable, mainly because of deaths on longline fishing hooks.
 
 ## Threats
 

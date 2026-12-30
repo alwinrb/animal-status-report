@@ -20,7 +20,7 @@ quickFacts:
   - label: Nombre científico
     value: Diomedea exulans
   - label: Envergadura
-    value: Unos 2,5–3,5 m, de las más largas de cualquier ave
+    value: Unos 2,5–3,5 m; la mayor de cualquier ave viva
   - label: Longitud
     value: Unos 107–135 cm
   - label: Dieta
@@ -65,7 +65,12 @@ sources:
   - title: "Diomedea exulans (Snowy Albatross) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/22698305/132640680
     publisher: IUCN Red List of Threatened Species (BirdLife International, 2018)
-lastUpdated: "2026-12-22"
+  - title: "Mayor envergadura de una especie de ave viva"
+    url: https://www.guinnessworldrecords.com/world-records/69469-largest-wingspan-of-any-living-species-of-bird
+    publisher: "Guinness World Records"
+seoTitle: "Albatros viajero: envergadura, hábitat y amenazas"
+seoDescription: "El albatros viajero (Diomedea exulans) tiene la mayor envergadura de todas las aves. Envergadura, distribución, cría y estado: Vulnerable."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -96,6 +101,12 @@ Como carroñero y depredador oceánico de alto nivel, el albatros viajero une pa
 Los adultos regresan a las colonias hacia noviembre, y los huevos se ponen en diciembre y enero. La mayoría de los polluelos eclosionan en marzo y vuelan el diciembre siguiente. Las aves suelen regresar a las colonias a los 5–7 años y por lo general empiezan a criar a los 10–12 años. Las parejas exitosas suelen criar cada dos años.
 
 La evaluación de la UICN usa una duración de generación de 23,3 años. La reproducción lenta hace que las muertes de adultos por artes de pesca tengan un efecto duradero.
+
+## Envergadura del albatros viajero
+
+El albatros viajero tiene la mayor envergadura de todas las aves vivas. Guinness World Records registra un macho capturado en el mar de Tasmania en 1965 con una envergadura de 3,63 m. La mayoría de los adultos miden unos 2,5–3,5 m. Sus alas largas y estrechas le permiten planear sobre el océano Austral durante largos periodos con pocos aleteos.
+
+Cría en Georgia del Sur y en las islas Príncipe Eduardo, Crozet, Kerguelen y Macquarie, por lo general cada dos años. Está clasificado como Vulnerable, sobre todo por la mortalidad en los anzuelos de la pesca con palangre.
 
 ## Amenazas
 

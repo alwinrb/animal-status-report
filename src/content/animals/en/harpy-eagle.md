@@ -65,7 +65,12 @@ sources:
   - title: "Harpia harpyja (Harpy Eagle) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/22695998/197957213
     publisher: IUCN Red List of Threatened Species (BirdLife International, 2021)
-lastUpdated: "2026-12-20"
+  - title: "Harpy Eagle"
+    url: https://peregrinefund.org/projects/harpy-eagle
+    publisher: "The Peregrine Fund"
+seoTitle: "Harpy Eagle: One of the Largest Eagles, With Huge Talons"
+seoDescription: "The harpy eagle (Harpia harpyja) is one of the largest and most powerful eagles, with talons the size of grizzly bear claws. Size, prey and IUCN status."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -96,6 +101,12 @@ As a top predator of the canopy, the harpy eagle takes sloths, monkeys, and othe
 The female usually lays one or two eggs, but pairs typically raise a single chick. Incubation lasts about eight weeks, and the young bird may remain dependent for many months. Breeding attempts are often spaced two or more years apart. The IUCN assessment uses a generation length of 20 years, so three generations span about 60 years.
 
 That slow reproduction means adult survival and nest-tree protection matter more than short bursts of breeding success.
+
+## How big and how strong is the harpy eagle?
+
+The harpy eagle is one of the largest and most powerful eagles. The Peregrine Fund describes talons the size of a grizzly bear’s claws, and says the bird routinely lifts prey heavier than 15 pounds (about 7 kg), sometimes as heavy as the eagle itself. Wingspan is about 1.8–2.2 m, and females, at up to about 9 kg, are much heavier than males.
+
+It hunts sloths, monkeys and other medium-sized animals in the canopy of lowland tropical forest, from southern Mexico to northern Argentina. The IUCN lists it as Vulnerable because of forest loss and hunting.
 
 ## Threats
 

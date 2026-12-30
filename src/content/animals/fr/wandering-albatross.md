@@ -20,7 +20,7 @@ quickFacts:
   - label: Nom scientifique
     value: Diomedea exulans
   - label: Envergure
-    value: Environ 2,5–3,5 m, parmi les plus longues de tous les oiseaux
+    value: Environ 2,5–3,5 m ; la plus grande de tous les oiseaux vivants
   - label: Longueur
     value: Environ 107–135 cm
   - label: Régime
@@ -65,7 +65,12 @@ sources:
   - title: "Diomedea exulans (Snowy Albatross) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/22698305/132640680
     publisher: IUCN Red List of Threatened Species (BirdLife International, 2018)
-lastUpdated: "2026-12-22"
+  - title: "Plus grande envergure d’une espèce d’oiseau vivante"
+    url: https://www.guinnessworldrecords.com/world-records/69469-largest-wingspan-of-any-living-species-of-bird
+    publisher: "Guinness World Records"
+seoTitle: "Albatros hurleur : envergure, habitat et menaces"
+seoDescription: "L'albatros hurleur (Diomedea exulans) a la plus grande envergure de tous les oiseaux. Envergure, répartition, reproduction et statut : Vulnérable."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -96,6 +101,12 @@ En tant que charognard et prédateur océanique de sommet, l’albatros hurleur 
 Les adultes reviennent aux colonies vers novembre, et les œufs sont pondus en décembre et janvier. La plupart des poussins éclosent en mars et s’envolent en décembre suivant. Les oiseaux reviennent généralement aux colonies à 5–7 ans et commencent typiquement à se reproduire à 10–12 ans. Les couples qui réussissent se reproduisent généralement une année sur deux.
 
 L’évaluation de l’UICN utilise une durée de génération de 23,3 ans. Une reproduction lente signifie que les morts d’adultes dues aux engins de pêche ont un effet durable.
+
+## Envergure de l'albatros hurleur
+
+L’albatros hurleur a la plus grande envergure de tous les oiseaux vivants. Le Guinness World Records mentionne un mâle capturé dans la mer de Tasman en 1965 avec une envergure de 3,63 m. La plupart des adultes mesurent environ 2,5 à 3,5 m. Ses ailes longues et étroites lui permettent de planer longtemps au-dessus de l’océan Austral avec peu de battements.
+
+Il se reproduit en Géorgie du Sud et sur les îles du Prince-Édouard, Crozet, Kerguelen et Macquarie, généralement tous les deux ans. Il est classé Vulnérable, surtout à cause de la mortalité sur les hameçons de la pêche à la palangre.
 
 ## Menaces
 

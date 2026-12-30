@@ -65,7 +65,12 @@ sources:
   - title: "Harpia harpyja (Harpy Eagle) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/22695998/197957213
     publisher: IUCN Red List of Threatened Species (BirdLife International, 2021)
-lastUpdated: "2026-12-20"
+  - title: "Harpie féroce"
+    url: https://peregrinefund.org/projects/harpy-eagle
+    publisher: "The Peregrine Fund"
+seoTitle: "Harpie féroce : l'un des plus grands aigles, aux serres énormes"
+seoDescription: "La harpie féroce (Harpia harpyja) est l'un des aigles les plus grands et puissants, aux serres de la taille de griffes de grizzly. Taille, proies et statut."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -96,6 +101,12 @@ En tant que prédateur supérieur de la canopée, la harpie féroce capture pare
 La femelle pond généralement un ou deux œufs, mais les couples élèvent d’ordinaire un seul poussin. L’incubation dure environ huit semaines, et le jeune oiseau peut rester dépendant pendant de nombreux mois. Les tentatives de reproduction sont souvent espacées de deux ans ou plus. L’évaluation de l’UICN utilise une durée de génération de 20 ans, de sorte que trois générations couvrent environ 60 ans.
 
 Cette reproduction lente signifie que la survie des adultes et la protection des arbres de nidification comptent plus que de brefs pics de succès reproducteur.
+
+## Quelle est la taille et la force de la harpie féroce ?
+
+La harpie féroce est l’un des aigles les plus grands et les plus puissants. The Peregrine Fund décrit des serres de la taille des griffes d’un grizzly, et indique que l’oiseau soulève régulièrement des proies de plus de 15 livres (environ 7 kg), parfois aussi lourdes que lui-même. L’envergure est d’environ 1,8 à 2,2 m, et les femelles, jusqu’à environ 9 kg, sont bien plus lourdes que les mâles.
+
+Elle chasse les paresseux, les singes et d’autres animaux de taille moyenne dans la canopée de la forêt tropicale de plaine, du sud du Mexique au nord de l’Argentine. L’UICN la classe Vulnérable en raison de la perte de forêt et de la chasse.
 
 ## Menaces
 
