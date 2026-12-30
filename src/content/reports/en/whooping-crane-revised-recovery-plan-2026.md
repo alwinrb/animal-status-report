@@ -1,13 +1,13 @@
 ---
 lang: en
 slug: whooping-crane-revised-recovery-plan-2026
-title: U.S. Fish and Wildlife Service Opens Comment on a Draft Revised Recovery Plan for the Whooping Crane
-date: '2026-12-21'
-summary: The U.S. Fish and Wildlife Service opened public comment on 1 December 2026 on a draft revised recovery plan for the endangered whooping crane.
+title: "Whooping Cranes Face a New Federal Recovery Draft After a Texas Winter Count Near 540"
+date: "2026-12-21"
+summary: "On 1 December 2026 the U.S. Fish and Wildlife Service opened comment on a draft revised whooping crane recovery plan. The 2025–2026 Aransas survey estimated about 540 birds, and the 2020 Endangered listing is unchanged."
 relatedAnimalSlug: whooping-crane
 region: North America
 topic: Recovery Plan
-conservationContext: The whooping crane (Grus americana) is listed as Endangered (D) on the IUCN Red List, assessed 27 August 2020 and published in 2020, with an increasing trend and a precautionary estimate of 50–249 mature individuals. In the United States the species is listed as endangered. The 2025–2026 aerial survey estimated about 540 whooping cranes, including at least 57 juveniles, in the primary survey area centered on Aransas National Wildlife Refuge. Recovery still depends on protected breeding, wintering, and migration habitat, and on reducing threats such as power-line collisions.
+conservationContext: "The whooping crane (Grus americana) is Endangered (D) on the IUCN Red List, assessed 27 August 2020 and published in 2020, with an increasing trend and a precautionary estimate of 50–249 mature individuals. In the United States the species is listed as endangered. The 2025–2026 aerial survey estimated about 540 whooping cranes, including at least 57 juveniles, in the primary survey area centered on Aransas National Wildlife Refuge. The draft recovery plan is guidance, not a new Red List assessment. Recovery still depends on protected breeding, wintering, and migration habitat, and on reducing threats such as power-line collisions."
 sources:
 - title: Whooping Crane Draft Revised Recovery Plan Available
   url: https://www.fws.gov/press-release/2026-12/whooping-crane-draft-revised-recovery-plan-available
@@ -30,26 +30,28 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Whooping_cranes.jpg
 ---
 
-On 1 December 2026, the U.S. Fish and Wildlife Service announced that a draft revised recovery plan for the endangered whooping crane (*Grus americana*) is available for public comment. The 60-day comment period opened that day and closes on 1 February 2027. Recovery plans are non-regulatory guidance documents that set out a strategy for bringing a listed species to the point where it no longer needs protection under the Endangered Species Act.
+The last self-sustaining wild flock of whooping cranes (*Grus americana*) spends winter on the Texas coast after a long flight from Canadian breeding marshes. On 17 June 2026 the U.S. Fish and Wildlife Service published aerial-survey results for that flock. On 1 December the same agency released a draft rewrite of the federal recovery plan and invited comment through 1 February 2027.
 
-The whooping crane occurs only in North America and is the continent’s tallest bird, with adults approaching 5 feet in height and a wingspan of nearly 8 feet. The last remaining wild migratory flock, the Aransas-Wood Buffalo Population, breeds near and within Wood Buffalo National Park in Canada, migrates through the Canadian Prairie and the United States Great Plains, and winters in coastal marshes on and around Aransas National Wildlife Refuge in Texas. Two reintroduced populations also exist: the Eastern Migratory Population, which migrates between Wisconsin and states to the south, and the Louisiana Non-Migratory Population, which lives year-round in southwestern Louisiana.
+Those two documents answer different questions. The June survey is a winter population estimate. The December draft is a non-binding strategy for moving the species off the U.S. endangered list. Neither document is a new IUCN assessment.
 
-## An Updated Roadmap Since 1980
+## What the winter count showed
 
-The species was listed under federal protection in 1967, and its first recovery plan was issued in 1980. The Service says understanding of the crane, its conservation needs, and the threats it faces has continued to grow since then. The draft revised plan describes actions considered necessary for recovery, establishes downlisting and delisting criteria, and estimates the time and cost of carrying out those actions.
+The winter aerial count put the Aransas flock at about 540 birds, of which at least 57 were juveniles, inside a primary survey block of roughly 190,250 acres. The previous winter’s figure for the same block was 557. The Service treated the gap as within survey error.
 
-Recovery actions in the draft include conserving and restoring breeding grounds, wintering areas, and migration corridors; supporting wetland function at priority sites; reducing human-caused threats; mitigating disease risks; and maintaining populations under human care. The plan also covers support for the reintroduced populations, preservation of genetic diversity, adaptive management, long-term monitoring, and public outreach. Partner-led reintroductions through the Association of Zoos and Aquariums’ Saving Animals From Extinction program include the release of 10 to 20 birds per year and implementation of the conservation breeding program.
+A further 52 birds were recorded outside that core area, using secondary flights, GPS tracking, and public reports sent to Texas Whooper Watch and to the eBird and iNaturalist platforms. Eight of those cranes stayed all winter at the Salt Plains refuge in Oklahoma, the first such winter record for the state. The Service also reported that the Aransas–Wood Buffalo flock has been estimated above 500 birds for more than nine consecutive years, and that the long-term growth rate has averaged 4.24% since 1938.
 
-The Service is accepting comments by mail at the Texas Coastal and Central Plains Ecological Services Field Office, Fort Worth Sub-office, 3233 Curtis Drive, Fort Worth, TX 76116, or by email at fortworth_es@fws.gov.
+The International Crane Foundation gives a different total: about 834 birds, counting captive and wild cranes together, with an increasing trend. That figure is not interchangeable with the Aransas winter survey.
 
-## Winter Survey on the Texas Coast
+## Why a 1980 plan is being rewritten
 
-The recovery-plan announcement sits alongside the Service’s 2025–2026 winter survey results, published on 17 June 2026. Aerial surveys estimated around 540 whooping cranes, including at least 57 juveniles, in the primary survey area of approximately 190,250 acres centered on Aransas National Wildlife Refuge. The previous winter’s survey estimated 557 birds in the same area. The Service said the slight difference is within the margin of error.
+Federal protection dates to 1967, when about 50 birds remained. The first recovery plan followed in 1980. The December draft sets out actions, downlisting and delisting tests, and estimated time and cost. Proposed work includes securing breeding, wintering, and migration habitat; keeping wetlands functioning at priority sites; cutting human-caused deaths; addressing disease; holding a captive population; supporting reintroduced flocks; conserving genetic diversity; monitoring; and public outreach. Partner releases under the zoo association’s Saving Animals From Extinction effort are described as 10 to 20 birds a year, alongside conservation breeding.
 
-Population estimates vary from year to year, but the long-term growth rate of the whooping crane population has averaged 4.24% since 1938. An additional 52 birds were documented outside the primary survey area, drawing on secondary aerial surveys, a GPS tracking study, and sightings reported to Texas Whooper Watch, eBird, and iNaturalist. Eight of those cranes remained at Salt Plains National Wildlife Refuge in Oklahoma all winter, the first overwintering ever recorded in Oklahoma.
+The surviving migratory flock nests in and near Wood Buffalo National Park, crosses the Canadian Prairie and the U.S. Great Plains, and winters in coastal marsh around Aransas. Two reintroduced groups also exist: an eastern migratory flock that moves between Wisconsin and states farther south, and a non-migratory flock in southwestern Louisiana. Adults stand nearly 5 feet tall, with a wingspan close to 8 feet. The June survey notes that wintering birds on the Texas coast feed heavily on blue crab and Carolina wolfberry.
 
-When the species was listed as endangered in 1967, only around 50 birds remained. The Service reported that the Aransas-Wood Buffalo population is stable and has been estimated at over 500 birds for more than nine consecutive years.
+## Status, threats, and how to comment
 
-## Why the Plan Matters Now
+The 2020 IUCN assessment lists the species as Endangered under criterion D, with an increasing trend and a precautionary 50–249 mature individuals. The International Crane Foundation lists the same IUCN category, U.S. endangered status, CITES Appendix I, and CMS Appendix II. The foundation names wetland loss, sea-level rise on the Texas coast, low genetic diversity after the historic bottleneck, power-line collisions, and illegal shooting as continuing threats. In 2021, hunters killed five whooping cranes in Oklahoma in a single incident.
 
-The International Crane Foundation lists the whooping crane as Endangered on the IUCN Red List and as Endangered under the U.S. Endangered Species Act, with CITES Appendix I and CMS Appendix II listings. The foundation identifies wetland loss, sea-level rise on the Texas coast, low genetic diversity after the historic bottleneck, power-line collisions, and illegal shooting as continuing threats. The draft revised plan is the federal roadmap for addressing those pressures across breeding, migration, and wintering habitats while the public comment period remains open.
+Written comments may be mailed to the Fort Worth sub-office at 3233 Curtis Drive, Fort Worth, TX 76116. Email comments go to fortworth_es@fws.gov.
+
+For range, threats, and the current Red List details, see the [whooping crane encyclopedia page](/animals/whooping-crane/).

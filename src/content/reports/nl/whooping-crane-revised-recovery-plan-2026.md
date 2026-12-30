@@ -1,13 +1,13 @@
 ---
 lang: nl
 slug: whooping-crane-revised-recovery-plan-2026
-title: "U.S. Fish and Wildlife Service opent inspraak over een herzien herstelplan voor de trompetkraanvogel"
+title: "Trompetkraanvogels krijgen een nieuw federaal herstelconcept na een wintertelling rond 540 in Texas"
 date: "2026-12-21"
-summary: "De U.S. Fish and Wildlife Service opende op 1 december 2026 een inspraakperiode over een herzien herstelplan voor de bedreigde trompetkraanvogel."
+summary: "Op 1 december 2026 opende de U.S. Fish and Wildlife Service inspraak over een herzien herstelplan voor de trompetkraanvogel. De Aransas-telling van 2025–2026 schatte ongeveer 540 vogels, en de status Bedreigd uit 2020 blijft staan."
 relatedAnimalSlug: whooping-crane
 region: Noord-Amerika
 topic: Herstelplan
-conservationContext: "De trompetkraanvogel (Grus americana) staat als Bedreigd (D) op de IUCN Rode Lijst, beoordeeld op 27 augustus 2020 en gepubliceerd in 2020, met een toenemende trend en een voorzichtige schatting van 50–249 volwassen dieren. In de Verenigde Staten is de soort als endangered beschermd. De vliegtelling van 2025–2026 schatte ongeveer 540 trompetkraanvogels, waaronder minstens 57 jonge vogels, in het primaire telgebied rond Aransas National Wildlife Refuge. Herstel blijft afhankelijk van beschermde broed-, overwinterings- en trekgebieden, en van het verminderen van bedreigingen zoals aanvaringen met hoogspanningslijnen."
+conservationContext: "De trompetkraanvogel (Grus americana) staat als Bedreigd (D) op de IUCN Rode Lijst, beoordeeld op 27 augustus 2020 en gepubliceerd in 2020, met een toenemende trend en een voorzichtige schatting van 50–249 volwassen dieren. In de Verenigde Staten is de soort als endangered beschermd. De vliegtelling van 2025–2026 schatte ongeveer 540 trompetkraanvogels, waaronder minstens 57 jonge vogels, in het primaire telgebied rond Aransas National Wildlife Refuge. Het concept-herstelplan is richtsnoer, geen nieuwe Rode Lijst-beoordeling. Herstel blijft afhankelijk van beschermde broed-, overwinterings- en trekgebieden, en van het verminderen van bedreigingen zoals aanvaringen met hoogspanningslijnen."
 sources:
   - title: "Whooping Crane Draft Revised Recovery Plan Available"
     url: https://www.fws.gov/press-release/2026-12/whooping-crane-draft-revised-recovery-plan-available
@@ -30,26 +30,28 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Whooping_cranes.jpg
 ---
 
-Op 1 december 2026 maakte de U.S. Fish and Wildlife Service bekend dat een ontwerp van een herzien herstelplan voor de bedreigde trompetkraanvogel (*Grus americana*) ter inzage ligt. De inspraakperiode van 60 dagen begon die dag en eindigt op 1 februari 2027. Herstelplannen zijn niet-bindende leidraden met een strategie om een beschermde soort zover te brengen dat bescherming onder de Endangered Species Act niet langer nodig is.
+De laatste zichzelf in stand houdende wilde groep trompetkraanvogels (*Grus americana*) overwintert aan de kust van Texas na een lange vlucht vanuit Canadese broedmoerassen. Op 17 juni 2026 publiceerde de U.S. Fish and Wildlife Service de resultaten van de vliegtelling voor die groep. Op 1 december bracht dezelfde dienst een concept-herschrijving van het federale herstelplan uit en nodigde uit tot inspraak tot 1 februari 2027.
 
-De trompetkraanvogel komt alleen in Noord-Amerika voor en is de langste vogel van het continent. Volwassen vogels worden bijna 1,5 meter hoog en hebben een spanwijdte van bijna 2,4 meter. De laatste wilde trekkende groep, de Aransas-Wood Buffalo-populatie, broedt bij en in Wood Buffalo National Park in Canada, trekt via de Canadese prairie en de Great Plains van de Verenigde Staten, en overwintert in kustmoerassen op en rond Aransas National Wildlife Refuge in Texas. Er zijn ook twee opnieuw geïntroduceerde populaties: de Eastern Migratory Population, die tussen Wisconsin en zuidelijker gelegen staten trekt, en de Louisiana Non-Migratory Population, die het hele jaar in het zuidwesten van Louisiana leeft.
+Die twee documenten beantwoorden verschillende vragen. De junstelling is een winterse populatieschatting. Het decemberconcept is een niet-bindende strategie om de soort van de Amerikaanse lijst van bedreigde soorten te halen. Geen van beide documenten is een nieuwe IUCN-beoordeling.
 
-## Een bijgewerkte routekaart sinds 1980
+## Wat de wintertelling liet zien
 
-De soort kreeg in 1967 federale bescherming, en het eerste herstelplan verscheen in 1980. Volgens de dienst is de kennis over de kraanvogel, zijn beschermingsbehoeften en de bedreigingen sindsdien blijven groeien. Het ontwerp beschrijft maatregelen die nodig worden geacht voor herstel, stelt criteria vast voor verlaging en schrapping van de beschermde status, en schat de tijd en kosten van die maatregelen.
+De winterse vliegtelling zette de Aransas-groep op ongeveer 540 vogels, waarvan minstens 57 jonge vogels, binnen een primair telblok van ruwweg 190.250 acres. Het cijfer van de vorige winter voor hetzelfde blok was 557. De dienst behandelde het verschil als vallend binnen de telfout.
 
-De herstelmaatregelen omvatten het behouden en herstellen van broedgebieden, overwinteringsgebieden en trekroutes; het ondersteunen van wetlandfunctie op prioritaire locaties; het verminderen van door mensen veroorzaakte bedreigingen; het beperken van ziekterisico’s; en het in stand houden van populaties onder menselijke zorg. Het plan behandelt ook steun voor de opnieuw geïntroduceerde populaties, behoud van genetische diversiteit, adaptief beheer, langetermijnmonitoring en voorlichting. Herintroducties onder leiding van partners via het Saving Animals From Extinction-programma van de Association of Zoos and Aquariums omvatten het vrijlaten van 10 tot 20 vogels per jaar en de uitvoering van het fokprogramma.
+Nog eens 52 vogels werden buiten dat kerngebied vastgelegd, met aanvullende vluchten, gps-tracking en publieke meldingen aan Texas Whooper Watch en aan de platforms eBird en iNaturalist. Acht van die kraanvogels bleven de hele winter op het Salt Plains-reservaat in Oklahoma, het eerste winterrecord voor die staat. De dienst meldde ook dat de Aransas–Wood Buffalo-groep al meer dan negen opeenvolgende jaren boven de 500 vogels is geschat, en dat de langetermijngroei sinds 1938 gemiddeld 4,24% bedroeg.
 
-Reacties kunnen per post naar de Texas Coastal and Central Plains Ecological Services Field Office, Fort Worth Sub-office, 3233 Curtis Drive, Fort Worth, TX 76116, of per e-mail naar fortworth_es@fws.gov.
+De International Crane Foundation geeft een ander totaal: ongeveer 834 vogels, waarbij dieren in gevangenschap en in het wild samen worden geteld, met een toenemende trend. Dat cijfer is niet uitwisselbaar met de wintertelling bij Aransas.
 
-## Wintertelling aan de kust van Texas
+## Waarom een plan uit 1980 wordt herschreven
 
-De aankondiging van het herstelplan volgt op de wintertelling van 2025–2026, gepubliceerd op 17 juni 2026. Vliegtellingen schatten ongeveer 540 trompetkraanvogels, waaronder minstens 57 jonge vogels, in het primaire telgebied van ongeveer 190.250 acre rond Aransas National Wildlife Refuge. De telling van de vorige winter schatte 557 vogels in hetzelfde gebied. Volgens de dienst valt het kleine verschil binnen de foutmarge.
+Federale bescherming dateert van 1967, toen ongeveer 50 vogels over waren. Het eerste herstelplan volgde in 1980. Het decemberconcept zet acties, toetsen voor downlisting en delisting, en geschatte tijd en kosten uiteen. Voorgesteld werk omvat het veiligstellen van broed-, overwinterings- en trekhabitat; het functioneren van wetlands op prioritaire plekken; het terugdringen van sterfte door mensen; het aanpakken van ziekte; het aanhouden van een populatie in gevangenschap; steun aan geherintroduceerde groepen; behoud van genetische diversiteit; monitoring; en publieksvoorlichting. Partneruitzettingen in het kader van Saving Animals From Extinction van de dierentuinvereniging worden beschreven als 10 tot 20 vogels per jaar, naast fok in gevangenschap.
 
-De schattingen schommelen van jaar tot jaar, maar de langetermijngroei van de populatie bedraagt sinds 1938 gemiddeld 4,24%. Daarnaast werden 52 vogels buiten het primaire telgebied vastgesteld, op basis van aanvullende vliegtellingen, een gps-onderzoek en meldingen aan Texas Whooper Watch, eBird en iNaturalist. Acht van die kraanvogels bleven de hele winter op Salt Plains National Wildlife Refuge in Oklahoma, de eerste geregistreerde overwintering in die staat.
+De overlevende trekkende groep nestelt in en nabij Wood Buffalo National Park, steekt de Canadese Prairie en de Great Plains van de VS over, en overwintert in kustmoeras rond Aransas. Er bestaan ook twee geherintroduceerde groepen: een oostelijke trekkende groep tussen Wisconsin en zuidelijker staten, en een niet-trekkende groep in zuidwestelijk Louisiana. Volwassen vogels zijn bijna 5 voet lang, met een spanwijdte van bijna 8 voet. De junstelling vermeldt dat overwinterende vogels aan de kust van Texas vooral blauwe krab en Carolina-wolfberry eten.
 
-Toen de soort in 1967 als endangered werd beschermd, waren er nog maar ongeveer 50 vogels over. De dienst meldde dat de Aransas-Wood Buffalo-populatie stabiel is en al meer dan negen opeenvolgende jaren op meer dan 500 vogels wordt geschat.
+## Status, bedreigingen en hoe in te spreken
 
-## Waarom het plan nu telt
+De IUCN-beoordeling van 2020 zet de soort op Bedreigd onder criterium D, met een toenemende trend en een voorzichtige 50–249 volwassen dieren. De International Crane Foundation noemt dezelfde IUCN-categorie, de Amerikaanse endangered-status, CITES-bijlage I en CMS-bijlage II. De stichting noemt verlies van wetland, zeespiegelstijging aan de kust van Texas, lage genetische diversiteit na de historische bottleneck, aanvaringen met hoogspanningslijnen en illegaal afschot als aanhoudende bedreigingen. In 2021 doodden jagers in één incident vijf trompetkraanvogels in Oklahoma.
 
-De International Crane Foundation vermeldt de trompetkraanvogel als Endangered op de IUCN Rode Lijst en als Endangered onder de Amerikaanse Endangered Species Act, met vermeldingen op CITES-bijlage I en CMS-bijlage II. De stichting noemt verlies van wetlands, zeespiegelstijging aan de kust van Texas, geringe genetische diversiteit na de historische bottleneck, aanvaringen met hoogspanningslijnen en illegale beschietingen als aanhoudende bedreigingen. Het ontwerp van het herziene plan is de federale routekaart om die druk aan te pakken in broed-, trek- en overwinteringsgebieden zolang de inspraakperiode loopt.
+Schriftelijke reacties kunnen per post naar het subkantoor in Fort Worth, 3233 Curtis Drive, Fort Worth, TX 76116. E-mailreacties gaan naar fortworth_es@fws.gov.
+
+Voor verspreiding, bedreigingen en de huidige Rode Lijst-gegevens, zie de [encyclopediepagina van de trompetkraanvogel](/nl/animals/whooping-crane/).
