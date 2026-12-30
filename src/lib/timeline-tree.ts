@@ -9,12 +9,15 @@ export interface TreeLine {
 
 export interface TreeSplit {
   id: string;
+  index: number;
   x: number;
   y: number;
   dated: boolean;
   labelX: number;
   labelY: number;
   labelWidth: number;
+  leaderX: number;
+  leaderY: number;
   node: FamilyTreeNode;
 }
 
@@ -27,8 +30,10 @@ export interface TreeTip {
 export interface TimelineTreeLayout {
   width: number;
   height: number;
+  stageRem: number;
   pastX: number;
   todayX: number;
+  trunkY: number;
   plotTop: number;
   plotBottom: number;
   maxMya: number;
@@ -36,7 +41,6 @@ export interface TimelineTreeLayout {
   lines: TreeLine[];
   splits: TreeSplit[];
   tips: TreeTip[];
-  rowHeight: number;
 }
 
 function isLeaf(node: FamilyTreeNode): boolean {
@@ -50,6 +54,14 @@ function collectLeaves(node: FamilyTreeNode, leaves: FamilyTreeNode[] = []): Fam
   }
   for (const child of node.children!) collectLeaves(child, leaves);
   return leaves;
+}
+
+function collectSplits(node: FamilyTreeNode, splits: FamilyTreeNode[] = []): FamilyTreeNode[] {
+  if (!isLeaf(node)) {
+    splits.push(node);
+    for (const child of node.children!) collectSplits(child, splits);
+  }
+  return splits;
 }
 
 function oldestSplit(node: FamilyTreeNode): number {
@@ -74,69 +86,150 @@ function tickStep(maxMya: number): number {
   return 5;
 }
 
+function parentSplit(root: FamilyTreeNode, leafId: string): FamilyTreeNode | undefined {
+  if (isLeaf(root)) return undefined;
+  for (const child of root.children!) {
+    if (child.id === leafId) return root;
+    const found = parentSplit(child, leafId);
+    if (found) return found;
+  }
+  return undefined;
+}
+
 export function layoutTimelineTree(root: FamilyTreeNode): TimelineTreeLayout {
   const width = 360;
-  const pastX = 16;
-  const todayX = 172;
-  const rowHeight = 168;
-  const plotTop = 28;
+  const pastX = 18;
+  const todayX = 200;
   const leaves = collectLeaves(root);
-  const height = plotTop + leaves.length * rowHeight + 52;
-  const plotBottom = plotTop + leaves.length * rowHeight;
-  const maxMya = niceMax(Math.max(oldestSplit(root) * 1.15, 1));
+  const aboveCount = Math.max(1, Math.ceil(leaves.length / 2));
+  const compact = leaves.length <= 2;
+  const upperLabelBand = compact ? 0 : 108;
+  const lowerLabelBand = compact ? 70 : 96;
+  const lowerLeafGap = compact ? 0 : 118;
 
-  const xFor = (mya: number) => todayX - (mya / maxMya) * (todayX - pastX);
-  const leafY = new Map<string, number>();
-  leaves.forEach((leaf, index) => {
-    leafY.set(leaf.id, plotTop + index * rowHeight + rowHeight / 2);
+  const leafY: number[] = [];
+  if (compact) {
+    leafY.push(58);
+  } else {
+    leafY.push(58);
+    for (let index = 1; index < aboveCount; index += 1) {
+      leafY.push(leafY[0] + upperLabelBand + 24 + (index - 1) * 56);
+    }
+  }
+
+  const lastUpperY = leafY[aboveCount - 1] ?? 36;
+  const trunkY = lastUpperY + (compact ? 40 : 36);
+  const lowerStart = trunkY + (compact ? lowerLabelBand + 32 : 42);
+  for (let index = aboveCount; index < leaves.length; index += 1) {
+    leafY.push(lowerStart + (index - aboveCount) * lowerLeafGap);
+  }
+
+  const lowerLabelCount = compact ? Math.max(1, collectSplits(root).length) : Math.max(0, collectSplits(root).length - 1);
+  const labelStackBottom = compact
+    ? trunkY + 14 + lowerLabelCount * lowerLabelBand
+    : trunkY + 14 + lowerLabelCount * lowerLabelBand;
+  const lastLeafY = leafY[leafY.length - 1] ?? trunkY + 40;
+  const plotTop = 34;
+  const plotBottom = Math.max(lastLeafY, labelStackBottom) + 22;
+  const height = plotBottom + 28;
+  const stageRem = compact ? 18.5 : 36;
+  const maxMya = niceMax(Math.max(oldestSplit(root) * 1.15, 1));
+  const xFor = (mya: number) => todayX - (Math.min(mya, maxMya) / maxMya) * (todayX - pastX);
+
+  const splitNodes = collectSplits(root).sort((a, b) => (b.splitMya ?? -1) - (a.splitMya ?? -1));
+  const splitX = new Map<string, number>();
+  splitNodes.forEach((node, index) => {
+    if (typeof node.splitMya === 'number') {
+      splitX.set(node.id, xFor(node.splitMya));
+      return;
+    }
+    const previous = index === 0 ? maxMya : (splitNodes[index - 1].splitMya ?? maxMya * 0.7);
+    const next = splitNodes[index + 1]?.splitMya ?? 0;
+    splitX.set(node.id, xFor((previous + next) / 2));
   });
 
   const lines: TreeLine[] = [];
-  const splits: TreeSplit[] = [];
   const tips: TreeTip[] = [];
+  const firstSplitX = splitNodes.length ? (splitX.get(splitNodes[0].id) ?? pastX) : pastX;
+  const lastSplitX = splitNodes.length ? (splitX.get(splitNodes[splitNodes.length - 1].id) ?? pastX) : pastX;
+  lines.push({ x1: pastX, y1: trunkY, x2: Math.max(firstSplitX, lastSplitX), y2: trunkY });
 
-  function nodeAge(node: FamilyTreeNode, parentAge: number): number {
-    if (typeof node.splitMya === 'number') return node.splitMya;
-    if (isLeaf(node)) return node.extinct ? (node.extinctMya ?? 0) : 0;
-    return Math.max(parentAge * 0.55, 0.15);
-  }
+  leaves.forEach((leaf, index) => {
+    const y = leafY[index] ?? plotTop;
+    const split = parentSplit(root, leaf.id);
+    const x = split ? (splitX.get(split.id) ?? pastX) : pastX;
+    const endX = leaf.extinct || leaf.iucnCode === 'EX'
+      ? xFor(leaf.extinctMya ?? Math.max((split?.splitMya ?? 1) * 0.35, 0.2))
+      : todayX;
+    lines.push({ x1: x, y1: trunkY, x2: x, y2: y });
+    lines.push({ x1: x, y1: y, x2: endX, y2: y });
+    tips.push({ x: endX, y, node: leaf });
+  });
 
-  function place(node: FamilyTreeNode, parentAge: number, parentX: number): { y: number; x: number } {
-    if (isLeaf(node)) {
-      const y = leafY.get(node.id) ?? plotTop;
-      const endX = node.extinct ? xFor(node.extinctMya ?? Math.min(parentAge * 0.35, maxMya)) : todayX;
-      lines.push({ x1: parentX, y1: y, x2: endX, y2: y });
-      tips.push({ x: endX, y, node });
-      return { y, x: endX };
+  const downwardXs = tips
+    .filter((tip) => tip.y > trunkY)
+    .map((tip) => {
+      const split = parentSplit(root, tip.node.id);
+      return split ? (splitX.get(split.id) ?? todayX) : todayX;
+    });
+  const leftmostDownX = downwardXs.length ? Math.min(...downwardXs) : todayX;
+  const leftPocketWidth = leftmostDownX - 28;
+
+  const splits: TreeSplit[] = splitNodes.map((node, index) => {
+    const x = splitX.get(node.id) ?? pastX;
+    const placeAbove = !compact && index === 0;
+    const placeRightOfSplit = compact || leftPocketWidth < 96;
+    if (placeAbove) {
+      const labelX = Math.min(x + 12, todayX - 108);
+      const labelY = (leafY[0] ?? 34) + 12;
+      return {
+        id: node.id,
+        index: index + 1,
+        x,
+        y: trunkY,
+        dated: typeof node.splitMya === 'number',
+        labelX,
+        labelY,
+        labelWidth: Math.max(96, todayX - labelX - 8),
+        leaderX: labelX,
+        leaderY: trunkY,
+        node,
+      };
     }
 
-    const age = nodeAge(node, parentAge || maxMya);
-    const x = xFor(age);
-    const childPlaces = node.children!.map((child) => place(child, age, x));
-    const ys = childPlaces.map((child) => child.y);
-    const y = (Math.min(...ys) + Math.max(...ys)) / 2;
-    lines.push({ x1: parentX, y1: y, x2: x, y2: y });
-    lines.push({ x1: x, y1: Math.min(...ys), x2: x, y2: Math.max(...ys) });
-    for (const child of childPlaces) {
-      lines.push({ x1: x, y1: child.y, x2: x, y2: child.y });
+    const lowerIndex = compact ? index : index - 1;
+    const labelY = trunkY + 12 + lowerIndex * lowerLabelBand;
+    if (placeRightOfSplit) {
+      const labelX = Math.min(x + 12, todayX - 100);
+      return {
+        id: node.id,
+        index: index + 1,
+        x,
+        y: trunkY,
+        dated: typeof node.splitMya === 'number',
+        labelX,
+        labelY,
+        labelWidth: Math.max(92, todayX - labelX - 8),
+        leaderX: labelX,
+        leaderY: labelY + 8,
+        node,
+      };
     }
 
-    const labelWidth = todayX - 16;
-    splits.push({
+    return {
       id: node.id,
+      index: index + 1,
       x,
-      y,
+      y: trunkY,
       dated: typeof node.splitMya === 'number',
       labelX: 6,
-      labelY: y + 10,
-      labelWidth,
+      labelY,
+      labelWidth: Math.max(88, leftPocketWidth),
+      leaderX: 6 + Math.max(88, leftPocketWidth),
+      leaderY: labelY + 8,
       node,
-    });
-    return { y, x };
-  }
-
-  const rootAge = typeof root.splitMya === 'number' ? root.splitMya : maxMya;
-  place(root, rootAge, pastX);
+    };
+  });
 
   const step = tickStep(maxMya);
   const ticks = [];
@@ -145,8 +238,10 @@ export function layoutTimelineTree(root: FamilyTreeNode): TimelineTreeLayout {
   return {
     width,
     height,
+    stageRem,
     pastX,
     todayX,
+    trunkY,
     plotTop,
     plotBottom,
     maxMya,
@@ -154,6 +249,5 @@ export function layoutTimelineTree(root: FamilyTreeNode): TimelineTreeLayout {
     lines,
     splits,
     tips,
-    rowHeight,
   };
 }

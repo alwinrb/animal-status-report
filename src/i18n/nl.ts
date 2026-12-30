@@ -220,7 +220,7 @@ export const nl: UiStrings = {
   storyAliveToday: 'Leeft nu',
   storyExtinct: 'Uitgestorven',
   storySplitDateUnknown: 'Splitstijd onbekend',
-  storyTreeLegendSplit: 'Een gouden stip markeert wanneer twee groepen dieren zich splitsten.',
+  storyTreeLegendSplit: 'Een gouden stip laat zien wanneer twee groepen dieren uit elkaar gingen.',
   storyTreeLegendAlive: 'Een open cirkel markeert een soort die nu nog leeft.',
   storyTreeLegendExtinct: 'Een vierkant markeert een uitgestorven soort.',
   storyDashedLegend: 'Een stippellijn markeert een gat van meerdere jaren of een andere telmethode.',
