@@ -68,7 +68,12 @@ sources:
   - title: "Sei whale and Arabian oryx recoveries highlight conservation wins – IUCN Red List"
     url: https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red
     publisher: IUCN (3 December 2026)
-lastUpdated: "2026-12-20"
+  - title: "Oryx d’Arabie"
+    url: https://www.ead.gov.ae/en/Discover-Our-Biodiversity/Mammals/Arabian-oryx
+    publisher: "Environment Agency – Abu Dhabi"
+seoTitle: "Oryx d'Arabie : l'antilope blanche du désert revenue"
+seoDescription: "L'oryx d'Arabie a disparu de l'état sauvage dans les années 1970 et est revenu grâce à la réintroduction. Caractéristiques, habitat et statut : Quasi menacé."
+lastUpdated: "2026-12-30"
 featured: true
 ---
 
@@ -101,6 +106,12 @@ Leur rétablissement soutient aussi les programmes de gardes, la protection de l
 Les femelles mettent généralement bas un seul petit après une gestation d’environ huit à neuf mois. Les petits peuvent se tenir debout peu après la naissance et restent près du troupeau. L’évaluation de l’UICN utilise une durée de génération de 5,8 ans.
 
 Parce que la population sauvage mondiale est encore petite et répartie entre des sites isolés, chaque naissance réussie compte pour la diversité génétique autant que pour les effectifs.
+
+## Comment l'oryx d'Arabie est revenu
+
+Au début des années 1970, la chasse avait éliminé les derniers oryx d’Arabie sauvages. Après la disparition de l’espèce à l’état sauvage, le cheikh Zayed ben Sultan Al Nahyane, fondateur des Émirats arabes unis, a lancé un programme de conservation qui a aidé à la maintenir en captivité. Les premiers retours dans la nature ont commencé à Oman en 1982, suivis par l’Arabie saoudite, Israël et les Émirats. Des populations réintroduites répondant aux critères vivent aujourd’hui dans ces quatre pays, et en décembre 2026 l’UICN a fait passer l’espèce de Vulnérable à Quasi menacé.
+
+L’oryx est adapté à la vie dans le désert, avec un pelage blanc, de larges sabots pour le sable mou et de longues cornes presque droites portées par les deux sexes.
 
 ## Menaces
 

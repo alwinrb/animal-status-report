@@ -64,7 +64,15 @@ sources:
   - title: "Dendroaspis polylepis (Black Mamba) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/177584/15627370
     publisher: IUCN Red List of Threatened Species (Branch et al., 2021)
-lastUpdated: "2026-12-23"
+  - title: "Snelste slang op het land"
+    url: https://www.guinnessworldrecords.com/world-records/70269-fastest-land-snake
+    publisher: "Guinness World Records"
+  - title: "Dendroaspis polylepis (zwarte mamba)"
+    url: https://animaldiversity.org/accounts/Dendroaspis_polylepis/
+    publisher: "Animal Diversity Web, University of Michigan"
+seoTitle: "Zwarte mamba (black mamba): gif, snelheid en lengte"
+seoDescription: "De zwarte mamba, of black mamba (Dendroaspis polylepis), is de langste gifslang van Afrika. Gif, snelheid, lengte, leefgebied en IUCN-status."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -87,6 +95,14 @@ Als predator van knaagdieren en andere kleine gewervelden helpt de mamba prooipo
 ## Voortplanting en levenscyclus
 
 Vrouwtjes leggen eieren op warme, vochtige plekken zoals holle stammen of termietenheuvels. Jongen zijn vanaf de geboorte giftig. Voortplantingsgegevens over het hele verspreidingsgebied blijven beperkt.
+
+## Hoe gevaarlijk en hoe snel is de zwarte mamba?
+
+De zwarte mamba dankt zijn naam aan de donkere binnenkant van de bek; het lichaam is olijf- tot grijsbruin. Volwassen dieren worden vaak 2–3 m lang, en grote slangen kunnen meer dan 4 m halen.
+
+Guinness World Records noemt de zwarte mamba de snelste slang op het land, met 16–19 km/u in korte spurten op vlak terrein. Meestal probeert hij te vluchten. In het nauw gedreven kan hij het voorlijf oprichten, een smalle kap spreiden en de bek openen om de donkere binnenkant te tonen.
+
+Het gif is zeer krachtig, en een beet kan een mens doden. Een beet is een medisch noodgeval dat snel ziekenhuiszorg en antiserum vereist. De meeste beten gebeuren wanneer de slang wordt verrast of niet kan wegkomen.
 
 ## Bedreigingen
 

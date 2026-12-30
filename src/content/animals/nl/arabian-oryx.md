@@ -68,7 +68,12 @@ sources:
   - title: "Sei whale and Arabian oryx recoveries highlight conservation wins – IUCN Red List"
     url: https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red
     publisher: IUCN (3 December 2026)
-lastUpdated: "2026-12-20"
+  - title: "Arabische oryx"
+    url: https://www.ead.gov.ae/en/Discover-Our-Biodiversity/Mammals/Arabian-oryx
+    publisher: "Environment Agency – Abu Dhabi"
+seoTitle: "Arabische oryx: de witte woestijnantilope die terugkeerde"
+seoDescription: "De Arabische oryx verdween in de jaren 70 uit het wild en keerde terug door herintroductie. Kenmerken, leefgebied en status: Gevoelig."
+lastUpdated: "2026-12-30"
 featured: true
 ---
 
@@ -101,6 +106,12 @@ Hun herstel ondersteunt ook rangerprogramma’s, habitatbescherming en grensover
 Vrouwtjes krijgen meestal één kalf na een draagtijd van ongeveer acht tot negen maanden. Kalveren kunnen kort na de geboorte staan en blijven dicht bij de kudde. De IUCN-beoordeling gebruikt een generatielengte van 5,8 jaar.
 
 Omdat de wereldwijde wilde populatie nog klein is en verdeeld over geïsoleerde locaties, telt elke geslaagde geboorte voor genetische diversiteit én voor aantallen.
+
+## Hoe de Arabische oryx terugkeerde
+
+Begin jaren 70 had de jacht de laatste wilde Arabische oryxen uitgeroeid. Nadat de soort uit het wild was verdwenen, startte sjeik Zayed bin Sultan Al Nahyan, oprichter van de Verenigde Arabische Emiraten, een beschermingsprogramma dat hielp de soort in gevangenschap in leven te houden. De eerste terugkeer naar het wild begon in 1982 in Oman, gevolgd door Saoedi-Arabië, Israël en de VAE. Kwalificerende geherintroduceerde populaties leven nu in die vier landen, en in december 2026 zette de IUCN de soort van Kwetsbaar op Gevoelig.
+
+De oryx is gebouwd voor het woestijnleven, met een witte vacht, brede hoeven voor zacht zand en lange, bijna rechte horens die beide geslachten dragen.
 
 ## Bedreigingen
 

@@ -68,7 +68,12 @@ sources:
   - title: "Sei whale and Arabian oryx recoveries highlight conservation wins – IUCN Red List"
     url: https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red
     publisher: IUCN (3 December 2026)
-lastUpdated: "2026-12-20"
+  - title: "Arabian oryx"
+    url: https://www.ead.gov.ae/en/Discover-Our-Biodiversity/Mammals/Arabian-oryx
+    publisher: "Environment Agency – Abu Dhabi"
+seoTitle: "Arabian Oryx: The White Desert Antelope That Came Back"
+seoDescription: "The Arabian oryx vanished from the wild in the 1970s and returned through reintroduction. Appearance, habitat, and IUCN status: Near Threatened."
+lastUpdated: "2026-12-30"
 featured: true
 ---
 
@@ -101,6 +106,12 @@ Their recovery also supports ranger programs, habitat protection, and cross-bord
 Females usually give birth to a single calf after a gestation of roughly eight to nine months. Calves can stand soon after birth and stay close to the herd. The IUCN assessment uses a generation length of 5.8 years.
 
 Because the global wild population is still small and split among isolated sites, each successful birth matters for genetic diversity as well as numbers.
+
+## How the Arabian oryx came back
+
+Hunting removed the last wild Arabian oryx by the early 1970s. After the species disappeared from the wild, Sheikh Zayed bin Sultan Al Nahyan, founder of the United Arab Emirates, launched a conservation programme that helped keep the species alive in captivity. The first returns to the wild began in Oman in 1982, followed by Saudi Arabia, Israel and the UAE. Qualifying reintroduced populations now live in those four countries, and in December 2026 the IUCN moved the species from Vulnerable to Near Threatened.
+
+The oryx is built for desert life, with a white coat, broad hooves for soft sand, and long, nearly straight horns carried by both sexes.
 
 ## Threats
 

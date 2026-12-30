@@ -64,7 +64,15 @@ sources:
   - title: "Dendroaspis polylepis (Black Mamba) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/177584/15627370
     publisher: IUCN Red List of Threatened Species (Branch et al., 2021)
-lastUpdated: "2026-12-23"
+  - title: "Fastest land snake"
+    url: https://www.guinnessworldrecords.com/world-records/70269-fastest-land-snake
+    publisher: "Guinness World Records"
+  - title: "Dendroaspis polylepis (Black Mamba)"
+    url: https://animaldiversity.org/accounts/Dendroaspis_polylepis/
+    publisher: "Animal Diversity Web, University of Michigan"
+seoTitle: "Black Mamba: Venom, Speed, Size and Danger"
+seoDescription: "The black mamba (Dendroaspis polylepis) is Africa's longest venomous snake. How dangerous it is, how fast it moves, its size, habitat and IUCN status."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -87,6 +95,14 @@ As a predator of rodents and other small vertebrates, the mamba helps regulate p
 ## Reproduction & Life Cycle
 
 Females lay eggs in warm, humid sites such as hollow logs or termite mounds. Hatchlings are venomous from birth. Range-wide breeding data remain limited.
+
+## How dangerous and how fast is the black mamba?
+
+The black mamba is named for the dark lining of its mouth; the body is olive to grey-brown. Adults often reach 2–3 m, and large snakes can exceed 4 m.
+
+Guinness World Records lists the black mamba as the fastest land snake, at 16–19 km/h in short bursts on level ground. It usually tries to escape. If cornered it may lift the front of the body, spread a narrow hood and open the mouth to show the dark lining.
+
+The venom is highly potent, and a bite can kill a person. A bite is a medical emergency that needs urgent hospital care and antivenom. Most bites happen when the snake is surprised or cannot get away.
 
 ## Threats
 
