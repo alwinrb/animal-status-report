@@ -31,30 +31,32 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_male_Rio_Negro_2.JPG
 ---
 
-On 10 December 2026, the Government of Mato Grosso state in Brazil, supported by Panthera and a global coalition of philanthropic funders, officially created the Onça-Pintada (Jaguar) Wildlife Refuge in Brazil’s northern Pantanal wetlands. The designation was made in Cuiabá by decree of the state governor and environment secretary.
+The Brazilian state of Mato Grosso created a jaguar wildlife refuge on 10 December 2026, closing a gap between two existing parks in the northern Pantanal. The designation matters because this wetland holds one of the world’s densest jaguar populations, yet most of the land is privately owned and only a small share is formally protected.
 
-The refuge protects 45,000 hectares (111,000 acres) centered on the Cuiabá River Complex. It connects Brazil’s Pantanal Matogrossense National Park and Encontro das Águas State Park, closing a gap between those two protected areas.
+The new reserve, named Onça-Pintada, covers 45,000 hectares (111,000 acres) around the Cuiabá River. It sits between two existing protected blocks — the national park of Pantanal Matogrossense and the state park of Encontro das Águas — so animals can move between them without crossing an unprotected gap. The state governor and environment secretary signed the decree in Cuiabá. Panthera and a group of international donors backed the plan.
 
-## A Missing Link in a Brazilian Conservation Mosaic
+## A Brazilian block of 600,000 hectares
 
-The new refuge adds the missing link to a 600,000-hectare (1.48 million-acre) interconnected Brazilian conservation mosaic. That mosaic also connects Guirá State Park, Taiamã Ecological Station, three private reserves, and the Bahía dos Guató and Perigara Indigenous territories. Panthera estimates that the newly connected region hosts about 1,000 jaguars on the Brazilian side alone.
+With the refuge in place, Panthera describes a joined Brazilian conservation block of 600,000 hectares. That block also takes in Guirá State Park, Taiamã Ecological Station, three private reserves, and the Indigenous territories of Bahía dos Guató and Perigara. Panthera estimates about 1,000 jaguars on the Brazilian side of this newly linked landscape.
 
-The Pantanal is the world’s largest tropical wetland and holds one of the highest jaguar densities. Panthera notes that about 90% of the Pantanal is privately owned, mostly for cattle ranching, and that only about 5% is formally protected. The Wildlife Refuge category under Brazil’s National System of Nature Conservation Units allows managed economic activities and traditional livelihoods alongside biodiversity protection, including scientific research, ecotourism, and environmental education.
+The Pantanal is the largest tropical wetland on Earth. Panthera says about 90 percent of it is privately owned, mostly as cattle ranches, and only about 5 percent is formally protected. Rainforest Trust gives similar figures: more than 90 percent private land and less than 5 percent under formal protection. A wildlife refuge under Brazil’s national protected-area system can still allow research, low-impact tourism, environmental education and traditional livelihoods, including open-range grazing rather than clearing forest.
 
-## A Transboundary Corridor with Bolivia
+The refuge was assembled from two ranches bought for the project, São José Velho and Porto Jofre, plus part of Panthera’s 10,000-hectare Jofre Velho property, a research base used since 2014 for work on conflict between cats and cattle.
 
-Connected with Bolivia’s 2.9-million-hectare San Matías Integrated Management Natural Area, and extending toward Otuquis National Park, the refuge helps secure a 3.5-million-hectare transboundary South American corridor. Panthera describes that corridor as larger than Belgium.
+## How large is the cross-border corridor?
 
-The Pew Charitable Trusts notes that once the broader Brazil–Bolivia network is fully implemented, the corridor could span 4.45 million hectares (11 million acres), providing one of the world’s largest areas of continuous protected jaguar habitat.
+Sources do not use one figure for the wider Brazil–Bolivia landscape. Panthera says the Brazilian block plus Bolivia’s 2.9-million-hectare San Matías reserve forms a 3.5-million-hectare corridor, larger than Belgium. Rainforest Trust describes a connected landscape of 8.6 million acres across the two countries, which is close to Panthera’s 3.5 million hectares. The Pew Charitable Trusts says that once the broader network is fully in place, including Bolivia’s Otuquis National Park, the corridor could reach 4.45 million hectares (11 million acres).
 
-## Funding Through 2030 and a Longer-Term Trust
+Pew also notes that keeping rivers, grassland and forest joined lets jaguars move through their range and helps other wetland wildlife, including giant otters, hyacinth macaws, marsh deer and pampas deer.
 
-Establishment and management through 2030 are backed by a collective $15 million philanthropic investment. Named supporters include The Pew Charitable Trusts, Rainforest Trust, Wyss Foundation, Oak Foundation, Hans Wilsdorf Foundation, Cartier Philanthropy, Ayers Wild Cat Conservation Trust, and others. Panthera and the Brazilian Biodiversity Fund (FUNBIO) are establishing a long-term trust fund intended to finance refuge management after the initial sinking fund is spent down.
+## Money through 2030, then a longer trust
 
-## Benefits Beyond Jaguars
+A collective philanthropic package of $15 million is meant to establish the refuge and run it through 2030. Named supporters include Pew, Rainforest Trust, the Wyss Foundation, Oak Foundation, Hans Wilsdorf Foundation, Cartier Philanthropy, Ayers Wild Cat Conservation Trust and others. Panthera and FUNBIO, a Brazilian conservation finance body, plan a longer-term trust so management can continue after the first fund is spent.
 
-Protecting wetland connectivity also benefits co-occurring Pantanal wildlife, including giant otters (*Pteronura brasiliensis*), hyacinth macaws (*Anodorhynchus hyacinthinus*), marsh deer, and pampas deer. The Pew Charitable Trusts notes that keeping rivers, natural grasslands, and forests connected will allow jaguars to move freely while supporting these other species that share the ecosystem.
+Governor Otaviano Pivetta said landowners were to be compensated before the unit was established. Environment secretary Mauren Lazzaretti said a dedicated management fund would support fire brigades and other running costs.
 
-## Conservation Status of the Jaguar
+## The jaguar is still Near Threatened
 
-The jaguar (*Panthera onca*) is listed as Near Threatened (A2cd) on the IUCN Red List, assessed on 5 August 2016 and published in 2017. The population trend is Decreasing. The species is threatened by deforestation, wildfires, habitat fragmentation, and illegal hunting. Near Threatened means the jaguar is close to qualifying as Vulnerable. Securing connected Pantanal habitat is one of the measures that can help keep remaining strongholds intact.
+The jaguar (*Panthera onca*) remains Near Threatened (A2cd) on the IUCN Red List. The assessment is dated 5 August 2016 and was published in 2017, with a Decreasing trend. It suspected a 20–25 percent decline over three generations and warned that the species may soon qualify as Vulnerable. Forest loss, fire, fragmentation and illegal hunting still drive that pressure. The new refuge is a habitat measure. It does not change the Red List listing.
+
+For natural history, range and the current Red List details, see the [jaguar encyclopedia page](/animals/jaguar/).
