@@ -66,7 +66,12 @@ sources:
   - title: "Birgus latro (Coconut Crab) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/2811/126813586
     publisher: IUCN Red List of Threatened Species (Cumberlidge, 2020)
-lastUpdated: "2026-12-22"
+  - title: "A Mighty Claw: Pinching Force of the Coconut Crab"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5120803/
+    publisher: "Oka, Tomita & Miyamoto, PLOS ONE (2016)"
+seoTitle: "Coconut Crab: Where It Lives, What It Eats and Size"
+seoDescription: "The coconut crab (Birgus latro) is the world's largest land arthropod. Where it lives, what it eats, how big it gets, and why it is Vulnerable."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -95,6 +100,14 @@ Coconut crabs are important scavengers and seed predators on oceanic islands. By
 ## Reproduction & Life Cycle
 
 Mating occurs on land. Females carry eggs and later release larvae into the sea. Larvae spend about four to six weeks in the ocean before settling and moving ashore. Juveniles may use shells for a time, then abandon them. Growth is slow, and adults can live for decades.
+
+## Where coconut crabs live and what they eat
+
+Coconut crabs live on tropical islands of the Indian and Pacific Oceans, from the east coast of Africa through Indonesia, Micronesia, Melanesia and Polynesia as far east as Pitcairn. Adults live on land, usually within a few kilometres of the sea, in coastal forest, on rocky shores and inland, from sea level to about 300 m.
+
+They eat fruit, nuts and seeds, including coconuts that they can open with their claws, and they also scavenge. A 2016 study in *PLOS ONE* measured pinching forces of up to 1,765 newtons in wild crabs and estimated about 3,300 newtons for a 4 kg crab, stronger than the bite of most land predators. Large adults can weigh more than 4 kg and span about a metre across the legs.
+
+The IUCN lists the species as Vulnerable, mainly because of harvest for food, habitat loss and introduced predators.
 
 ## Threats
 

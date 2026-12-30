@@ -66,7 +66,12 @@ sources:
   - title: "Birgus latro (Coconut Crab) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/2811/126813586
     publisher: IUCN Red List of Threatened Species (Cumberlidge, 2020)
-lastUpdated: "2026-12-22"
+  - title: "A Mighty Claw: knijpkracht van de kokoskrab"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5120803/
+    publisher: "Oka, Tomita & Miyamoto, PLOS ONE (2016)"
+seoTitle: "Kokoskrab: waar hij leeft, wat hij eet en hoe groot hij is"
+seoDescription: "De kokoskrab (Birgus latro) is de grootste landgeleedpotige ter wereld. Waar hij leeft, wat hij eet, hoe groot hij wordt en waarom hij Kwetsbaar is."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -95,6 +100,14 @@ Kokoskrabben zijn belangrijke aaseters en zaadpredatoren op oceanische eilanden.
 ## Voortplanting en levenscyclus
 
 Paring gebeurt op het land. Vrouwtjes dragen eieren en laten later larven vrij in zee. Larven brengen ongeveer vier tot zes weken in de oceaan door voordat ze zich vestigen en aan land gaan. Jongen kunnen een tijd schelpen gebruiken en laten die daarna achter. Groei is traag, en volwassen dieren kunnen decennia leven.
+
+## Waar kokoskrabben leven en wat ze eten
+
+Kokoskrabben leven op tropische eilanden in de Indische en Stille Oceaan, van de oostkust van Afrika via Indonesië, Micronesië, Melanesië en Polynesië tot Pitcairn in het oosten. Volwassen dieren leven op het land, meestal binnen enkele kilometers van zee, in kustbos, op rotskusten en in het binnenland, van zeeniveau tot ongeveer 300 m.
+
+Ze eten fruit, noten en zaden, waaronder kokosnoten die ze met hun scharen kunnen openen, en ze ruimen ook aas op. Een studie uit 2016 in *PLOS ONE* mat knijpkrachten tot 1.765 newton bij wilde krabben en schatte ongeveer 3.300 newton voor een krab van 4 kg, sterker dan de beet van de meeste landroofdieren. Grote volwassen dieren kunnen meer dan 4 kg wegen en een pootspanwijdte van ongeveer een meter hebben.
+
+De IUCN classificeert de soort als Kwetsbaar, vooral door vangst voor voedsel, habitatverlies en geïntroduceerde predatoren.
 
 ## Bedreigingen
 

@@ -68,7 +68,12 @@ sources:
   - title: "African Penguin on the Brink of Extinction"
     url: https://www.birdlife.org/news/2024/11/20/african-penguin-on-the-brink-of-extinction/
     publisher: BirdLife International (20 November 2024)
-lastUpdated: "2026-12-22"
+  - title: "Pingüino africano"
+    url: https://www.birdlife.org.za/red-list/african-penguin/
+    publisher: "BirdLife South Africa"
+seoTitle: "Pingüino africano (pingüino del Cabo): hábitat y estado"
+seoDescription: "El pingüino africano, o pingüino del Cabo, cría solo en Namibia y Sudáfrica. Dónde vive, cómo reconocerlo y por qué está en peligro crítico."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -99,6 +104,14 @@ Como ave marina buceadora de persecución, el pingüino africano es un depredado
 Las parejas suelen poner dos huevos. Ambos progenitores incuban y luego vigilan y alimentan a los polluelos. La cría puede ocurrir en distintos momentos del año según la colonia. La escasez de alimento reduce el éxito reproductor y puede hacer que los adultos se salten la cría.
 
 La evaluación de 2024 usó recuentos recientes de colonias y tendencias proyectadas a lo largo de tres generaciones.
+
+## ¿Dónde viven los pingüinos africanos?
+
+El pingüino africano se reproduce solo en Namibia y Sudáfrica. Las colonias están en islas y en algunos puntos del continente, y las aves se alimentan en la corriente de Benguela. Entre las colonias continentales conocidas están Boulders Beach, cerca de Ciudad del Cabo, y Stony Point. También se le llama pingüino del Cabo, y en inglés *jackass penguin* por su reclamo parecido al rebuzno de un burro.
+
+Es un pingüino de tamaño medio, de unos 60–70 cm de altura, con una banda negra en el pecho y una mancha rosada de piel sobre cada ojo.
+
+Los recuentos de 2023 hallaron unas 9.900 parejas reproductoras. En 2024 la UICN clasificó la especie como En peligro crítico tras un declive muy rápido, debido sobre todo a la escasez de alimento.
 
 ## Amenazas
 

@@ -68,7 +68,12 @@ sources:
   - title: "African Penguin on the Brink of Extinction"
     url: https://www.birdlife.org/news/2024/11/20/african-penguin-on-the-brink-of-extinction/
     publisher: BirdLife International (20 November 2024)
-lastUpdated: "2026-12-22"
+  - title: "African Penguin"
+    url: https://www.birdlife.org.za/red-list/african-penguin/
+    publisher: "BirdLife South Africa"
+seoTitle: "African Penguin: Where It Lives and Why It Is Endangered"
+seoDescription: "The African penguin, or jackass penguin, breeds only in Namibia and South Africa. Where it lives, how to recognise it, and why it is Critically Endangered."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -99,6 +104,14 @@ As a pursuit-diving seabird, the African penguin is a predator of small pelagic 
 Pairs usually lay two eggs. Both parents incubate and later guard and feed the chicks. Breeding can occur at different times of year depending on the colony. Food shortage reduces breeding success and can cause adults to skip breeding.
 
 The 2024 assessment used recent colony counts and projected trends over three generations.
+
+## Where African penguins live
+
+The African penguin breeds only in Namibia and South Africa. Colonies sit on islands and at a few mainland sites, and the birds feed in the Benguela Current. Well-known mainland colonies include Boulders Beach near Cape Town and Stony Point. The species is also called the jackass penguin because of its donkey-like call, and in Spanish the *pingüino del Cabo*.
+
+It is a medium-sized penguin, about 60–70 cm tall, with a black band across the chest and a pink patch of skin above each eye.
+
+Counts in 2023 found about 9,900 breeding pairs. In 2024 the IUCN listed the species as Critically Endangered after a very rapid decline, driven mainly by food shortage.
 
 ## Threats
 

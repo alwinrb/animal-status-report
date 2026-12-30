@@ -68,7 +68,12 @@ sources:
   - title: "African Penguin on the Brink of Extinction"
     url: https://www.birdlife.org/news/2024/11/20/african-penguin-on-the-brink-of-extinction/
     publisher: BirdLife International (20 November 2024)
-lastUpdated: "2026-12-22"
+  - title: "Afrikaanse pinguïn"
+    url: https://www.birdlife.org.za/red-list/african-penguin/
+    publisher: "BirdLife South Africa"
+seoTitle: "Afrikaanse pinguïn: waar leeft de pinguïn van Afrika?"
+seoDescription: "De Afrikaanse pinguïn broedt alleen in Namibië en Zuid-Afrika. Waar hij leeft, hoe je hem herkent en waarom hij ernstig bedreigd is."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -99,6 +104,14 @@ Als achtervolgingsduikende zeevogel is de Afrikaanse pinguïn een predator van k
 Paren leggen meestal twee eieren. Beide ouders broeden en bewaken en voeden later de kuikens. Broeden kan op verschillende tijden van het jaar plaatsvinden, afhankelijk van de kolonie. Voedseltekort vermindert het broedsucces en kan volwassen vogels ertoe brengen een broedseizoen over te slaan.
 
 De beoordeling van 2024 gebruikte recente kolonietellingen en geprojecteerde trends over drie generaties.
+
+## Waar leven Afrikaanse pinguïns?
+
+De Afrikaanse pinguïn broedt alleen in Namibië en Zuid-Afrika. Kolonies liggen op eilanden en op enkele plekken op het vasteland, en de vogels zoeken voedsel in de Benguelastroom. Bekende kolonies op het vasteland zijn Boulders Beach bij Kaapstad en Stony Point. De soort wordt ook ezelspinguïn genoemd vanwege zijn balkende roep, en in het Spaans *pingüino del Cabo*.
+
+Het is een middelgrote pinguïn van ongeveer 60–70 cm, met een zwarte band over de borst en een roze huidvlek boven elk oog.
+
+Tellingen in 2023 vonden ongeveer 9.900 broedparen. In 2024 zette de IUCN de soort op Ernstig bedreigd na een zeer snelle afname, vooral door voedseltekort.
 
 ## Bedreigingen
 

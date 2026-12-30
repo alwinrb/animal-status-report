@@ -66,7 +66,12 @@ sources:
   - title: "Birgus latro (Coconut Crab) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/2811/126813586
     publisher: IUCN Red List of Threatened Species (Cumberlidge, 2020)
-lastUpdated: "2026-12-22"
+  - title: "A Mighty Claw: fuerza de pinza del cangrejo cocotero"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5120803/
+    publisher: "Oka, Tomita y Miyamoto, PLOS ONE (2016)"
+seoTitle: "Cangrejo cocotero: dónde vive, qué come y tamaño"
+seoDescription: "El cangrejo cocotero (Birgus latro) es el mayor artrópodo terrestre. Dónde vive, qué come, cuánto mide y por qué está catalogado como Vulnerable."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -95,6 +100,14 @@ Los cangrejos de los cocoteros son carroñeros y depredadores de semillas import
 ## Reproducción y ciclo de vida
 
 El apareamiento ocurre en tierra. Las hembras llevan los huevos y más tarde liberan las larvas en el mar. Las larvas pasan unas cuatro a seis semanas en el océano antes de asentarse y salir a tierra. Los juveniles pueden usar conchas durante un tiempo y luego las abandonan. El crecimiento es lento, y los adultos pueden vivir décadas.
+
+## Dónde vive el cangrejo cocotero y qué come
+
+El cangrejo cocotero, también llamado cangrejo de los cocoteros, vive en islas tropicales de los océanos Índico y Pacífico, desde la costa oriental de África, pasando por Indonesia, Micronesia, Melanesia y Polinesia, hasta Pitcairn en el este. Los adultos viven en tierra, normalmente a pocos kilómetros del mar, en bosques costeros, costas rocosas e interiores de islas, desde el nivel del mar hasta unos 300 m.
+
+Come frutos, nueces y semillas, incluidos los cocos, que puede abrir con sus pinzas, y también se alimenta de carroña. Un estudio de 2016 publicado en *PLOS ONE* midió fuerzas de pinza de hasta 1.765 newtons en cangrejos silvestres y estimó unos 3.300 newtons para un cangrejo de 4 kg, más que la mordida de la mayoría de los depredadores terrestres. Los adultos grandes pueden superar los 4 kg y alcanzar alrededor de un metro de envergadura entre las patas.
+
+La UICN clasifica la especie como Vulnerable, sobre todo por la captura para consumo, la pérdida de hábitat y los depredadores introducidos.
 
 ## Amenazas
 
