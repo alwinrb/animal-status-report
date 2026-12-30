@@ -1,14 +1,14 @@
 ---
 lang: es
 slug: wisdom-returns-midway-2026
-title: "El albatros de Laysan Wisdom, anillado por primera vez en 1956, vuelve a ser visto en Midway"
+title: "Wisdom, un albatros de Laysan anillado en 1956, está de vuelta en Midway"
 date: "2026-12-22"
 publishedAt: "2026-12-22T07:56:35.000Z"
-summary: "El personal identificó a Wisdom por la anilla Z333 el 6 de diciembre de 2026. El albatros de Laysan tiene probablemente al menos 75 años, y la categoría de Casi amenazado de 2018 no cambia."
+summary: "Wisdom, de probablemente al menos 75 años, fue identificada en Midway por la anilla Z333 el 6 de diciembre de 2026. Su regreso es un registro raro de un ave marina longeva, no un cambio en el estado de Casi amenazado de la especie."
 relatedAnimalSlug: laysan-albatross
 region: Pacífico Norte
 topic: Regreso de la temporada de cría
-conservationContext: "El albatros de Laysan (Phoebastria immutabilis) figura como Casi amenazado (A4bd) en la Lista Roja de la UICN, evaluado el 7 de agosto de 2018 y publicado en 2018, con una tendencia estable y unos 1.600.000 individuos maduros. Midway sigue siendo un lugar de cría central: la página del refugio del Servicio de Pesca y Vida Silvestre describe casi tres millones de aves, y el comunicado de diciembre de 2026 indica que casi el 70% de los albatros de Laysan depende del atolón. La captura incidental, el plástico y el plomo, las especies invasoras y la pérdida de islas de nidificación bajas siguen sosteniendo la categoría. El regreso de Wisdom es un dato de anillamiento, no una nueva evaluación de la Lista Roja."
+conservationContext: "El albatros de Laysan (Phoebastria immutabilis) figura como Casi amenazado en la Lista Roja de la UICN, evaluado en 2018, con una tendencia estable y unos 1,6 millones de aves maduras. Midway alberga la mayor colonia de albatros del mundo. La captura incidental, el plástico y el plomo, las especies invasoras y la subida del mar en islas de nidificación bajas siguen amenazando a la especie. El regreso de Wisdom no cambia esa catalogación."
 sources:
   - title: "Wisdom is back at Midway Atoll National Wildlife Refuge"
     url: https://www.fws.gov/press-release/2026-12/wisdom-back-midway-atoll-national-wildlife-refuge
@@ -28,26 +28,26 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Wisdom_arrives_on_Midway,_2025_(54936672899).jpg
 ---
 
-El 6 de diciembre de 2026, biólogos en Midway identificaron un albatros de Laysan (*Phoebastria immutabilis*) por la anilla Z333. El Servicio de Pesca y Vida Silvestre de Estados Unidos anunció el avistamiento el 11 de diciembre. El ave, conocida como Wisdom, había sido registrada por última vez poniendo un huevo en 2024.
+Wisdom, un albatros de Laysan conocido por la anilla Z333, fue identificada en el atolón de Midway el 6 de diciembre de 2026. El Servicio de Pesca y Vida Silvestre de Estados Unidos anunció el avistamiento el 11 de diciembre. Probablemente tiene al menos 75 años, y su regreso importa porque muy pocas aves silvestres se siguen durante tantas décadas.
 
-Su edad se infiere. Chandler Robbins colocó esa anilla en 1956, después de que ella ya hubiera producido un huevo. No se conoce que esta especie nidifique antes de los cinco años, así que probablemente tiene al menos 75. En hawaiano el albatros se llama *mōlī*.
+El biólogo Chandler Robbins la anilló en 1956, después de que ya hubiera puesto un huevo. No se conoce que los albatros de Laysan críen antes de los cinco años, y así llega el personal a esa edad mínima. En hawaiano el ave se llama *mōlī*. Puso por última vez en 2024.
 
-## Un ave longeva de una especie que sigue catalogada
+## Una nueva pareja, y un largo historial familiar
 
-La evaluación de la UICN de 2018 sitúa al albatros de Laysan como Casi amenazado según el criterio A4bd. La misma evaluación registra una tendencia estable y unos 1.600.000 individuos maduros. Los evaluadores mantuvieron la categoría porque la captura incidental en palangres, el plástico y el plomo, los depredadores invasores y la inundación de islas bajas aún podrían producir un declive moderadamente rápido. Que un ave vuelva a llegar a la colonia no revisa esa catalogación.
+Esta temporada, el personal del refugio vio a Wisdom cortejar a otra ave. La pareja se acicaló, bailó y trabajó junta en un cuenco de nido. Los albatros suelen conservar la misma pareja, pero vuelven a emparejarse si un compañero deja de regresar. La pareja de largo plazo de Wisdom, Akeakamai, ya había dejado de aparecer antes de su nidificación de 2024.
 
-Una segunda página oficial ayuda a situar el avistamiento. La ficha del refugio del Servicio de Pesca y Vida Silvestre describe Midway como santuario de casi tres millones de aves y como la mayor colonia de albatros del mundo. El comunicado de diciembre ofrece cifras relacionadas: más de 3 millones de aves marinas usan el refugio y el memorial, entre ellas casi el 70 por ciento de los albatros de Laysan y casi el 40 por ciento de los albatros de patas negras (*kaʻupu*). También nidifican allí los albatros de cola corta, en peligro (*makalena*), junto con más de 22 especies de aves marinas.
+El personal ha estimado antes que ha puesto entre 50 y 60 huevos y ha criado hasta 30 pollos hasta que pudieron volar. Algunos de esos descendientes han nidificado ellos mismos en Midway.
 
-## Cortejo después de una pareja ausente
+El gestor interino del refugio, Morgan Walter, dijo que el regreso de Wisdom “ejemplifica de verdad la majestuosidad de estas especies longevas y cuánto nos queda por descubrir sobre ellas”.
 
-Wisdom no puso huevo después de 2024. Su pareja anterior de largo plazo, Akeakamai, había dejado de regresar, y ese año nidificó con un compañero más reciente. Esta temporada el personal la vio cortejar a otra ave, con acicalamiento mutuo, exhibiciones de danza y trabajo compartido en un cuenco de nido. Las parejas suelen permanecer juntas, pero un compañero ausente puede llevar a un nuevo vínculo.
+## Por qué Midway sigue importando
 
-El personal del refugio ha situado antes su recuento vital entre 50 y 60 huevos, con hasta 30 jóvenes que dejaron el nido. Algunos de esos descendientes han criado a su vez en el mismo atolón.
+Midway no es solo la colonia de Wisdom. La página del refugio describe el atolón como santuario de casi tres millones de aves y como la mayor colonia de albatros del mundo. El comunicado de diciembre dice que más de 3 millones de aves marinas usan el refugio y el memorial, entre ellas casi el 70 por ciento de los albatros de Laysan del mundo y casi el 40 por ciento de los albatros de patas negras. También nidifican allí los albatros de cola corta, que están en peligro.
 
-El gestor interino del refugio, Morgan Walter, dijo: “El regreso de Wisdom muestra la grandeza de estas especies longevas y todo lo que aún nos queda por descubrir sobre ellas.”
+El anillamiento en Midway empezó en 1936, y desde entonces se han marcado más de 275.000 albatros. Esos registros son lo que permite leer en 2026 una anilla de 1956. El refugio se estableció en 1988; las visitas públicas están cerradas, y la entrada requiere un permiso.
 
-## Por qué aún puede leerse una anilla de 1956
+## Estado de la especie
 
-El anillamiento de albatros en Midway empezó en 1936. Desde entonces se han marcado más de 275.000 aves. Los censos anuales y esas anillas orientan las decisiones del refugio. El Servicio de Pesca y Vida Silvestre estableció el refugio en 1988, y el Memorial Nacional de la Batalla de Midway se añadió en 2000. El atolón está dentro del Monumento Nacional Marino Papahānaumokuākea y también se conoce como Kauaihelani. Las visitas públicas están cerradas, y la entrada requiere un permiso.
+El albatros de Laysan figura como Casi amenazado en la Lista Roja de la UICN, según una evaluación de 2018. La tendencia se consideró estable, con unos 1,6 millones de aves maduras, pero la categoría se mantuvo porque la captura incidental, el plástico y el plomo, los depredadores invasores y la inundación de islas bajas aún podrían impulsar un declive. Que un ave famosa vuelva a la colonia no cambia esa evaluación.
 
 Para el área de distribución, las amenazas y los detalles actuales de la Lista Roja, véase la [página de enciclopedia del albatros de Laysan](/es/animals/laysan-albatross/).
