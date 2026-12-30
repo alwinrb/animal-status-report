@@ -1,14 +1,14 @@
 ---
 lang: fr
 slug: vancouver-island-marmot-108-wild-pups-2026
-title: "Les marmottes sauvages de l’île de Vancouver passent à 428 après 108 petits, tandis que les comptages de Nanaimo Lakes baissent"
+title: "Les marmottes sauvages de Vancouver atteignent 428, tandis que Nanaimo Lakes recule"
 date: "2026-12-30"
 publishedAt: "2026-12-30T12:00:00.000Z"
-summary: "Les comptages de terrain sur toute l’île placent les marmottes sauvages de Vancouver à 428 en 2026. Les totaux de petits diffèrent selon la source, les chiffres de Nanaimo Lakes ont reculé, et le classement En danger critique de 2017 reste inchangé."
+summary: "Les marmottes sauvages de l’île de Vancouver étaient 428 en 2026, loin du plus bas de moins de 30 en 2003. Environ 108 petits sont nés dans la nature, mais les comptages de Nanaimo Lakes ont baissé, et l’espèce reste En danger critique."
 relatedAnimalSlug: vancouver-island-marmot
 region: "Île de Vancouver, Canada"
 topic: Rétablissement d’espèces
-conservationContext: "À l’échelle mondiale, Marmota vancouverensis est classée En danger critique (C1+2a(i)) sur la Liste rouge de l’UICN, évaluée le 2 mars 2017 et publiée en 2017, avec une tendance en diminution et 90 individus matures lors de cette évaluation. Au Canada, l’espèce est En voie de disparition à l’annexe 1 de la Loi sur les espèces en péril. Les comptages de terrain de 428 marmottes sauvages en 2026 viennent de reportages citant la Marmot Recovery Foundation ; ce n’est pas une nouvelle évaluation de l’UICN. Le rétablissement dépend encore des lâchers d’élevage, de l’alimentation complémentaire, du travail sur l’habitat et de la limitation de la prédation."
+conservationContext: "La marmotte de l’île de Vancouver est classée En danger critique sur la Liste rouge de l’UICN, évaluée en 2017, avec 90 individus matures alors enregistrés. Au Canada, elle est classée En voie de disparition. Le comptage de terrain de 428 marmottes sauvages en 2026 n’est pas une nouvelle évaluation de l’UICN. Le rétablissement dépend encore des lâchers, de l’alimentation, du travail sur l’habitat et de la limitation de la prédation."
 sources:
   - title: "Vancouver Island marmots welcome 108 wild-born pups in second-best breeding year on record"
     url: https://cheknews.ca/vancouver-island-marmots-welcome-108-wild-born-pups-in-second-best-breeding-year-on-record-1370611/
@@ -40,30 +40,22 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Vancouver_Island_marmot_(Marmota_vancouverensis)_Mt_Washington.jpg
 ---
 
-Les équipes de terrain ont compté **428** marmottes sauvages de l’île de Vancouver (*Marmota vancouverensis*) en 2026, une légère hausse par rapport au total de 2025. Ce chiffre pour toute l’île masque un écart : les effectifs de Nanaimo Lakes ont baissé, tandis que le côté de Strathcona a été le plus solide des deux zones de rétablissement.
+Les marmottes sauvages de l’île de Vancouver étaient **428** en 2026, une légère hausse par rapport à environ 420 l’année précédente. Le chiffre compte parce que cette marmotte ne vit nulle part ailleurs, et qu’en 2003 il en restait moins de 30 dans la nature. Le rétablissement est réel, mais inégal : les comptages de la zone de Nanaimo Lakes ont baissé, et l’espèce dépend encore de lâchers, de nourriture déposée et de la restauration de l’habitat.
 
-L’espèce ne vit que sur l’île de Vancouver. La stratégie canadienne de rétablissement de 2020 la traite comme En voie de disparition au titre de la Loi fédérale sur les espèces en péril, annexe 1, et fixe comme objectif des populations autonomes dans au moins deux parties géographiquement séparées de l’aire historique, sans lâchers continus. Le COSEPAC a confirmé ce statut En voie de disparition en mai 2019. Le comptage de 2026 ne satisfait pas ce test de rétablissement, et ce n’est pas une nouvelle évaluation de l’UICN.
+CHEK News a rapporté le 20 décembre que la Marmot Recovery Foundation avait compté **108** petits nés dans la nature cette année, sans compter ceux du programme d’élevage. C’était la deuxième meilleure année de naissances sauvages. NanaimoNewsNOW, plus tôt en décembre, a donné un total un peu plus bas, de 105 petits. L’un ou l’autre chiffre était meilleur que ce que le personnel craignait, parce que beaucoup de femelles avaient eu une portée en 2025 et que les femelles adultes ne se reproduisent souvent qu’une année sur deux.
 
-## Des totaux de petits qui ne concordent pas d’un reportage à l’autre
+## Une bonne année sur l’île, une plus faible près de Nanaimo
 
-CHEK News a rapporté le 20 décembre 2026 que la Marmot Recovery Foundation avait enregistré **108** petits nés dans la nature cette année, sans compter ceux du programme d’élevage de conservation. NanaimoNewsNOW, le 10 décembre, a donné **105** petits. Les deux médias divergent aussi sur le total de l’année précédente : NanaimoNewsNOW a qualifié 2025 de record de **120** petits, tandis que le rapport annuel 2025 de la fondation a compté **116** petits dans 41 portées. CHEK a décrit 2026 comme la deuxième meilleure année de naissances sauvages, juste sous le record précédent, sans reprendre le chiffre de l’an dernier.
+NanaimoNewsNOW a rapporté **149** marmottes dans la zone de Nanaimo Lakes, moins que les 162 et 153 des deux années précédentes. Adam Taylor, directeur général de la fondation, a qualifié la baisse de « décevante ». Il a dit que la région de Nanaimo, y compris le mont Arrowsmith, a peiné tandis que le parc provincial de Strathcona a progressé.
 
-La fondation s’attendait à une baisse plus nette parce que beaucoup de femelles avaient eu une portée en 2025, et que les femelles adultes ne se reproduisent souvent qu’une année sur deux. Dans une note sur les réseaux sociaux citée par CHEK, la fondation a écrit que les impressions de l’été suggéraient moins de petits, puis a ajouté qu’un examen attentif des données avait contredit cette impression.
+Taylor a lié le problème local à la neige. Les sommets plus élevés de Strathcona gardent une couche hivernale plus épaisse qui isole les terriers. Les hivers plus doux et peu enneigés autour de Nanaimo laissent les arbres pousser dans des prairies autrefois ouvertes, et ces arbres offrent un couvert aux couguars. La prédation est la principale cause de mortalité des marmottes. Une neige mince laisse aussi une nourriture plus pauvre pour un animal qui ne mange que des plantes. Taylor a dit que restaurer l’habitat est une grande part de l’étape suivante autour de Nanaimo Lakes.
 
-## Nanaimo Lakes recule tandis que le total de l’île progresse un peu
+Le rapport annuel 2025 de la fondation montrait déjà cet écart : Strathcona détenait 57 pour cent des marmottes sauvages, et Nanaimo Lakes 37 pour cent.
 
-NanaimoNewsNOW a placé la zone de Nanaimo Lakes à **149** marmottes, après **162** puis **153** lors des deux saisons précédentes. Le directeur général Adam Taylor a qualifié la baisse locale de « décevante ». Il a dit au journal que cette zone, qui comprend le mont Arrowsmith et s’étend vers le sud jusqu’à Heather Lake, a peiné tandis que Strathcona a progressé.
+## Le rétablissement dépend encore d’une aide
 
-Taylor a lié le problème local à la neige. Les sommets plus élevés de Strathcona gardent une couche hivernale plus épaisse qui isole les terriers. Les hivers plus doux et peu enneigés autour de Nanaimo laissent les arbres gagner des prairies autrefois ouvertes. Ces arbres offrent un couvert aux couguars, et la prédation est la principale cause de mortalité des marmottes. Une neige mince laisse aussi un fourrage plus pauvre pour un herbivore strict. Taylor a dit que la restauration de l’habitat est une grande part de l’étape suivante à Nanaimo Lakes.
+CHEK a rapporté qu’environ **40** marmottes nées en captivité ont été relâchées en 2026 et que **28** mangeoires ont été installées. Le rapport annuel 2025 indique que **726** marmottes nées en captivité ont été relâchées depuis 2003. La fondation fonctionne avec environ 1 million de dollars par an, surtout grâce aux dons.
 
-Le rapport annuel 2025 de la fondation montrait déjà le même basculement régional : Strathcona détenait 57 % des marmottes sauvages et Nanaimo Lakes 37 %. Ce rapport a aussi enregistré environ **420** marmottes sauvages à la fin de 2025, la même base que CHEK a ensuite utilisée pour la hausse à 428.
-
-## Le travail de rétablissement porte encore la population
-
-CHEK a rapporté qu’environ **40** marmottes nées en captivité ont été relâchées en 2026 et que **28** mangeoires complémentaires ont été installées. Le rapport annuel 2025 donne une série plus longue : **726** marmottes nées en captivité relâchées depuis 2003, et **22** marmottes sauvages localisées au plus bas cette même année. CHEK et NanaimoNewsNOW décrivent tous deux la population sauvage du début des années 2000 comme inférieure à 30. La page d’accueil de la fondation dit qu’il en restait moins de 30 en 2004. Ces récits s’accordent sur le fait que la population sauvage était très petite ; ils n’utilisent pas la même année ni la même règle de comptage.
-
-NanaimoNewsNOW a rapporté un budget annuel d’environ **1 million de dollars**, dont à peu près **80 %** viennent de dons privés et le reste d’Ottawa, de la Colombie-Britannique et de Mosaic Forest Management. La page d’accueil de la fondation dit que plus de 75 % du financement vient des donateurs.
-
-L’évaluation UICN de 2017 classe *Marmota vancouverensis* En danger critique selon le critère C1+2a(i), avec une tendance en diminution et 90 individus matures. La stratégie canadienne de rétablissement nomme l’aigle royal, le couguar et le loup comme principaux prédateurs, et exige une probabilité de persistance supérieure à 90 % sur 100 ans, sans renforcement, avant de déclarer le rétablissement. Le comptage de terrain de 2026 est un chiffre de recensement plus tardif. Il ne révise pas la catégorie de la Liste rouge.
+La marmotte est classée En danger critique sur la Liste rouge de l’UICN, d’après une évaluation de 2017 qui enregistrait 90 animaux matures. Au Canada, elle est classée En voie de disparition. Ces classements n’ont pas changé. Le comptage de 2026 est un chiffre de terrain, et les conservationnistes disent encore que la population ne peut pas encore se maintenir sans travail de rétablissement.
 
 Pour l’histoire naturelle, l’aire de répartition et les détails actuels de la Liste rouge, voir la [page encyclopédie de la marmotte de l’île de Vancouver](/fr/animals/vancouver-island-marmot/).

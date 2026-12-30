@@ -1,14 +1,14 @@
 ---
 lang: es
 slug: vancouver-island-marmot-108-wild-pups-2026
-title: "Las marmotas silvestres de Vancouver suben a 428 tras 108 crías, mientras bajan los recuentos de Nanaimo Lakes"
+title: "Las marmotas silvestres de Vancouver llegan a 428, mientras bajan en Nanaimo Lakes"
 date: "2026-12-30"
 publishedAt: "2026-12-30T12:00:00.000Z"
-summary: "Los recuentos de campo en toda la isla sitúan a las marmotas silvestres de Vancouver en 428 en 2026. Los totales de crías difieren según la fuente, las cifras de Nanaimo Lakes bajaron, y la categoría En peligro crítico de 2017 no cambia."
+summary: "Las marmotas silvestres de Vancouver sumaron 428 en 2026, lejos del mínimo de menos de 30 en 2003. Nacieron unas 108 crías en libertad, pero los recuentos de Nanaimo Lakes bajaron, y la especie sigue En peligro crítico."
 relatedAnimalSlug: vancouver-island-marmot
 region: "Isla de Vancouver, Canadá"
 topic: Recuperación de especies
-conservationContext: "A escala mundial, Marmota vancouverensis figura como En peligro crítico (C1+2a(i)) en la Lista Roja de la UICN, evaluada el 2 de marzo de 2017 y publicada en 2017, con tendencia en disminución y 90 individuos maduros en esa evaluación. En Canadá la especie está En peligro en el Anexo 1 de la Ley de Especies en Riesgo. Los recuentos de campo de 428 marmotas silvestres en 2026 proceden de informaciones que citan a la Marmot Recovery Foundation; no son una nueva evaluación de la UICN. La recuperación sigue dependiendo de sueltas de cría en cautividad, alimentación suplementaria, trabajo de hábitat y control de la depredación."
+conservationContext: "La marmota de Vancouver figura como En peligro crítico en la Lista Roja de la UICN, evaluada en 2017, con 90 individuos maduros registrados entonces. En Canadá está catalogada como En peligro. El recuento de campo de 428 marmotas silvestres en 2026 no es una nueva evaluación de la UICN. La recuperación sigue dependiendo de sueltas, alimentación, trabajo de hábitat y limitar la depredación."
 sources:
   - title: "Vancouver Island marmots welcome 108 wild-born pups in second-best breeding year on record"
     url: https://cheknews.ca/vancouver-island-marmots-welcome-108-wild-born-pups-in-second-best-breeding-year-on-record-1370611/
@@ -40,30 +40,22 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Vancouver_Island_marmot_(Marmota_vancouverensis)_Mt_Washington.jpg
 ---
 
-Los equipos de campo contaron **428** marmotas silvestres de Vancouver (*Marmota vancouverensis*) en 2026, un ligero aumento respecto del total de 2025. Esa cifra de toda la isla oculta una división: los números de Nanaimo Lakes bajaron, mientras que el lado de Strathcona ha sido el más fuerte de las dos áreas de recuperación.
+Las marmotas silvestres de Vancouver sumaron **428** en 2026, un ligero aumento respecto de unas 420 el año anterior. La cifra importa porque esta marmota no vive en ningún otro lugar, y en 2003 quedaban menos de 30 en libertad. La recuperación es real, pero desigual: los recuentos de la zona de Nanaimo Lakes bajaron, y la especie sigue dependiendo de que se suelten animales, se deje alimento y se restaure el hábitat.
 
-La especie vive solo en la isla de Vancouver. La estrategia canadiense de recuperación de 2020 la trata como En peligro según la Ley federal de Especies en Riesgo, Anexo 1, y fija como meta poblaciones autosuficientes en al menos dos partes geográficamente separadas del área histórica, sin sueltas continuadas. El COSEWIC confirmó ese estado En peligro en mayo de 2019. El recuento de 2026 no cumple esa prueba de recuperación, y no es una nueva evaluación de la UICN.
+CHEK News informó el 20 de diciembre de que la Marmot Recovery Foundation contó **108** crías nacidas en libertad este año, sin incluir las del programa de cría. Fue el segundo mejor año de nacimientos silvestres registrado. NanaimoNewsNOW, a principios de diciembre, dio un recuento un poco más bajo, de 105 crías. Cualquiera de las dos cifras fue mejor de lo que el personal temía, porque muchas hembras tuvieron camada en 2025 y las hembras adultas a menudo crían solo cada dos años.
 
-## Recuentos de crías que no coinciden entre informaciones
+## Un año fuerte en la isla, uno más débil cerca de Nanaimo
 
-CHEK News informó el 20 de diciembre de 2026 de que la Marmot Recovery Foundation registró **108** crías nacidas en libertad este año, sin incluir las del programa de cría para conservación. NanaimoNewsNOW, el 10 de diciembre, dio **105** crías. Los dos medios también difieren sobre el total del año anterior: NanaimoNewsNOW llamó a 2025 un récord de **120** crías, mientras que el informe anual de 2025 de la fundación contó **116** crías en 41 camadas. CHEK describió 2026 como el segundo año más alto de nacimientos silvestres, justo por debajo del récord anterior, sin repetir la cifra del año pasado.
+NanaimoNewsNOW informó de **149** marmotas en la zona de Nanaimo Lakes, menos que las 162 y 153 de los dos años anteriores. Adam Taylor, director ejecutivo de la fundación, calificó el descenso de “decepcionante”. Dijo que la zona de Nanaimo, incluido Mount Arrowsmith, ha tenido dificultades mientras el parque provincial de Strathcona ha crecido.
 
-La fundación esperaba un descenso más fuerte porque muchas hembras tuvieron camada en 2025, y las hembras adultas a menudo crían solo cada dos años. En una nota en redes sociales citada por CHEK, la fundación escribió que las impresiones del verano sugerían menos crías, y añadió después que la revisión cuidadosa de los datos desmintió esa impresión.
+Taylor vinculó el problema local a la nieve. Los picos más altos de Strathcona mantienen una cubierta invernal más gruesa que aísla las madrigueras. Los inviernos más cálidos y con poca nieve alrededor de Nanaimo dejan que los árboles crezcan en praderas que antes permanecían abiertas, y esos árboles dan cobertura a los pumas. La depredación es la principal causa de muerte de las marmotas. La nieve escasa también deja peor alimento para un animal que solo come plantas. Taylor dijo que restaurar el hábitat es una gran parte del siguiente paso alrededor de Nanaimo Lakes.
 
-## Nanaimo Lakes baja mientras el total de la isla sube un poco
+El informe anual de 2025 de la fundación ya mostraba esa división: Strathcona tenía el 57 por ciento de las marmotas silvestres, y Nanaimo Lakes el 37 por ciento.
 
-NanaimoNewsNOW situó la zona de Nanaimo Lakes en **149** marmotas, después de **162** y luego **153** en las dos temporadas anteriores. El director ejecutivo Adam Taylor calificó el descenso local de “decepcionante”. Dijo al periódico que esta zona, que incluye Mount Arrowsmith y se extiende hacia el sur hasta Heather Lake, ha tenido dificultades mientras Strathcona ha crecido.
+## La recuperación sigue dependiendo de ayuda
 
-Taylor vinculó el problema local a la nieve. Los picos más altos de Strathcona mantienen una cubierta invernal más gruesa que aísla las madrigueras. Los inviernos más cálidos y con poca nieve alrededor de Nanaimo dejan que los árboles avancen sobre praderas que antes permanecían abiertas. Esos árboles dan cobertura a los pumas, y la depredación es la principal causa de muerte de las marmotas. La nieve escasa también deja peor forraje para un herbívoro estricto. Taylor dijo que la restauración del hábitat es una gran parte del siguiente paso en Nanaimo Lakes.
+CHEK informó de que en 2026 se soltaron unas **40** marmotas criadas en cautividad y se instalaron **28** comederos. El informe anual de 2025 dice que desde 2003 se han soltado **726** marmotas criadas en cautividad. La fundación funciona con unos 1 millón de dólares al año, sobre todo de donaciones.
 
-El informe anual de 2025 de la fundación ya mostraba el mismo sesgo regional: Strathcona tenía el 57% de las marmotas silvestres y Nanaimo Lakes el 37%. Ese informe también registró unas **420** marmotas silvestres al final de 2025, la misma base que CHEK usó después para el aumento a 428.
-
-## El trabajo de recuperación sigue sosteniendo la población
-
-CHEK informó de que en 2026 se soltaron unas **40** marmotas criadas en cautividad y se instalaron **28** comederos suplementarios. El informe anual de 2025 da una serie más larga: **726** marmotas criadas en cautividad soltadas desde 2003, y **22** marmotas silvestres localizadas en el mínimo de ese mismo año. CHEK y NanaimoNewsNOW describen ambos la población silvestre de principios de los años 2000 como inferior a 30. La página de inicio de la fundación dice que en 2004 quedaban menos de 30. Esos relatos coinciden en que la población silvestre era muy pequeña; no usan el mismo año ni la misma regla de conteo.
-
-NanaimoNewsNOW informó de un presupuesto anual de unos **1 millón de dólares**, con alrededor del **80%** procedente de donaciones privadas y el resto de Ottawa, Columbia Británica y Mosaic Forest Management. La página de inicio de la fundación dice que más del 75% de la financiación procede de donantes.
-
-La evaluación de la UICN de 2017 clasifica a *Marmota vancouverensis* como En peligro crítico según el criterio C1+2a(i), con tendencia en disminución y 90 individuos maduros. La estrategia canadiense de recuperación nombra al águila real, al puma y al lobo como los principales depredadores, y exige una probabilidad superior al 90% de persistencia durante 100 años, sin refuerzo, antes de declarar la recuperación. El recuento de campo de 2026 es una cifra censal posterior. No revisa la categoría de la Lista Roja.
+La marmota figura como En peligro crítico en la Lista Roja de la UICN, según una evaluación de 2017 que registró 90 animales maduros. En Canadá está catalogada como En peligro. Esas catalogaciones no han cambiado. El recuento de 2026 es una cifra de campo, y los conservacionistas siguen diciendo que la población aún no puede sostenerse sin trabajo de recuperación.
 
 Para la historia natural, el área de distribución y los detalles actuales de la Lista Roja, véase la [página de enciclopedia de la marmota de Vancouver](/es/animals/vancouver-island-marmot/).
