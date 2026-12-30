@@ -1,0 +1,31 @@
+---
+import { interpolate, t } from '../i18n';
+import type { Lang } from '../lib/i18n';
+import { SITE_EMAIL } from '../lib/seo';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  path: string;
+}
+
+const { lang, title, path } = Astro.props;
+const strings = t(lang);
+const subject = interpolate(strings.reportErrorSubject, { title, path });
+const href = `mailto:${SITE_EMAIL}?subject=${encodeURIComponent(subject)}`;
+---
+
+<p class="report-error">
+  <a href={href}>{strings.reportError}</a>
+</p>
+
+<style>
+  .report-error {
+    margin: 0.85rem 0 0;
+    font-size: 0.82rem;
+  }
+
+  .report-error a {
+    color: var(--ink-muted);
+  }
+</style>

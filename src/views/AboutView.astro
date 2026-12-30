@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { t } from '../i18n';
 import { localizePath, type Lang } from '../lib/i18n';
-import { breadcrumbJsonLd } from '../lib/seo';
+import { breadcrumbJsonLd, SITE_EMAIL } from '../lib/seo';
 
 interface Props {
   lang: Lang;
@@ -74,6 +74,19 @@ const strings = t(lang);
         <li><strong>{strings.aboutPrinciplePhotos.split(':')[0]}:</strong>{strings.aboutPrinciplePhotos.slice(strings.aboutPrinciplePhotos.indexOf(':') + 1)}</li>
         <li><strong>{strings.aboutPrincipleGlobal.split(':')[0]}:</strong>{strings.aboutPrincipleGlobal.slice(strings.aboutPrincipleGlobal.indexOf(':') + 1)}</li>
       </ul>
+
+      <h2>{strings.aboutFounderTitle}</h2>
+      <p>{strings.aboutFounderP1}</p>
+      <p>{strings.aboutFounderP2}</p>
+      <p>{strings.aboutFounderP3}</p>
+
+      <h2>{strings.aboutAiTitle}</h2>
+      <p>{strings.aboutAiText}</p>
+
+      <h2>{strings.aboutCorrectionsTitle}</h2>
+      <p>
+        {strings.aboutCorrectionsBefore}<a href={`mailto:${SITE_EMAIL}`}>{SITE_EMAIL}</a>{strings.aboutCorrectionsAfter}
+      </p>
 
       <h2>{strings.aboutExploreTitle}</h2>
       <p>

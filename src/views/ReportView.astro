@@ -3,6 +3,7 @@ import type { CollectionEntry } from 'astro:content';
 import { render } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import IucnBadge from '../components/IucnBadge.astro';
+import ReportErrorLink from '../components/ReportErrorLink.astro';
 import { formatDate } from '../lib/iucn';
 import { interpolate, t } from '../i18n';
 import { localizePath, type Lang } from '../lib/i18n';
@@ -134,6 +135,8 @@ const reportPath = `/reports/${r.slug}/`;
           </a>
         </div>
       )}
+
+      <ReportErrorLink lang={lang} title={r.title} path={localizePath(reportPath, lang)} />
     </div>
   </article>
 </BaseLayout>

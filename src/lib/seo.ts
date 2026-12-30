@@ -10,6 +10,7 @@ export const SOCIAL_PROFILES = {
   facebook: 'https://www.facebook.com/AnimalStatusReport/',
 } as const;
 export const ORGANIZATION_SAME_AS = [SOCIAL_PROFILES.x, SOCIAL_PROFILES.facebook];
+export const SITE_FOUNDER_NAME = 'Alwin Boeijkens';
 
 export type JsonLd = Record<string, unknown>;
 
@@ -44,6 +45,13 @@ export function serializeJsonLd(data: JsonLd | JsonLd[]): string {
     .replace(/&/g, '\\u0026');
 }
 
+function founderPerson(): JsonLd {
+  return {
+    '@type': 'Person',
+    name: SITE_FOUNDER_NAME,
+  };
+}
+
 function publisherOrganization(): JsonLd {
   return {
     '@type': 'Organization',
@@ -53,6 +61,7 @@ function publisherOrganization(): JsonLd {
       url: absoluteUrl(SITE_LOGO_PATH),
     },
     sameAs: ORGANIZATION_SAME_AS,
+    founder: founderPerson(),
   };
 }
 
@@ -67,6 +76,7 @@ export function homepageJsonLd(lang: Lang): JsonLd[] {
       logo: absoluteUrl(SITE_LOGO_PATH),
       email: SITE_EMAIL,
       sameAs: ORGANIZATION_SAME_AS,
+      founder: founderPerson(),
     },
     {
       '@context': 'https://schema.org',

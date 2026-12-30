@@ -121,6 +121,15 @@ export interface UiStrings {
   aboutPrincipleIucn: string;
   aboutPrinciplePhotos: string;
   aboutPrincipleGlobal: string;
+  aboutFounderTitle: string;
+  aboutFounderP1: string;
+  aboutFounderP2: string;
+  aboutFounderP3: string;
+  aboutAiTitle: string;
+  aboutAiText: string;
+  aboutCorrectionsTitle: string;
+  aboutCorrectionsBefore: string;
+  aboutCorrectionsAfter: string;
   aboutExploreTitle: string;
   aboutExploreText: string;
   methodologyTitle: string;
@@ -194,6 +203,8 @@ export interface UiStrings {
   sourcesReferences: string;
   lastUpdated: string;
   verifyStatus: string;
+  reportError: string;
+  reportErrorSubject: string;
   relatedAnimal: string;
   conservationProtection: string;
   sources: string;

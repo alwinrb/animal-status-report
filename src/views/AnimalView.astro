@@ -3,6 +3,7 @@ import type { CollectionEntry } from 'astro:content';
 import { render } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import IucnBadge from '../components/IucnBadge.astro';
+import ReportErrorLink from '../components/ReportErrorLink.astro';
 import { formatDate, trendSymbol } from '../lib/iucn';
 import { t } from '../i18n';
 import { localizePath, type Lang } from '../lib/i18n';
@@ -211,6 +212,7 @@ const pageDescription = d.seoDescription ?? animalDescription;
         <strong>{strings.lastUpdated}</strong> <time datetime={d.lastUpdated}>{formatDate(d.lastUpdated, lang)}</time> &middot;
         <a href={localizePath('/methodology/', lang)}>{strings.verifyStatus}</a>
       </p>
+      <ReportErrorLink lang={lang} title={d.name} path={localizePath(animalPath, lang)} />
     </div>
   </article>
 </BaseLayout>
