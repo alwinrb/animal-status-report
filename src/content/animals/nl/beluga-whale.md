@@ -23,7 +23,7 @@ quickFacts:
   - label: Gewicht
     value: Ongeveer 700–1.600 kg
   - label: Levensduur
-    value: Enkele decennia
+    value: Tot ongeveer 90 jaar
   - label: Dieet
     value: "Vis, inktvis, garnalen en andere mariene prooi"
   - label: Kalveren
@@ -67,7 +67,12 @@ sources:
   - title: "Delphinapterus leucas Cook Inlet subpopulation — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/61442/50384653
     publisher: IUCN Red List of Threatened Species (Lowry, Hobbs & O’Corry-Crowe, 2019)
-lastUpdated: "2026-12-22"
+  - title: "Beloega"
+    url: https://www.fisheries.noaa.gov/species/beluga-whale
+    publisher: "NOAA Fisheries"
+seoTitle: "Beloega: de witte walvis van het noordpoolgebied"
+seoDescription: "De beloega (Delphinapterus leucas) is de witte walvis van het noordpoolgebied. Wat het is, waar hij leeft, wat hij eet en hoeveel er zijn."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -96,6 +101,14 @@ Beloega’s zijn predatoren van vis en ongewervelden in Arctische voedselwebben 
 ## Voortplanting en levenscyclus
 
 Vrouwtjes krijgen meestal één kalf. Kalveren zogen meer dan een jaar en blijven bij de moeder. De IUCN-beoordeling schatte dat ongeveer 68% van de dieren in een ongerepte populatie volwassen zou zijn, en gebruikte die waarde om ongeveer 136.000 volwassen dieren af te leiden uit een totaal van ongeveer 200.000.
+
+## Beloega: walvis of dolfijn, en hoeveel zijn er?
+
+De beloega is een tandwalvis. NOAA Fisheries plaatst *Delphinapterus leucas* in de familie Monodontidae. De geslachtsnaam betekent “dolfijn zonder vin”, daarom noemen sommige mensen hem een dolfijn, maar hij hoort niet tot de familie van de oceanische dolfijnen. In het Spaans is de gebruikelijke naam *ballena beluga*.
+
+Beloega’s leven in arctische en subarctische wateren bij Alaska, Canada, Groenland en Rusland, onder meer in kustbaaien, estuaria en tussen het zee-ijs. Ze eten vis zoals zalm, kabeljauw en haring, en ongewervelden zoals inktvis en garnalen.
+
+De IUCN-beoordeling van 2017 schatte wereldwijd ongeveer 136.000 volwassen dieren, met een totale abundantie die waarschijnlijk boven de 200.000 ligt. NOAA Fisheries noemt een levensduur tot ongeveer 90 jaar.
 
 ## Bedreigingen
 
