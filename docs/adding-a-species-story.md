@@ -1,0 +1,27 @@
+# Adding a species story
+
+The family tree, population chart, and timeline appear only on species pages that have a story file. Other species pages stay unchanged.
+
+## Add a species
+
+1. Create `src/data/species-stories/<slug>.ts` and export a `SpeciesStory` object. Use the same slug as the encyclopedia page.
+2. Register it in `src/data/species-stories/index.ts`.
+3. Fill only the parts you can source. Omit `familyTree`, `population`, or `timeline` when that part has no reliable data. The page then hides the missing part.
+4. Write every reader-facing sentence in English, Dutch, Spanish, and French.
+5. Run `npm run build`.
+
+## What each part needs
+
+**Family tree.** Base the branching on Open Tree of Life and/or a peer-reviewed study. Open Tree of Life data are CC0 and may be used on a site with ads. Do not copy divergence dates from TimeTree: its data are for personal research and teaching, and other uses need permission. If you show a date, cite the paper and call the date approximate. Set `slug` on a relative only when that species has an encyclopedia page; the name becomes a link automatically.
+
+**Population chart.** Use primary sources such as a recovery organisation, a government survey, or a paper. Do not build the series from IUCN Red List data. Say what was counted, and say when the chart is one population rather than the global total. Draw the chart from the numbers; do not reuse another organisation’s chart image. If two published figures disagree, pick one series, name the source, and mention the other figure in the note.
+
+**Timeline.** Use dated events from primary sources. Set `reportSlug` when we have a Status Report for that event, so the timeline links to our own report.
+
+## Licences already checked for the pilot
+
+- Open Tree of Life: CC0, commercial use allowed.
+- TimeTree: not used. Personal research and teaching only, unless TimeTree gives written permission.
+- NOAA Fisheries figures: U.S. government work, used as cited facts with attribution.
+- Marmot Recovery Foundation reports: cited as the source of the counts. The chart is our own drawing.
+- Peer-reviewed papers: cited for relationships and dates. We do not reproduce figures or tables from the papers.

@@ -1,9 +1,10 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import { render } from 'astro:content';
+import { getCollection, render } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import IucnBadge from '../components/IucnBadge.astro';
 import ReportErrorLink from '../components/ReportErrorLink.astro';
+import SpeciesStory from '../components/SpeciesStory.astro';
 import { formatDate, trendSymbol } from '../lib/iucn';
 import { t } from '../i18n';
 import { localizePath, type Lang } from '../lib/i18n';
@@ -22,6 +23,7 @@ const strings = t(lang);
 const { Content } = await render(animal);
 const categoryLabel = strings.categories[d.category as AnimalCategory] ?? d.category;
 
+const reports = await getCollection('reports', ({ data }) => data.lang === lang);
 const related = d.relatedAnimals
   .map((slug) => allAnimals.find((a) => a.data.slug === slug))
   .filter((a): a is NonNullable<typeof a> => Boolean(a));
@@ -165,6 +167,8 @@ const pageDescription = d.seoDescription ?? animalDescription;
       <div class="prose">
         <Content />
       </div>
+
+      <SpeciesStory lang={lang} slug={d.slug} animals={allAnimals} reports={reports} />
 
       <section class="did-you-know-box" aria-labelledby="did-you-know-heading">
         <h2 id="did-you-know-heading">{strings.didYouKnow}</h2>

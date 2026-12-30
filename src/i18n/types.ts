@@ -205,6 +205,17 @@ export interface UiStrings {
   verifyStatus: string;
   reportError: string;
   reportErrorSubject: string;
+  storyHeading: string;
+  storyFamilyTree: string;
+  storyThisSpecies: string;
+  storySources: string;
+  storyChartCaption: string;
+  storyChartScroll: string;
+  storyTableCaption: string;
+  storyYear: string;
+  storyCount: string;
+  storySource: string;
+  storyTimeline: string;
   relatedAnimal: string;
   conservationProtection: string;
   sources: string;

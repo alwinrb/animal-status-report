@@ -1,0 +1,117 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import type { FamilyTreeNode } from '../lib/species-story';
+import { storyText } from '../lib/species-story';
+import { localizePath, type Lang } from '../lib/i18n';
+import { t } from '../i18n';
+
+interface Props {
+  node: FamilyTreeNode;
+  lang: Lang;
+  animals: CollectionEntry<'animals'>[];
+}
+
+const { node, lang, animals } = Astro.props;
+const strings = t(lang);
+const page = node.slug ? animals.find((animal) => animal.data.slug === node.slug) : undefined;
+const label = page?.data.name ?? storyText(node.name, lang);
+---
+
+<li class:list={['tree-node', { 'is-current': node.current }]}>
+  <div class="tree-card">
+    {page && !node.current ? (
+      <a href={localizePath(`/animals/${page.data.slug}/`, lang)}>{label}</a>
+    ) : (
+      <span class="tree-name">{label}</span>
+    )}
+    {node.scientificName && <span class="tree-latin">{node.scientificName}</span>}
+    {node.current && <span class="tree-current">{strings.storyThisSpecies}</span>}
+    {node.divergence && <span class="tree-divergence">{storyText(node.divergence, lang)}</span>}
+  </div>
+  {node.children && node.children.length > 0 && (
+    <ul>
+      {node.children.map((child) => (
+        <Astro.self node={child} lang={lang} animals={animals} />
+      ))}
+    </ul>
+  )}
+</li>
+
+<style>
+  .tree-node,
+  .tree-node ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .tree-node ul {
+    margin-left: 0.85rem;
+    padding-left: 0.95rem;
+    border-left: 2px solid var(--gold);
+  }
+  .tree-node {
+    position: relative;
+    margin: 0.55rem 0;
+  }
+  .tree-node ul > .tree-node::before {
+    content: '';
+    position: absolute;
+    left: -0.95rem;
+    top: 1.15rem;
+    width: 0.85rem;
+    border-top: 2px solid var(--gold);
+  }
+  .tree-card {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 0.65rem;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.55rem 0.75rem;
+  }
+  .tree-node.is-current > .tree-card {
+    background: #f4efe4;
+    border-color: var(--gold);
+    box-shadow: inset 3px 0 0 var(--forest);
+  }
+  .tree-name,
+  .tree-card a {
+    font-weight: 650;
+    color: var(--forest);
+    text-decoration: none;
+  }
+  .tree-card a:hover {
+    text-decoration: underline;
+  }
+  .tree-latin {
+    font-style: italic;
+    color: var(--ink-muted);
+    font-size: 0.9rem;
+  }
+  .tree-current,
+  .tree-divergence {
+    flex-basis: 100%;
+    font-size: 0.82rem;
+  }
+  .tree-current {
+    color: var(--gold-deep);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .tree-divergence {
+    color: var(--ink-muted);
+  }
+  @media (max-width: 640px) {
+    .tree-node ul {
+      margin-left: 0.45rem;
+      padding-left: 0.7rem;
+    }
+    .tree-node ul > .tree-node::before {
+      left: -0.7rem;
+      width: 0.6rem;
+    }
+  }
+</style>
