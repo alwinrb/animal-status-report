@@ -211,6 +211,15 @@ export interface UiStrings {
   storySources: string;
   storyShowFigures: string;
   storyShowTreeNotes: string;
+  storyPast: string;
+  storyToday: string;
+  storyMillionYearsAgo: string;
+  storyAliveToday: string;
+  storyExtinct: string;
+  storySplitDateUnknown: string;
+  storyTreeLegendSplit: string;
+  storyTreeLegendAlive: string;
+  storyTreeLegendExtinct: string;
   storyDashedLegend: string;
   storyPreliminary: string;
   storyTableCaption: string;

@@ -107,10 +107,10 @@ export const vancouverIslandMarmotStory: SpeciesStory = {
       fr: 'La marmotte de l’île de Vancouver est une espèce très jeune. Les études génétiques placent sa séparation d’avec la marmotte givrée du continent à seulement environ 0,4 à 1,2 million d’années, et pourtant elle a déjà son propre pelage brun chocolat et ne vit nulle part ailleurs.',
     },
     note: {
-      en: 'Branching follows Steppan and colleagues (2011). Open Tree of Life places all four species in the marmot genus; its current synthetic tree groups the Vancouver Island marmot with the Olympic marmot, while later field studies still treat the hoary marmot as the closest living relative. Divergence times are approximate.',
-      nl: 'De vertakking volgt Steppan en collega’s (2011). Open Tree of Life plaatst alle vier de soorten in het marmottengeslacht; de huidige synthetische boom groepeert de Vancouvermarmot met de olympische marmot, terwijl later veldonderzoek de grijze marmot nog steeds als naaste levende verwant beschouwt. De splitstijden zijn bij benadering.',
-      es: 'La ramificación sigue a Steppan y colegas (2011). Open Tree of Life sitúa a las cuatro especies en el género de las marmotas; su árbol sintético actual agrupa a la marmota de Vancouver con la marmota olímpica, mientras que estudios de campo posteriores siguen tratando a la marmota canosa como el pariente vivo más cercano. Los tiempos de divergencia son aproximados.',
-      fr: 'La ramification suit Steppan et ses collègues (2011). Open Tree of Life place les quatre espèces dans le genre des marmottes ; son arbre synthétique actuel regroupe la marmotte de l’île de Vancouver avec la marmotte olympique, tandis que des études de terrain plus récentes traitent encore la marmotte givrée comme le plus proche parent vivant. Les dates de divergence sont approximatives.',
+      en: 'Branching follows Steppan and colleagues (2011). The dates of about 2.6 million years and 0.4 to 1.2 million years are printed in that paper. The date of about 3.5 million years for the yellow-bellied marmot split is read from their Figure 3, because the paper text does not print that number; the gray bar on the figure gives a 95% range of roughly 2.5 to 4.8 million years. Open Tree of Life places all four species in the marmot genus; its current combined tree groups the Vancouver Island marmot with the Olympic marmot, while later field studies still treat the hoary marmot as the closest living relative. Status labels are IUCN Red List categories only.',
+      nl: 'De vertakking volgt Steppan en collega’s (2011). De tijden van ongeveer 2,6 miljoen jaar en 0,4 tot 1,2 miljoen jaar staan in dat artikel. De tijd van ongeveer 3,5 miljoen jaar voor de splitsing van de geelbuikmarmot is afgelezen uit hun figuur 3, omdat de tekst van het artikel dat getal niet noemt; de grijze balk in de figuur geeft een 95%-bereik van ruwweg 2,5 tot 4,8 miljoen jaar. Open Tree of Life plaatst alle vier de soorten in het marmottengeslacht; de huidige samengevoegde boom groepeert de Vancouvermarmot met de olympische marmot, terwijl later veldonderzoek de grijze marmot nog steeds als naaste levende verwant beschouwt. De statuslabels zijn alleen IUCN-categorieën.',
+      es: 'La ramificación sigue a Steppan y colegas (2011). Las fechas de unos 2,6 millones de años y de 0,4 a 1,2 millones de años están impresas en ese artículo. La fecha de unos 3,5 millones de años para la separación de la marmota de vientre amarillo se leyó en su figura 3, porque el texto del artículo no da ese número; la barra gris de la figura indica un rango del 95% de unos 2,5 a 4,8 millones de años. Open Tree of Life sitúa a las cuatro especies en el género de las marmotas; su árbol combinado actual agrupa a la marmota de Vancouver con la marmota olímpica, mientras que estudios de campo posteriores siguen tratando a la marmota canosa como el pariente vivo más cercano. Las etiquetas de estado son solo categorías de la Lista Roja de la UICN.',
+      fr: 'La ramification suit Steppan et ses collègues (2011). Les dates d’environ 2,6 millions d’années et de 0,4 à 1,2 million d’années sont imprimées dans cet article. La date d’environ 3,5 millions d’années pour la séparation de la marmotte à ventre jaune a été lue sur leur figure 3, car le texte de l’article ne donne pas ce nombre ; la barre grise de la figure indique un intervalle à 95 % d’environ 2,5 à 4,8 millions d’années. Open Tree of Life place les quatre espèces dans le genre des marmottes ; son arbre combiné actuel regroupe la marmotte de l’île de Vancouver avec la marmotte olympique, tandis que des études de terrain plus récentes traitent encore la marmotte givrée comme le plus proche parent vivant. Les mentions de statut sont uniquement des catégories de la Liste rouge de l’UICN.',
     },
     root: {
       id: 'petromarmota',
@@ -121,6 +121,19 @@ export const vancouverIslandMarmotStory: SpeciesStory = {
         fr: 'Marmottes de l’ouest de l’Amérique du Nord',
       },
       scientificName: 'Marmota',
+      splitMya: 3.5,
+      splitLabel: {
+        en: 'Split c. 3.5 million years ago',
+        nl: 'Splitsing ca. 3,5 miljoen jaar geleden',
+        es: 'Separación hace unos 3,5 millones de años',
+        fr: 'Séparation il y a env. 3,5 millions d’années',
+      },
+      splitSummary: {
+        en: 'Yellow-bellied marmot split from the other three',
+        nl: 'Geelbuikmarmot splitste zich af van de andere drie',
+        es: 'La marmota de vientre amarillo se separó de las otras tres',
+        fr: 'La marmotte à ventre jaune s’est séparée des trois autres',
+      },
       children: [
         {
           id: 'flaviventris',
@@ -131,6 +144,7 @@ export const vancouverIslandMarmotStory: SpeciesStory = {
             fr: 'Marmotte à ventre jaune',
           },
           scientificName: 'Marmota flaviventris',
+          iucnCode: 'LC',
         },
         {
           id: 'pnw',
@@ -140,11 +154,18 @@ export const vancouverIslandMarmotStory: SpeciesStory = {
             es: 'Marmotas del noroeste del Pacífico',
             fr: 'Marmottes du Nord-Ouest Pacifique',
           },
+          splitMya: 2.6,
           splitLabel: {
-            en: 'c. 2.6 million years ago',
-            nl: 'ca. 2,6 miljoen jaar geleden',
-            es: 'hace unos 2,6 millones de años',
-            fr: 'il y a env. 2,6 millions d’années',
+            en: 'Split c. 2.6 million years ago',
+            nl: 'Splitsing ca. 2,6 miljoen jaar geleden',
+            es: 'Separación hace unos 2,6 millones de años',
+            fr: 'Séparation il y a env. 2,6 millions d’années',
+          },
+          splitSummary: {
+            en: 'Olympic marmot split from the hoary and Vancouver Island marmots',
+            nl: 'Olympische marmot splitste zich af van de grijze marmot en de Vancouvermarmot',
+            es: 'La marmota olímpica se separó de la marmota canosa y la marmota de Vancouver',
+            fr: 'La marmotte olympique s’est séparée de la marmotte givrée et de la marmotte de l’île de Vancouver',
           },
           children: [
             {
@@ -156,6 +177,7 @@ export const vancouverIslandMarmotStory: SpeciesStory = {
                 fr: 'Marmotte olympique',
               },
               scientificName: 'Marmota olympus',
+              iucnCode: 'LC',
             },
             {
               id: 'caligata-vancouverensis',
@@ -165,11 +187,18 @@ export const vancouverIslandMarmotStory: SpeciesStory = {
                 es: 'Marmota canosa y marmota de Vancouver',
                 fr: 'Marmotte givrée et marmotte de l’île de Vancouver',
               },
+              splitMya: 0.8,
               splitLabel: {
-                en: 'c. 0.4–1.2 million years ago',
-                nl: 'ca. 0,4–1,2 miljoen jaar geleden',
-                es: 'hace unos 0,4–1,2 millones de años',
-                fr: 'il y a env. 0,4–1,2 million d’années',
+                en: 'Split c. 0.4–1.2 million years ago',
+                nl: 'Splitsing ca. 0,4–1,2 miljoen jaar geleden',
+                es: 'Separación hace unos 0,4–1,2 millones de años',
+                fr: 'Séparation il y a env. 0,4–1,2 million d’années',
+              },
+              splitSummary: {
+                en: 'Hoary marmot and Vancouver Island marmot split',
+                nl: 'Grijze marmot en Vancouvermarmot splitsten zich',
+                es: 'La marmota canosa y la marmota de Vancouver se separaron',
+                fr: 'La marmotte givrée et la marmotte de l’île de Vancouver se sont séparées',
               },
               children: [
                 {
@@ -181,6 +210,7 @@ export const vancouverIslandMarmotStory: SpeciesStory = {
                     fr: 'Marmotte givrée',
                   },
                   scientificName: 'Marmota caligata',
+                  iucnCode: 'LC',
                 },
                 {
                   id: 'vancouverensis',
@@ -193,6 +223,7 @@ export const vancouverIslandMarmotStory: SpeciesStory = {
                   scientificName: 'Marmota vancouverensis',
                   slug: 'vancouver-island-marmot',
                   current: true,
+                  iucnCode: 'CR',
                 },
               ],
             },

@@ -16,8 +16,15 @@ export interface FamilyTreeNode {
   /** Encyclopedia slug. Linked only when that page exists in the current language. */
   slug?: string;
   current?: boolean;
-  /** Approximate date of the split among this node's children, shown at the branch point. */
+  iucnCode?: 'EX' | 'EW' | 'CR' | 'EN' | 'VU' | 'NT' | 'LC' | 'DD' | 'NE';
+  extinct?: boolean;
+  /** Millions of years ago when an extinct tip ended. Omit if unknown. */
+  extinctMya?: number;
+  /** Approximate age of the split among this node's children, in millions of years. */
+  splitMya?: number;
   splitLabel?: LocalizedText;
+  /** Plain sentence naming which animals separated at this split. */
+  splitSummary?: LocalizedText;
   children?: FamilyTreeNode[];
 }
 

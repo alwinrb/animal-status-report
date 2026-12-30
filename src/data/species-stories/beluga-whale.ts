@@ -82,10 +82,10 @@ export const belugaWhaleStory: SpeciesStory = {
       fr: 'Le béluga et le narval sont le plus proche parent vivant l’un de l’autre, et les deux seuls membres vivants de leur famille. Ils se sont séparés il y a environ 6 millions d’années, et pourtant un hybride entre eux a été documenté dans la nature.',
     },
     note: {
-      en: 'Open Tree of Life places the beluga and narwhal together in the family Monodontidae. The split date is an approximate molecular estimate: McGowen and colleagues (2009) dated the family at about 6.3 million years, with a wide uncertainty range.',
-      nl: 'Open Tree of Life plaatst de beloega en de narwal samen in de familie Monodontidae. De splitstijd is een benaderende moleculaire schatting: McGowen en collega’s (2009) dateerden de familie op ongeveer 6,3 miljoen jaar, met een ruime onzekerheidsmarge.',
-      es: 'Open Tree of Life sitúa a la beluga y al narval juntos en la familia Monodontidae. La fecha de separación es una estimación molecular aproximada: McGowen y colegas (2009) dataron la familia en unos 6,3 millones de años, con un amplio margen de incertidumbre.',
-      fr: 'Open Tree of Life place le béluga et le narval ensemble dans la famille des Monodontidae. La date de séparation est une estimation moléculaire approximative : McGowen et ses collègues (2009) ont daté la famille à environ 6,3 millions d’années, avec une large marge d’incertitude.',
+      en: 'Open Tree of Life places the beluga and narwhal together as the only two living members of their family. The split date is an approximate molecular estimate from McGowen and colleagues (2009): about 6.3 million years ago, with a wide 95% range of about 2.7 to 10.2 million years. Status labels are IUCN Red List categories only: both species are Least Concern.',
+      nl: 'Open Tree of Life plaatst de beloega en de narwal samen als de enige twee levende leden van hun familie. De splitstijd is een benaderende moleculaire schatting van McGowen en collega’s (2009): ongeveer 6,3 miljoen jaar geleden, met een ruim 95%-bereik van ongeveer 2,7 tot 10,2 miljoen jaar. De statuslabels zijn alleen IUCN-categorieën: beide soorten zijn niet bedreigd.',
+      es: 'Open Tree of Life sitúa a la beluga y al narval juntos como los dos únicos miembros vivos de su familia. La fecha de separación es una estimación molecular aproximada de McGowen y colegas (2009): hace unos 6,3 millones de años, con un amplio rango del 95% de unos 2,7 a 10,2 millones de años. Las etiquetas de estado son solo categorías de la Lista Roja de la UICN: ambas especies son de preocupación menor.',
+      fr: 'Open Tree of Life place le béluga et le narval ensemble comme les deux seuls membres vivants de leur famille. La date de séparation est une estimation moléculaire approximative de McGowen et ses collègues (2009) : il y a environ 6,3 millions d’années, avec un large intervalle à 95 % d’environ 2,7 à 10,2 millions d’années. Les mentions de statut sont uniquement des catégories de la Liste rouge de l’UICN : les deux espèces sont de préoccupation mineure.',
     },
     root: {
       id: 'monodontidae',
@@ -96,11 +96,18 @@ export const belugaWhaleStory: SpeciesStory = {
         fr: 'Monodontidae, les baleines blanches actuelles',
       },
       scientificName: 'Monodontidae',
+      splitMya: 6.3,
       splitLabel: {
-        en: 'c. 6 million years ago',
-        nl: 'ca. 6 miljoen jaar geleden',
-        es: 'hace unos 6 millones de años',
-        fr: 'il y a env. 6 millions d’années',
+        en: 'Split c. 6.3 million years ago',
+        nl: 'Splitsing ca. 6,3 miljoen jaar geleden',
+        es: 'Separación hace unos 6,3 millones de años',
+        fr: 'Séparation il y a env. 6,3 millions d’années',
+      },
+      splitSummary: {
+        en: 'Beluga whale and narwhal split',
+        nl: 'Beloega en narwal splitsten zich',
+        es: 'La beluga y el narval se separaron',
+        fr: 'Le béluga et le narval se sont séparés',
       },
       children: [
         {
@@ -114,6 +121,7 @@ export const belugaWhaleStory: SpeciesStory = {
           scientificName: 'Delphinapterus leucas',
           slug: 'beluga-whale',
           current: true,
+          iucnCode: 'LC',
         },
         {
           id: 'narwhal',
@@ -125,6 +133,7 @@ export const belugaWhaleStory: SpeciesStory = {
           },
           scientificName: 'Monodon monoceros',
           slug: 'narwhal',
+          iucnCode: 'LC',
         },
       ],
     },

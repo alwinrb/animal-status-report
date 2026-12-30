@@ -2,9 +2,10 @@
 import type { CollectionEntry } from 'astro:content';
 import type { FamilyTreeNode } from '../lib/species-story';
 import { storyText } from '../lib/species-story';
-import { layoutCladogram } from '../lib/cladogram';
+import { layoutTimelineTree } from '../lib/timeline-tree';
 import { localizePath, type Lang } from '../lib/i18n';
 import { t } from '../i18n';
+import type { IucnCode } from '../lib/iucn';
 
 interface Props {
   root: FamilyTreeNode;
@@ -14,116 +15,235 @@ interface Props {
 
 const { root, lang, animals } = Astro.props;
 const strings = t(lang);
-const layout = layoutCladogram(root);
+const layout = layoutTimelineTree(root);
+const hasExtinct = layout.tips.some((tip) => tip.node.extinct || tip.node.iucnCode === 'EX');
 
-function leafLabel(node: FamilyTreeNode): string {
+function tipName(node: FamilyTreeNode): string {
   const page = node.slug ? animals.find((animal) => animal.data.slug === node.slug) : undefined;
   return page?.data.name ?? storyText(node.name, lang);
 }
 
-function leafHref(node: FamilyTreeNode): string | undefined {
+function tipHref(node: FamilyTreeNode): string | undefined {
   if (!node.slug || node.current) return undefined;
   const page = animals.find((animal) => animal.data.slug === node.slug);
   return page ? localizePath(`/animals/${page.data.slug}/`, lang) : undefined;
 }
+
+function statusLabel(node: FamilyTreeNode): string | undefined {
+  if (!node.iucnCode) return undefined;
+  return strings.iucnNames[node.iucnCode as IucnCode];
+}
 ---
 
-<figure class="cladogram">
-  <svg
-    viewBox={`0 0 ${layout.width} ${layout.height}`}
-    role="img"
-    aria-label={strings.storyFamilyTree}
-  >
-    {layout.lines.map((line) => (
-      <line x1={line.x1} y1={line.y1} x2={line.x2} y2={line.y2} class="clado-line" />
+<figure class="timeline-tree">
+  <div class="tt-stage" style={`--rows: ${layout.tips.length};`}>
+    <svg viewBox={`0 0 ${layout.width} ${layout.height}`} preserveAspectRatio="none" role="img" aria-label={strings.storyFamilyTree}>
+      {layout.ticks.map((tick) => (
+        <line x1={tick.x} y1={layout.plotTop} x2={tick.x} y2={layout.plotBottom} class="tt-guide" />
+      ))}
+      <line x1={layout.todayX} y1={layout.plotTop - 6} x2={layout.todayX} y2={layout.plotBottom} class="tt-today" />
+      {layout.lines.map((line) => (
+        <line x1={line.x1} y1={line.y1} x2={line.x2} y2={line.y2} class="tt-branch" />
+      ))}
+      {layout.splits.map((split) => (
+        <line
+          x1={split.x}
+          y1={split.y}
+          x2={split.x}
+          y2={split.labelY}
+          class="tt-leader"
+        />
+      ))}
+    </svg>
+    <span class="tt-head-label" style={`left: ${(layout.pastX / layout.width) * 100}%;`}>{strings.storyPast}</span>
+    <span class="tt-head-label tt-today-label" style={`left: ${(layout.todayX / layout.width) * 100}%;`}>{strings.storyToday}</span>
+    {layout.ticks.filter((tick) => layout.todayX - tick.x > 42).map((tick) => (
+      <span class="tt-tick" style={`left: ${(tick.x / layout.width) * 100}%; top: ${((layout.height - 36) / layout.height) * 100}%;`}>{tick.mya}</span>
     ))}
-    {layout.forks.map((fork) => (
-      fork.node.splitLabel && (
-        <foreignObject
-          x={fork.x + 5}
-          y={fork.y - 16}
-          width={Math.max(layout.labelX - fork.x - 10, 48)}
-          height={32}
-        >
-          <div class="clado-date">{storyText(fork.node.splitLabel, lang)}</div>
-        </foreignObject>
-      )
+    <span class="tt-tick tt-tick-today" style={`left: ${(layout.todayX / layout.width) * 100}%; top: ${((layout.height - 36) / layout.height) * 100}%;`}>{strings.storyToday}</span>
+    {layout.splits.map((split) => (
+      <div
+        class="tt-split-label"
+        style={`left: ${(split.labelX / layout.width) * 100}%; top: ${(split.labelY / layout.height) * 100}%; width: ${(split.labelWidth / layout.width) * 100}%;`}
+      >
+        <strong>{split.node.splitLabel ? storyText(split.node.splitLabel, lang) : strings.storySplitDateUnknown}</strong>
+        {split.node.splitSummary && <span>{storyText(split.node.splitSummary, lang)}</span>}
+      </div>
     ))}
-    {layout.leaves.map((leaf) => {
-      const href = leafHref(leaf.node);
-      const label = leafLabel(leaf.node);
-      const top = leaf.y - layout.rowHeight / 2 + 2;
+    {layout.splits.map((split) => (
+      <i
+        class="tt-split-dot"
+        style={`left: ${(split.x / layout.width) * 100}%; top: ${(split.y / layout.height) * 100}%;`}
+      ></i>
+    ))}
+    {layout.tips.map((tip) => (
+      <i
+        class:list={['tt-tip-mark', { 'is-extinct': tip.node.extinct || tip.node.iucnCode === 'EX' }]}
+        style={`left: ${(tip.x / layout.width) * 100}%; top: ${(tip.y / layout.height) * 100}%;`}
+      ></i>
+    ))}
+    {layout.tips.map((tip) => {
+      const href = tipHref(tip.node);
+      const extinct = Boolean(tip.node.extinct || tip.node.iucnCode === 'EX');
+      const left = ((layout.todayX + 10) / layout.width) * 100;
+      const top = (tip.y / layout.height) * 100;
       return (
-        <foreignObject x={layout.labelX} y={top} width={layout.labelWidth} height={layout.rowHeight - 4}>
-          <div class:list={['clado-leaf', { 'is-current': leaf.node.current }]}>
-            {href ? <a href={href}>{label}</a> : <span class="clado-name">{label}</span>}
-            {leaf.node.scientificName && <span class="clado-latin">{leaf.node.scientificName}</span>}
-            {leaf.node.current && <span class="clado-current">{strings.storyThisSpecies}</span>}
-          </div>
-        </foreignObject>
+        <div class:list={['tt-tip', { 'is-current': tip.node.current }]} style={`left: ${left}%; top: ${top}%;`}>
+          {href ? <a href={href}>{tipName(tip.node)}</a> : <strong>{tipName(tip.node)}</strong>}
+          {tip.node.scientificName && <span class="tt-latin">{tip.node.scientificName}</span>}
+          {tip.node.current && <span class="tt-current">{strings.storyThisSpecies}</span>}
+          {statusLabel(tip.node) && <span>{statusLabel(tip.node)}</span>}
+          <span>{extinct ? strings.storyExtinct : strings.storyAliveToday}</span>
+        </div>
       );
     })}
-  </svg>
+  </div>
+  <p class="tt-axis-caption">{strings.storyMillionYearsAgo}</p>
+  <ul class="tt-legend">
+    <li><i class="legend-split"></i>{strings.storyTreeLegendSplit}</li>
+    <li><i class="legend-alive"></i>{strings.storyTreeLegendAlive}</li>
+    {hasExtinct && <li><i class="legend-extinct"></i>{strings.storyTreeLegendExtinct}</li>}
+  </ul>
 </figure>
 
 <style>
-  .cladogram {
-    margin: 0.4rem 0 0.8rem;
+  .timeline-tree {
+    margin: 0.5rem 0 0.9rem;
+    padding: 0.7rem 0.55rem 0.65rem;
+    max-width: 40rem;
+    background: #fbf8f2;
+    border: 1px solid #e4d9c6;
+    border-radius: 14px;
   }
-  .cladogram svg {
+  .tt-stage {
+    position: relative;
+    width: 100%;
+    height: calc(var(--rows) * 11.4rem + 5.4rem);
+  }
+  .tt-stage svg {
     display: block;
     width: 100%;
-    max-width: 36rem;
-    height: auto;
-    overflow: visible;
+    height: 100%;
   }
-  .clado-line {
-    stroke: var(--forest);
-    stroke-width: 2;
-    stroke-linecap: square;
+  .tt-head-label,
+  .tt-tick {
+    position: absolute;
+    transform: translateX(-50%);
+    color: var(--ink-muted);
+    font-size: 0.75rem;
+    white-space: nowrap;
   }
-  .clado-date {
+  .tt-axis-caption {
+    margin: 0.35rem 0 0;
+    text-align: center;
+    color: var(--ink-muted);
+    font-size: 0.82rem;
+  }
+  .tt-head-label { top: 0; }
+  .tt-today-label,
+  .tt-tick-today {
     color: var(--gold-deep);
-    font-size: 0.72rem;
-    font-family: var(--font-sans);
-    font-weight: 650;
-    line-height: 1.15;
+    font-weight: 700;
   }
-  .clado-leaf {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    min-height: 100%;
-    padding: 0.15rem 0.35rem;
+  .tt-guide { stroke: #e6dccb; stroke-width: 1; vector-effect: non-scaling-stroke; }
+  .tt-today { stroke: #8a6424; stroke-width: 1.4; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
+  .tt-branch { stroke: #23322a; stroke-width: 2.3; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+  .tt-leader { stroke: #c69749; stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+  .tt-split-dot,
+  .tt-tip-mark {
+    position: absolute;
+    width: 11px;
+    height: 11px;
+    margin: -5.5px 0 0 -5.5px;
+    border-radius: 50%;
+    background: #c69749;
+    border: 1.5px solid #6d5426;
     box-sizing: border-box;
   }
-  .clado-leaf.is-current {
-    background: #f4efe4;
-    border: 1px solid var(--gold);
-    border-radius: 8px;
+  .tt-tip-mark {
+    width: 10px;
+    height: 10px;
+    margin: -5px 0 0 -5px;
+    background: #fbf8f2;
+    border: 1.8px solid #23322a;
   }
-  .clado-name,
-  .clado-leaf a {
-    font-weight: 650;
+  .tt-tip-mark.is-extinct {
+    border-radius: 1px;
+    background: #525b54;
+    border-color: #525b54;
+  }
+  .tt-split-label {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 0.08rem;
+    color: #3d463f;
+    padding: 0.12rem 0.2rem;
+    background: #fbf8f2;
+    font-size: 0.68rem;
+    line-height: 1.2;
+    pointer-events: none;
+  }
+  .tt-split-label strong {
+    color: #6d5426;
+    font-size: 0.7rem;
+  }
+  .tt-tip {
+    position: absolute;
+    width: 46%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.05rem;
+    font-size: 0.72rem;
+    line-height: 1.2;
+    color: var(--forest);
+    transform: translateY(-50%);
+  }
+  .tt-tip strong,
+  .tt-tip a {
+    font-weight: 700;
     color: var(--forest);
     text-decoration: none;
-    line-height: 1.2;
-    font-size: 0.92rem;
+    font-size: 0.84rem;
   }
-  .clado-leaf a:hover {
-    text-decoration: underline;
+  .tt-tip a:hover { text-decoration: underline; }
+  .tt-tip.is-current {
+    background: #f6efe0;
+    border: 1.5px solid var(--gold);
+    border-radius: 10px;
+    padding: 0.28rem 0.4rem;
+    width: 44%;
   }
-  .clado-latin {
-    font-style: italic;
-    color: var(--ink-muted);
-    font-size: 0.78rem;
-    line-height: 1.2;
-  }
-  .clado-current {
+  .tt-latin { font-style: italic; color: var(--ink-muted); }
+  .tt-current {
     color: var(--gold-deep);
-    font-size: 0.68rem;
+    font-size: 0.64rem;
     font-weight: 700;
     letter-spacing: 0.04em;
     text-transform: uppercase;
   }
+  .tt-legend {
+    list-style: none;
+    margin: 0.45rem 0 0;
+    padding: 0;
+    color: #3d463f;
+    font-size: 0.84rem;
+  }
+  .tt-legend li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.45rem;
+    margin-top: 0.25rem;
+  }
+  .legend-split,
+  .legend-alive,
+  .legend-extinct {
+    flex: none;
+    width: 0.7rem;
+    height: 0.7rem;
+    margin-top: 0.2rem;
+  }
+  .legend-split { border-radius: 50%; background: #c69749; border: 1.5px solid #6d5426; }
+  .legend-alive { border-radius: 50%; background: #fbf8f2; border: 1.5px solid #23322a; }
+  .legend-extinct { background: #525b54; }
 </style>
