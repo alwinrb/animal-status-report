@@ -213,6 +213,8 @@ export const fr: UiStrings = {
   storyThisSpecies: 'Cette espèce',
   storySources: 'Sources : ',
   storyShowFigures: 'Afficher les chiffres et les notes',
+  storyShowTreeNotes: 'Afficher les sources et les notes',
+  storyDashedLegend: 'Une ligne pointillée marque un écart de plusieurs années ou un changement de méthode de comptage.',
   storyPreliminary: 'Le cercle ouvert est un dénombrement provisoire.',
   storyTableCaption: 'Chiffres du graphique',
   storyYear: 'Année',

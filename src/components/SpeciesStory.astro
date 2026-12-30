@@ -34,22 +34,21 @@ const hasPreliminary = Boolean(story?.population?.points.some((point) => point.p
     <section class="story-block" aria-labelledby="family-tree-heading">
       <h3 id="family-tree-heading">{strings.storyFamilyTree}</h3>
       <p>{storyText(story.familyTree.insight, lang)}</p>
-      <div class="family-tree-wrap">
-        <ul class="family-tree">
-          <FamilyTree node={story.familyTree.root} lang={lang} animals={animals} />
-        </ul>
-      </div>
-      {story.familyTree.note && <p class="story-note">{storyText(story.familyTree.note, lang)}</p>}
-      <p class="story-sources">
-        <strong>{strings.storySources}</strong>
-        {story.familyTree.sources.map((source, index) => (
-          <>
-            {index > 0 && '; '}
-            <a href={source.url} target="_blank" rel="noopener">{source.title}</a>
-            {source.publisher && <span> — {source.publisher}</span>}
-          </>
-        ))}
-      </p>
+      <FamilyTree root={story.familyTree.root} lang={lang} animals={animals} />
+      <details class="story-details">
+        <summary>{strings.storyShowTreeNotes}</summary>
+        {story.familyTree.note && <p class="story-note">{storyText(story.familyTree.note, lang)}</p>}
+        <p class="story-sources">
+          <strong>{strings.storySources}</strong>
+          {story.familyTree.sources.map((source, index) => (
+            <>
+              {index > 0 && '; '}
+              <a href={source.url} target="_blank" rel="noopener">{source.title}</a>
+              {source.publisher && <span> — {source.publisher}</span>}
+            </>
+          ))}
+        </p>
+      </details>
     </section>
   )}
 
@@ -100,10 +99,16 @@ const hasPreliminary = Boolean(story?.population?.points.some((point) => point.p
               </title>
             </circle>
           ))}
-          {chart.xLabels.map((label) => (
-            <text x={label.x} y={chart.height - 10} class="chart-axis" text-anchor="middle">{label.year}</text>
+          {chart.xLabels.map((label, index) => (
+            <text
+              x={label.x}
+              y={chart.height - 10}
+              class="chart-axis"
+              text-anchor={index === 0 ? 'start' : index === chart.xLabels.length - 1 ? 'end' : 'middle'}
+            >{label.year}</text>
           ))}
         </svg>
+        <p class="chart-legend">{strings.storyDashedLegend}</p>
         {hasPreliminary && <p class="chart-legend">{strings.storyPreliminary}</p>}
       </figure>
       <details class="story-details">

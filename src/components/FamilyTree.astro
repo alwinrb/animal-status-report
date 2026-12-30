@@ -2,143 +2,128 @@
 import type { CollectionEntry } from 'astro:content';
 import type { FamilyTreeNode } from '../lib/species-story';
 import { storyText } from '../lib/species-story';
+import { layoutCladogram } from '../lib/cladogram';
 import { localizePath, type Lang } from '../lib/i18n';
 import { t } from '../i18n';
 
 interface Props {
-  node: FamilyTreeNode;
+  root: FamilyTreeNode;
   lang: Lang;
   animals: CollectionEntry<'animals'>[];
 }
 
-const { node, lang, animals } = Astro.props;
+const { root, lang, animals } = Astro.props;
 const strings = t(lang);
-const page = node.slug ? animals.find((animal) => animal.data.slug === node.slug) : undefined;
-const label = page?.data.name ?? storyText(node.name, lang);
-const hasChildren = Boolean(node.children && node.children.length > 0);
+const layout = layoutCladogram(root);
+
+function leafLabel(node: FamilyTreeNode): string {
+  const page = node.slug ? animals.find((animal) => animal.data.slug === node.slug) : undefined;
+  return page?.data.name ?? storyText(node.name, lang);
+}
+
+function leafHref(node: FamilyTreeNode): string | undefined {
+  if (!node.slug || node.current) return undefined;
+  const page = animals.find((animal) => animal.data.slug === node.slug);
+  return page ? localizePath(`/animals/${page.data.slug}/`, lang) : undefined;
+}
 ---
 
-<li class:list={['clado-node', { 'is-current': node.current, 'has-children': hasChildren }]}>
-  <div class="clado-row">
-    <span class="clado-elbow" aria-hidden="true"></span>
-    <div class="clado-label">
-      {page && !node.current ? (
-        <a href={localizePath(`/animals/${page.data.slug}/`, lang)}>{label}</a>
-      ) : (
-        <span class="clado-name">{label}</span>
-      )}
-      {node.scientificName && <span class="clado-latin">{node.scientificName}</span>}
-      {node.current && <span class="clado-current">{strings.storyThisSpecies}</span>}
-    </div>
-  </div>
-  {hasChildren && (
-    <div class="clado-branch">
-      {node.splitLabel && <p class="clado-split">{storyText(node.splitLabel, lang)}</p>}
-      <ul>
-        {node.children!.map((child) => (
-          <Astro.self node={child} lang={lang} animals={animals} />
-        ))}
-      </ul>
-    </div>
-  )}
-</li>
+<figure class="cladogram">
+  <svg
+    viewBox={`0 0 ${layout.width} ${layout.height}`}
+    role="img"
+    aria-label={strings.storyFamilyTree}
+  >
+    {layout.lines.map((line) => (
+      <line x1={line.x1} y1={line.y1} x2={line.x2} y2={line.y2} class="clado-line" />
+    ))}
+    {layout.forks.map((fork) => (
+      fork.node.splitLabel && (
+        <foreignObject
+          x={fork.x + 5}
+          y={fork.y - 16}
+          width={Math.max(layout.labelX - fork.x - 10, 48)}
+          height={32}
+        >
+          <div class="clado-date">{storyText(fork.node.splitLabel, lang)}</div>
+        </foreignObject>
+      )
+    ))}
+    {layout.leaves.map((leaf) => {
+      const href = leafHref(leaf.node);
+      const label = leafLabel(leaf.node);
+      const top = leaf.y - layout.rowHeight / 2 + 2;
+      return (
+        <foreignObject x={layout.labelX} y={top} width={layout.labelWidth} height={layout.rowHeight - 4}>
+          <div class:list={['clado-leaf', { 'is-current': leaf.node.current }]}>
+            {href ? <a href={href}>{label}</a> : <span class="clado-name">{label}</span>}
+            {leaf.node.scientificName && <span class="clado-latin">{leaf.node.scientificName}</span>}
+            {leaf.node.current && <span class="clado-current">{strings.storyThisSpecies}</span>}
+          </div>
+        </foreignObject>
+      );
+    })}
+  </svg>
+</figure>
 
 <style>
-  .clado-node,
-  .clado-node ul {
-    list-style: none;
-    margin: 0;
-    padding: 0;
+  .cladogram {
+    margin: 0.4rem 0 0.8rem;
   }
-  .clado-row {
+  .cladogram svg {
+    display: block;
+    width: 100%;
+    max-width: 36rem;
+    height: auto;
+    overflow: visible;
+  }
+  .clado-line {
+    stroke: var(--forest);
+    stroke-width: 2;
+    stroke-linecap: square;
+  }
+  .clado-date {
+    color: var(--gold-deep);
+    font-size: 0.72rem;
+    font-family: var(--font-sans);
+    font-weight: 650;
+    line-height: 1.15;
+  }
+  .clado-leaf {
     display: flex;
-    align-items: flex-start;
-    gap: 0.45rem;
-    min-width: 0;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 100%;
+    padding: 0.15rem 0.35rem;
+    box-sizing: border-box;
   }
-  .clado-elbow {
-    display: none;
-  }
-  .clado-label {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 0.15rem 0.5rem;
-    min-width: 0;
-    padding: 0.15rem 0;
+  .clado-leaf.is-current {
+    background: #f4efe4;
+    border: 1px solid var(--gold);
+    border-radius: 8px;
   }
   .clado-name,
-  .clado-label a {
+  .clado-leaf a {
     font-weight: 650;
     color: var(--forest);
     text-decoration: none;
-    overflow-wrap: anywhere;
+    line-height: 1.2;
+    font-size: 0.92rem;
   }
-  .clado-label a:hover {
+  .clado-leaf a:hover {
     text-decoration: underline;
   }
   .clado-latin {
     font-style: italic;
     color: var(--ink-muted);
-    font-size: 0.86rem;
+    font-size: 0.78rem;
+    line-height: 1.2;
   }
   .clado-current {
     color: var(--gold-deep);
-    font-size: 0.75rem;
+    font-size: 0.68rem;
     font-weight: 700;
     letter-spacing: 0.04em;
     text-transform: uppercase;
-  }
-  .clado-node.is-current > .clado-row .clado-label {
-    background: #f4efe4;
-    border: 1px solid var(--gold);
-    border-radius: 8px;
-    padding: 0.35rem 0.55rem;
-  }
-  .clado-branch {
-    margin: 0.15rem 0 0.15rem 0.55rem;
-    padding-left: 0.95rem;
-    border-left: 2px solid var(--forest);
-  }
-  .clado-split {
-    margin: 0.15rem 0 0.35rem;
-    color: var(--gold-deep);
-    font-size: 0.82rem;
-    font-weight: 650;
-  }
-  .clado-branch > ul > .clado-node {
-    position: relative;
-    padding: 0.2rem 0;
-  }
-  .clado-branch > ul > .clado-node > .clado-row > .clado-elbow {
-    display: block;
-    flex: 0 0 0.85rem;
-    width: 0.85rem;
-    height: 0.85rem;
-    margin-top: 0.45rem;
-    border-bottom: 2px solid var(--forest);
-    border-left: 2px solid var(--forest);
-    border-bottom-left-radius: 6px;
-    transform: translateX(-0.95rem);
-  }
-  .clado-branch > ul > .clado-node > .clado-row {
-    margin-left: -0.85rem;
-  }
-  @media (max-width: 640px) {
-    .clado-latin {
-      flex-basis: 100%;
-    }
-    .clado-branch {
-      margin-left: 0.35rem;
-      padding-left: 0.75rem;
-    }
-    .clado-branch > ul > .clado-node > .clado-row > .clado-elbow {
-      transform: translateX(-0.75rem);
-      flex-basis: 0.7rem;
-      width: 0.7rem;
-    }
-    .clado-branch > ul > .clado-node > .clado-row {
-      margin-left: -0.7rem;
-    }
   }
 </style>

@@ -213,6 +213,8 @@ export const es: UiStrings = {
   storyThisSpecies: 'Esta especie',
   storySources: 'Fuentes: ',
   storyShowFigures: 'Mostrar cifras y notas',
+  storyShowTreeNotes: 'Mostrar fuentes y notas',
+  storyDashedLegend: 'Una línea discontinua marca un hueco de varios años o un cambio de método de recuento.',
   storyPreliminary: 'El círculo abierto es un recuento preliminar.',
   storyTableCaption: 'Cifras del gráfico',
   storyYear: 'Año',

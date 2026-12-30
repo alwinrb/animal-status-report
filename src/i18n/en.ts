@@ -213,6 +213,8 @@ export const en: UiStrings = {
   storyThisSpecies: 'This species',
   storySources: 'Sources: ',
   storyShowFigures: 'Show figures and notes',
+  storyShowTreeNotes: 'Show sources and notes',
+  storyDashedLegend: 'A dashed line marks a gap of several years or a change in counting method.',
   storyPreliminary: 'The open circle is a preliminary count.',
   storyTableCaption: 'Figures behind the chart',
   storyYear: 'Year',

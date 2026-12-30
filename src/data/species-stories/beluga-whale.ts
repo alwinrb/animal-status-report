@@ -97,10 +97,10 @@ export const belugaWhaleStory: SpeciesStory = {
       },
       scientificName: 'Monodontidae',
       splitLabel: {
-        en: 'About 6 million years ago',
-        nl: 'Ongeveer 6 miljoen jaar geleden',
-        es: 'Hace unos 6 millones de años',
-        fr: 'Il y a environ 6 millions d’années',
+        en: 'c. 6 million years ago',
+        nl: 'ca. 6 miljoen jaar geleden',
+        es: 'hace unos 6 millones de años',
+        fr: 'il y a env. 6 millions d’années',
       },
       children: [
         {

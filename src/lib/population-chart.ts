@@ -53,7 +53,7 @@ export function buildPopulationChart(points: PopulationPoint[]): PopulationChart
   const width = 360;
   const height = 210;
   const plotLeft = 40;
-  const plotRight = 12;
+  const plotRight = 22;
   const plotTop = 14;
   const plotBottom = 32;
   const innerWidth = width - plotLeft - plotRight;

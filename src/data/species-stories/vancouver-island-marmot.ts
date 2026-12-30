@@ -141,10 +141,10 @@ export const vancouverIslandMarmotStory: SpeciesStory = {
             fr: 'Marmottes du Nord-Ouest Pacifique',
           },
           splitLabel: {
-            en: 'About 2.6 million years ago',
-            nl: 'Ongeveer 2,6 miljoen jaar geleden',
-            es: 'Hace unos 2,6 millones de años',
-            fr: 'Il y a environ 2,6 millions d’années',
+            en: 'c. 2.6 million years ago',
+            nl: 'ca. 2,6 miljoen jaar geleden',
+            es: 'hace unos 2,6 millones de años',
+            fr: 'il y a env. 2,6 millions d’années',
           },
           children: [
             {
@@ -166,10 +166,10 @@ export const vancouverIslandMarmotStory: SpeciesStory = {
                 fr: 'Marmotte givrée et marmotte de l’île de Vancouver',
               },
               splitLabel: {
-                en: 'About 0.4–1.2 million years ago',
-                nl: 'Ongeveer 0,4–1,2 miljoen jaar geleden',
-                es: 'Hace unos 0,4–1,2 millones de años',
-                fr: 'Il y a environ 0,4–1,2 million d’années',
+                en: 'c. 0.4–1.2 million years ago',
+                nl: 'ca. 0,4–1,2 miljoen jaar geleden',
+                es: 'hace unos 0,4–1,2 millones de años',
+                fr: 'il y a env. 0,4–1,2 million d’années',
               },
               children: [
                 {
@@ -329,10 +329,10 @@ export const vancouverIslandMarmotStory: SpeciesStory = {
       {
         year: 2025,
         text: {
-          en: 'About 420 marmots were counted in the wild, the highest field count in the Foundation’s annual reports.',
-          nl: 'Er werden ongeveer 420 marmotten in het wild geteld, de hoogste veldtelling in de jaarverslagen van de stichting.',
-          es: 'Se contaron unas 420 marmotas en libertad, el recuento de campo más alto en los informes anuales de la fundación.',
-          fr: 'Environ 420 marmottes ont été dénombrées à l’état sauvage, le plus haut décompte de terrain dans les rapports annuels de la fondation.',
+          en: 'About 420 marmots were counted in the wild, the highest field count at the time.',
+          nl: 'Er werden ongeveer 420 marmotten in het wild geteld, de hoogste veldtelling tot dan toe.',
+          es: 'Se contaron unas 420 marmotas en libertad, el recuento de campo más alto hasta entonces.',
+          fr: 'Environ 420 marmottes ont été dénombrées à l’état sauvage, le plus haut décompte de terrain à cette date.',
         },
         source: mrf2025,
       },

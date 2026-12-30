@@ -213,6 +213,8 @@ export const nl: UiStrings = {
   storyThisSpecies: 'Deze soort',
   storySources: 'Bronnen: ',
   storyShowFigures: 'Toon cijfers en toelichting',
+  storyShowTreeNotes: 'Toon bronnen en toelichting',
+  storyDashedLegend: 'Een stippellijn markeert een gat van meerdere jaren of een andere telmethode.',
   storyPreliminary: 'De open cirkel is een voorlopige telling.',
   storyTableCaption: 'Cijfers achter de grafiek',
   storyYear: 'Jaar',

@@ -210,6 +210,8 @@ export interface UiStrings {
   storyThisSpecies: string;
   storySources: string;
   storyShowFigures: string;
+  storyShowTreeNotes: string;
+  storyDashedLegend: string;
   storyPreliminary: string;
   storyTableCaption: string;
   storyYear: string;
