@@ -1,14 +1,14 @@
 ---
 lang: nl
 slug: wisdom-returns-midway-2026
-title: "Wisdom, de oudst bekende geringde wilde vogel, keert terug naar Midway"
+title: "Laysanalbatros Wisdom, in 1956 voor het eerst geringd, is opnieuw gezien op Midway"
 date: "2026-12-22"
 publishedAt: "2026-12-22T07:56:35.000Z"
-summary: "Wisdom, de laysanalbatros met pootring Z333, keerde op 6 december 2026 terug naar Midway. Ze is waarschijnlijk minstens 75 jaar oud."
+summary: "Medewerkers herkenden Wisdom op 6 december 2026 aan ring Z333. De laysanalbatros is waarschijnlijk minstens 75, en de status Gevoelig uit 2018 blijft staan."
 relatedAnimalSlug: laysan-albatross
 region: Noordelijke Stille Oceaan
 topic: Terugkeer voor het broedseizoen
-conservationContext: "De laysanalbatros (Phoebastria immutabilis) staat als Gevoelig (A4bd) op de IUCN Rode Lijst, beoordeeld op 7 augustus 2018 en gepubliceerd in 2018, met een stabiele trend en ongeveer 1.600.000 volwassen dieren. Midway Atoll National Wildlife Refuge en Battle of Midway National Memorial, binnen Papahānaumokuākea Marine National Monument, herbergt bijna 70% van alle laysanalbatrossen. De soort blijft blootgesteld aan bijvangst in de visserij, vervuiling door plastic en lood, invasieve soorten en verlies van laaggelegen broedhabitat."
+conservationContext: "De laysanalbatros (Phoebastria immutabilis) staat als Gevoelig (A4bd) op de IUCN Rode Lijst, beoordeeld op 7 augustus 2018 en gepubliceerd in 2018, met een stabiele trend en ongeveer 1.600.000 volwassen dieren. Midway blijft een kernbroedplaats: de reservaatpagina van de Fish and Wildlife Service beschrijft bijna drie miljoen vogels, en het bericht van december 2026 zegt dat bijna 70% van de laysanalbatrossen van het atol afhankelijk is. Bijvangst, plastic en lood, invasieve soorten en verlies van laaggelegen broedeilanden blijven de status bepalen. De terugkeer van Wisdom is een ringgegeven, geen nieuwe Rode Lijst-beoordeling."
 sources:
   - title: "Wisdom is back at Midway Atoll National Wildlife Refuge"
     url: https://www.fws.gov/press-release/2026-12/wisdom-back-midway-atoll-national-wildlife-refuge
@@ -28,26 +28,26 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Wisdom_arrives_on_Midway,_2025_(54936672899).jpg
 ---
 
-Wisdom, de oudst bekende geringde wilde vogel, is teruggekeerd naar Midway Atoll National Wildlife Refuge and Battle of Midway National Memorial voor het broedseizoen 2026–2027. De U.S. Fish and Wildlife Service maakte de terugkeer bekend op 11 december 2026. Ze werd dit seizoen voor het eerst gezien en herkend op 6 december aan de ring om haar poot met de tekst “Z333”.
+Op 6 december 2026 herkenden biologen op Midway een laysanalbatros (*Phoebastria immutabilis*) aan ring Z333. De U.S. Fish and Wildlife Service maakte de waarneming bekend op 11 december. De vogel, bekend als Wisdom, was voor het laatst als broedend vastgelegd in 2024.
 
-Wisdom is een laysanalbatros (*Phoebastria immutabilis*), in het Hawaïaans *mōlī* genoemd. Bioloog Chandler Robbins ringde haar voor het eerst in 1956, tijdens het presidentschap van Eisenhower, nadat ze een ei had gelegd. Laysanalbatrossen broeden voor zover bekend niet vóór hun vijfde jaar, waardoor Wisdom waarschijnlijk minstens 75 jaar oud is.
+Haar leeftijd is afgeleid. Chandler Robbins bracht die ring aan in 1956, nadat ze al een ei had gelegd. Van deze soort is niet bekend dat ze vóór het vijfde jaar nestelt, dus ze is waarschijnlijk minstens 75. In het Hawaïaans heet de albatros *mōlī*.
 
-## Een nieuw seizoen na 2024
+## Een langlevende vogel van een nog steeds opgenomen soort
 
-Albatrossen blijven doorgaans hun leven lang bij dezelfde partner, maar als een partner niet meer naar de nestplaats terugkeert, zoeken ze een nieuwe. De laatste keer dat Wisdom een ei legde was in 2024, met een relatief nieuwe partner nadat haar langdurige partner Akeakamai niet meer terugkeerde. Dit seizoen hebben biologen gezien dat ze paargedrag vertoont met een andere, nieuwe mogelijke partner. Dat gedrag omvat poetsen, baltsdansen en samen een nestkom bouwen waarin een ei kan liggen.
+De IUCN-beoordeling van 2018 zet de laysanalbatros op Gevoelig onder criterium A4bd. Dezelfde beoordeling vermeldt een stabiele trend en ongeveer 1.600.000 volwassen dieren. Beoordelaars hielden die categorie aan omdat bijvangst aan de longline, plastic en lood, invasieve predatoren en overstroming van lage eilanden nog steeds een matig snelle afname kunnen veroorzaken. Dat één vogel de kolonie weer bereikt, herziet die status niet.
 
-Medewerkers van het reservaat hebben eerder geschat dat Wisdom in haar leven 50 tot 60 eieren heeft gelegd en dat tot 30 kuikens zijn uitgevlogen. Veel van haar overlevende nakomelingen hebben zelf ook kuikens grootgebracht op Midway.
+Een tweede officiële pagina zet de waarneming in context. Het reservaatoverzicht van de Fish and Wildlife Service beschrijft Midway als toevluchtsoord voor bijna drie miljoen vogels en als de grootste albatroskolonie ter wereld. Het bericht van december geeft verwante cijfers: meer dan 3 miljoen zeevogels gebruiken het reservaat en het monument, waaronder bijna 70 procent van de laysanalbatrossen en bijna 40 procent van de zwartvoetalbatrossen (*kaʻupu*). Ook bedreigde kortstaartalbatrossen (*makalena*) broeden er, samen met meer dan 22 zeevogelsoorten.
 
-“Wisdoms terugkeer laat echt de majesteit van deze langlevende soorten zien en hoeveel er nog te ontdekken valt,” zei Morgan Walter, waarnemend beheerder van het reservaat. “Als gevederde ambassadeur van Midway Atoll geeft Wisdom mij hoop voor de gezondheid van onze oceanen en de veerkracht van de natuur.”
+## Balts na een ontbrekende partner
 
-## Midway als bolwerk voor zeevogels
+Wisdom legde na 2024 geen ei. Haar eerdere vaste partner, Akeakamai, was niet meer teruggekeerd, en dat jaar nestelde ze met een nieuwere partner. Dit seizoen zagen medewerkers haar baltsen met een andere vogel, met wederzijds poetsen, dansfiguren en gedeeld werk aan een nestkuil. Paren blijven meestal bij elkaar, maar een ontbrekende partner kan tot een nieuwe band leiden.
 
-Tijdens het broedseizoen oefenen zowel gepaarde vogels als jonge en ongepaarde albatrossen uitgebreide baltsdansen. Bijna 70% van alle laysanalbatrossen en bijna 40% van de zwartvoetalbatrossen (*kaʻupu*), plus de bedreigde kortstaartalbatrossen (*makalena*), zijn afhankelijk van Midway. Naast albatrossen broeden er meer dan 22 zeevogelsoorten. In totaal gebruiken meer dan 3 miljoen individuele zeevogels het reservaat en het monument.
+Medewerkers van het reservaat hebben haar levenslange totaal eerder geschat op 50 tot 60 eieren, met tot 30 jongen die het nest verlieten. Sommige van die nakomelingen hebben zelf jongen grootgebracht op hetzelfde atol.
 
-Wetenschappelijke monitoring ondersteunt dat beheer. Jaarlijkse tellingen, surveys en ringprojecten sturen het beheer van het reservaat. De eerste albatros werd in 1936 op Midway geringd. Tot nu toe zijn er meer dan 275.000 albatrossen geringd.
+Waarnemend reservaatbeheerder Morgan Walter zei: “De terugkeer van Wisdom laat zien hoe ontzagwekkend deze langlevende soorten zijn, en hoeveel we nog over hen te weten kunnen komen.”
 
-Midway ligt aan het verre noordelijke uiteinde van de Hawaïaanse archipel, wordt beheerd door de U.S. Fish and Wildlife Service en ligt binnen Papahānaumokuākea Marine National Monument. Het eiland, ook bekend als Kauaihelani, biedt broedhabitat aan miljoenen zeevogels en is een ijkpunt voor de Slag om Midway. Het reservaat en het monument zijn momenteel gesloten voor publiek, en toegang vereist een vergunning.
+## Waarom een ring uit 1956 nog leesbaar is
 
-## Waarom Wisdoms terugkeer telt
+Het ringen van albatrossen op Midway begon in 1936. Sindsdien zijn er meer dan 275.000 vogels geringd. Jaarlijkse tellingen en die ringen sturen besluiten van het reservaat. De Fish and Wildlife Service richtte het reservaat op in 1988, en het Battle of Midway National Memorial kwam er in 2000 bij. Het atol ligt in Papahānaumokuākea Marine National Monument en heet ook Kauaihelani. Publieksbezoek is gesloten, en toegang vereist een vergunning.
 
-De IUCN-beoordeling van 2018 zet de laysanalbatros op Gevoelig omdat bekende bedreigingen en onzekerheid over hun toekomstige effecten leidden tot een verwachte matig snelle afname over drie generaties. Belangrijke drukfactoren zijn bijvangst in de longlinevisserij, inname van plastic en lood, invasieve predatoren en zeespiegelstijging op laaggelegen broedeilanden. Wisdoms terugkeer verandert die soortbeoordeling niet. Wel laat ze zien dat een vogel die in 1956 werd geringd nog steeds dezelfde broedgronden kan bereiken, en dat langdurig ringen en reservaatbescherming nodig blijven om de zeevogels van Midway te begrijpen en te beschermen.
+Voor verspreiding, bedreigingen en de huidige Rode Lijst-gegevens, zie de [encyclopediepagina van de laysanalbatros](/nl/animals/laysan-albatross/).
