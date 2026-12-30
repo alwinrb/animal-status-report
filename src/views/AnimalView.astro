@@ -29,11 +29,14 @@ const animalPath = `/animals/${d.slug}/`;
 const animalDescription = lang === 'en'
   ? `${d.name} IUCN Red List status (${d.iucnStatus}), habitat, ecology, threats, and conservation profile.`
   : `${d.name} — ${strings.conservationStatus} (${d.iucnStatus}).`;
+const pageTitle = d.seoTitle ?? `${d.name} (${d.scientificName})`;
+const pageDescription = d.seoDescription ?? animalDescription;
 ---
 
 <BaseLayout
-  title={`${d.name} (${d.scientificName})`}
-  description={animalDescription}
+  title={pageTitle}
+  description={pageDescription}
+  appendSiteName={!d.seoTitle}
   canonicalPath={localizePath(animalPath, lang)}
   ogImage={d.heroPhoto.src}
   ogType="article"

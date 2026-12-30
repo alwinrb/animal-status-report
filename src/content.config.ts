@@ -51,6 +51,8 @@ const animals = defineCollection({
     sources: z.array(sourceSchema),
     lastUpdated: z.string(),
     featured: z.boolean().default(false),
+    seoTitle: z.string().optional(),
+    seoDescription: z.string().optional(),
   }),
 });
 
