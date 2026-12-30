@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: whooping-crane-revised-recovery-plan-2026
-title: "Las grullas trompeteras afrontan un nuevo borrador federal de recuperación tras un censo invernal cercano a 540 en Texas"
+title: "EE. UU. abre consulta sobre un nuevo plan de recuperación de la grulla trompetera"
 date: "2026-12-21"
-summary: "El 1 de diciembre de 2026 el Servicio de Pesca y Vida Silvestre de EE. UU. abrió consulta sobre un plan revisado de recuperación de la grulla trompetera. El censo de Aransas de 2025–2026 estimó unos 540 ejemplares, y la categoría En peligro de 2020 no cambia."
+summary: "El 1 de diciembre de 2026 el Servicio de Pesca y Vida Silvestre de EE. UU. abrió consulta sobre un plan revisado de recuperación de la grulla trompetera. Un censo invernal había estimado unos 540 ejemplares en la costa de Texas, y la especie sigue En peligro."
 relatedAnimalSlug: whooping-crane
 region: América del Norte
 topic: Plan de recuperación
-conservationContext: "La grulla trompetera (Grus americana) figura como En peligro (D) en la Lista Roja de la UICN, evaluada el 27 de agosto de 2020 y publicada en 2020, con una tendencia en aumento y una estimación prudente de 50–249 individuos maduros. En Estados Unidos la especie está catalogada como endangered. El censo aéreo de 2025–2026 estimó unos 540 ejemplares, incluidos al menos 57 juveniles, en el área principal de muestreo centrada en el Refugio Nacional de Vida Silvestre de Aransas. El borrador del plan de recuperación es una guía, no una nueva evaluación de la Lista Roja. La recuperación sigue dependiendo de hábitats protegidos de cría, invernada y migración, y de reducir amenazas como las colisiones con tendidos eléctricos."
+conservationContext: "La grulla trompetera (Grus americana) figura como En peligro en la Lista Roja de la UICN, evaluada en 2020, con una tendencia en aumento. En Estados Unidos está catalogada como endangered. Un censo aéreo de 2025–2026 estimó unos 540 ejemplares, incluidos al menos 57 juveniles, en torno al Refugio Nacional de Vida Silvestre de Aransas. El borrador del plan de recuperación es una guía, no una nueva evaluación de la Lista Roja."
 sources:
   - title: "Whooping Crane Draft Revised Recovery Plan Available"
     url: https://www.fws.gov/press-release/2026-12/whooping-crane-draft-revised-recovery-plan-available
@@ -30,28 +30,28 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Whooping_cranes.jpg
 ---
 
-La última bandada silvestre autosuficiente de grullas trompeteras (*Grus americana*) pasa el invierno en la costa de Texas tras un largo vuelo desde marismas de cría canadienses. El 17 de junio de 2026 el Servicio de Pesca y Vida Silvestre de Estados Unidos publicó los resultados del censo aéreo de esa bandada. El 1 de diciembre la misma agencia difundió un borrador de reescritura del plan federal de recuperación e invitó a comentarios hasta el 1 de febrero de 2027.
+El Servicio de Pesca y Vida Silvestre de Estados Unidos ha abierto consulta pública sobre un borrador de plan revisado de recuperación de la grulla trompetera. El periodo de consulta empezó el 1 de diciembre de 2026 y dura hasta el 1 de febrero de 2027. El plan importa porque esta es el ave más alta de América del Norte, y la última bandada silvestre migratoria sigue dependiendo de una estrecha cadena de humedales desde Canadá hasta la costa de Texas.
 
-Esos dos documentos responden a preguntas distintas. El censo de junio es una estimación invernal de población. El borrador de diciembre es una estrategia no vinculante para sacar a la especie de la lista estadounidense de especies en peligro. Ninguno de los dos documentos es una nueva evaluación de la UICN.
+Un plan de recuperación es una guía, no una nueva norma. Expone el trabajo necesario para llevar a una especie catalogada al punto en que ya no necesita protección bajo la Ley de Especies en Peligro, junto con pruebas para bajar o retirar la catalogación y una estimación de tiempo y coste.
 
-## Lo que mostró el recuento invernal
+## Una bandada invernal que aún se cuenta por cientos
 
-El censo aéreo invernal situó la bandada de Aransas en unas 540 aves, de las cuales al menos 57 eran juveniles, dentro de un bloque principal de muestreo de unas 190.250 acres. La cifra del invierno anterior para el mismo bloque fue 557. El Servicio trató la diferencia como comprendida en el error del censo.
+En junio, el Servicio publicó los resultados del censo aéreo de la bandada Aransas–Wood Buffalo, la única población silvestre migratoria. Los biólogos estimaron unas 540 grullas trompeteras, incluidos al menos 57 juveniles, en el área principal de muestreo en torno al Refugio Nacional de Vida Silvestre de Aransas. La estimación del invierno anterior para la misma zona fue 557, una diferencia que el Servicio consideró dentro del error del censo.
 
-Otras 52 aves se registraron fuera de esa zona núcleo, con vuelos secundarios, seguimiento por GPS e informes públicos enviados a Texas Whooper Watch y a las plataformas eBird e iNaturalist. Ocho de esas grullas permanecieron todo el invierno en el refugio de Salt Plains, en Oklahoma, el primer registro invernal de ese tipo para el estado. El Servicio también informó de que la bandada Aransas–Wood Buffalo se ha estimado por encima de 500 aves durante más de nueve años consecutivos, y de que la tasa de crecimiento a largo plazo ha promediado un 4,24% desde 1938.
+Otras 52 aves se hallaron fuera de esa zona núcleo, con vuelos adicionales, seguimiento por GPS y avistamientos del público. Ocho de ellas pasaron todo el invierno en el Refugio Nacional de Vida Silvestre de Salt Plains, en Oklahoma, el primer registro de ese tipo para el estado. El Servicio dijo que la bandada se ha estimado por encima de 500 aves durante más de nueve años seguidos, y que las cifras han crecido una media del 4,24 por ciento anual desde 1938.
 
-La International Crane Foundation da un total distinto: unas 834 aves, contando juntas las cautivas y las silvestres, con tendencia en aumento. Esa cifra no es intercambiable con el censo invernal de Aransas.
+La International Crane Foundation da un total mayor, de unas 834 aves, porque cuenta juntas las grullas cautivas y las silvestres. Esa cifra no es la misma que el censo invernal de Texas.
 
-## Por qué se reescribe un plan de 1980
+## Qué haría el borrador del plan
 
-La protección federal data de 1967, cuando quedaban unas 50 aves. El primer plan de recuperación llegó en 1980. El borrador de diciembre expone acciones, pruebas para bajar o retirar la catalogación, y el tiempo y el coste estimados. El trabajo propuesto incluye asegurar hábitat de cría, invernada y migración; mantener el funcionamiento de humedales en sitios prioritarios; reducir muertes causadas por personas; abordar enfermedades; mantener una población cautiva; apoyar bandadas reintroducidas; conservar la diversidad genética; hacer seguimiento; y divulgar. Las sueltas de socios en el marco de Saving Animals From Extinction de la asociación de zoológicos se describen como 10 a 20 aves al año, junto con la cría para conservación.
+La especie se catalogó como endangered en 1967, cuando quedaban unas 50 aves. El primer plan de recuperación llegó en 1980. El nuevo borrador pide proteger el hábitat de cría, invernada y migración, mantener en funcionamiento los humedales clave, reducir las muertes causadas por personas, abordar las enfermedades y mantener una población cautiva. También cubre las bandadas reintroducidas, la diversidad genética, el seguimiento y la divulgación. Los socios de zoológicos figuran soltando de 10 a 20 aves al año, junto con un programa de cría para conservación.
 
-La bandada migratoria superviviente nidifica en y cerca del Parque Nacional Wood Buffalo, cruza la pradera canadiense y las Grandes Llanuras de EE. UU., e inverna en marisma costera alrededor de Aransas. También existen dos grupos reintroducidos: una bandada migratoria oriental que se mueve entre Wisconsin y estados más al sur, y una bandada no migratoria en el suroeste de Luisiana. Los adultos miden casi 5 pies de altura, con una envergadura cercana a 8 pies. El censo de junio señala que las aves invernantes en la costa de Texas se alimentan sobre todo de cangrejo azul y de Carolina wolfberry.
+La bandada silvestre migratoria nidifica en y cerca del Parque Nacional Wood Buffalo, en Canadá, cruza las Praderas y las Grandes Llanuras, e inverna en marisma costera alrededor de Aransas. También existen dos grupos reintroducidos: uno que migra entre Wisconsin y estados más al sur, y otro que vive todo el año en el suroeste de Luisiana. Los adultos miden casi 5 pies de altura. En la costa de Texas se alimentan sobre todo de cangrejo azul y de Carolina wolfberry.
 
 ## Estado, amenazas y cómo comentar
 
-La evaluación de la UICN de 2020 clasifica a la especie como En peligro según el criterio D, con tendencia en aumento y una estimación prudente de 50–249 individuos maduros. La International Crane Foundation recoge la misma categoría de la UICN, el estatus endangered en EE. UU., el Apéndice I de CITES y el Apéndice II de CMS. La fundación nombra la pérdida de humedales, la subida del nivel del mar en la costa de Texas, la baja diversidad genética tras el cuello de botella histórico, las colisiones con tendidos eléctricos y los disparos ilegales como amenazas persistentes. En 2021, cazadores mataron cinco grullas trompeteras en Oklahoma en un solo incidente.
+La grulla trompetera figura como En peligro en la Lista Roja de la UICN, según una evaluación de 2020, con tendencia en aumento. En Estados Unidos está catalogada como endangered. La International Crane Foundation nombra la pérdida de humedales, la subida del nivel del mar en la costa de Texas, la baja diversidad genética, las colisiones con tendidos eléctricos y los disparos ilegales como amenazas persistentes. En 2021, cazadores mataron cinco grullas trompeteras en Oklahoma en un solo incidente.
 
-Los comentarios escritos pueden enviarse por correo a la suboficina de Fort Worth, 3233 Curtis Drive, Fort Worth, TX 76116. Los comentarios por correo electrónico van a fortworth_es@fws.gov.
+Los comentarios pueden enviarse por correo a la suboficina de Fort Worth, 3233 Curtis Drive, Fort Worth, TX 76116, o por correo electrónico a fortworth_es@fws.gov.
 
 Para el área de distribución, las amenazas y los detalles actuales de la Lista Roja, véase la [página de enciclopedia de la grulla trompetera](/es/animals/whooping-crane/).
