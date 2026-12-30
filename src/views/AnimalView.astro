@@ -150,19 +150,21 @@ const pageDescription = d.seoDescription ?? animalDescription;
         </dl>
       </section>
 
-      <div class="animal-gallery-grid" aria-label={strings.galleryAria}>
-        {d.galleryPhotos.map((photo) => (
-          <figure>
-            <img src={photo.src} alt={photo.alt} loading="lazy" />
-            <figcaption class="photo-caption">
-              <span>{photo.caption}</span>
-              <span class="photo-credit">
-                {photo.credit} (<a href={photo.sourceUrl} target="_blank" rel="noopener">{photo.license}</a>)
-              </span>
-            </figcaption>
-          </figure>
-        ))}
-      </div>
+      {d.galleryPhotos.length > 0 && (
+        <div class="animal-gallery-grid" aria-label={strings.galleryAria}>
+          {d.galleryPhotos.map((photo) => (
+            <figure>
+              <img src={photo.src} alt={photo.alt} loading="lazy" />
+              <figcaption class="photo-caption">
+                <span>{photo.caption}</span>
+                <span class="photo-credit">
+                  {photo.credit} (<a href={photo.sourceUrl} target="_blank" rel="noopener">{photo.license}</a>)
+                </span>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      )}
 
       <div class="prose">
         <Content />
