@@ -28,32 +28,32 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Darwin%27s_Flycatcher_(Pyrocephalus_nanus)_(19204559603).jpg
 ---
 
-On Santa Cruz Island in Ecuador’s Galápagos Archipelago, the endemic brujo flycatcher, or little vermilion flycatcher (*Pyrocephalus nanus*), recorded its best breeding season ever documented in 2026. By June, researchers had documented **56 fledglings**, already surpassing the **39** recorded in all of 2025. Mongabay reported in December 2026 that the season reached **57 fledglings**.
+The brujo flycatcher on Santa Cruz had its strongest breeding season on record in 2026, after a decade of forest work on one Galápagos island. The rebound matters because this small scarlet bird had almost disappeared from Santa Cruz, even though it is still fairly common on some other islands in the archipelago.
 
-The recovery follows a decade of work by the Charles Darwin Foundation (CDF) and the Galápagos National Park Directorate (GNPD). Between 2016 and 2026, the Santa Cruz Island population grew from an estimated **about 30 individuals** to **nearly 100**, according to CDF ornithologist David Anchundia.
+Scientists from the Darwin Foundation, working with Galápagos park staff, lead the recovery. In 2016, field teams estimated about 30 birds on the whole island. By 2026 that figure had risen to nearly 100, according to Darwin Foundation ornithologist David Anchundia. He told Mongabay the total is still low, but far better than a decade earlier.
 
-## A Tiny Refuge in Restored Scalesia Forest
+## Two counts, one season
 
-The Santa Cruz population survives in only about **19 hectares (47 acres)** of actively managed, restored native *Scalesia pedunculata* highland forest. CDF field assistants and GNPD rangers maintain that forest year-round, manually and mechanically clearing invasive plants—especially fast-regrowing blackberry bushes—so the birds have an open understory in which to hunt moths, flies, caterpillars, and spiders.
+The sources do not give the same fledgling total. In June 2026 the Darwin Foundation reported 56 young birds already out of the nest, more than the 39 counted in all of 2025, with some nests still active. Mongabay later reported 57 fledglings for the season. Either figure is the best breeding result yet recorded for this Santa Cruz population. The local breeding season traditionally runs from December to May.
 
-The Charles Darwin Foundation reported in June 2026 that the little vermilion flycatcher, known locally as the pájaro brujo, was once a common sight across the island’s agricultural highlands. Today its range on Santa Cruz is much smaller and more fragmented than it was historically. The birds feed by darting through open spaces beneath the forest canopy. When invasive plants cover the forest floor, hunting becomes difficult and the birds struggle to feed themselves and their nestlings.
+On Santa Cruz the birds now occupy about 19 hectares of restored highland forest dominated by *Scalesia pedunculata*. Park rangers and foundation staff cut invasive plants through the year, especially blackberry, which grows back quickly. The flycatchers hunt moths, flies, caterpillars and spiders in the open space under the canopy. When that understory fills with weeds, adults struggle to feed themselves and their chicks.
 
-Anchundia said: “The Little Vermilion Flycatcher needs an open forest understory to hunt effectively. If invasive plants take over, the birds struggle to forage, incubate eggs, and raise nestlings successfully. Maintaining these areas requires constant work in the field.”
+Anchundia said the birds need that open forest floor to hunt, and that keeping it clear is constant field work.
 
-## From Nest Injections to Self-Fumigation
+## A parasite, and a nest trick
 
-A second major threat is the invasive avian vampire fly (*Philornis downsi*), whose larvae feed on nestlings’ blood and soft tissues. For years, conservation teams treated individual nests by hand or with long poles, a labour-intensive process that required ladders to get close enough to apply bird-safe insecticide.
+A second threat is the introduced avian vampire fly, *Philornis downsi*. Its larvae feed on nestlings. For years, teams treated nests by hand or with long poles, climbing ladders to reach them. Researchers later switched to self-fumigation: they set out dispensers of nesting fibre treated with a bird-safe insecticide, and female flycatchers collect the material and build it into the nest.
 
-CDF researchers later moved to a “self-fumigation” technique. They place small dispensers of bird-safe insecticide-treated nesting material near breeding territories, and female flycatchers collect the fibres and weave them into their nests. Principal Investigator Birgit Fessl said it took years to learn how the birds preferred to receive the treated material, and that placing dispensers throughout the breeding area worked well. She added that nearly every nest checked after fledging contained treated material and showed no signs of *Philornis* infestation.
+Birgit Fessl, principal investigator at the Darwin Foundation, said it took years to learn how these birds preferred to take the treated fibre. She said dispensers placed across the breeding area worked well, and that almost every nest checked after fledging held treated material and showed no sign of the parasite.
 
-## Still Vulnerable, With a Wider Recovery Ahead
+Fessl called the 2026 season encouraging because it followed years of fieldwork and trial and error. She said the Santa Cruz population is still vulnerable, but that targeted action can raise breeding success.
 
-Fessl said the 2026 season was especially encouraging because it reflected years of persistent fieldwork, experimentation, and adaptive management. “The Santa Cruz population remains vulnerable, but we are now seeing clear evidence that targeted conservation actions can improve breeding success and help the population recover,” she said.
+Lorena Sánchez, who directs the national park, said the 2026 result rested on field teams, scientific partners, habitat restoration and monitoring.
 
-Mongabay reported Anchundia’s December assessment in similar terms: the island now holds nearly 100 birds, a low number, but a clear improvement on the roughly 30 estimated in 2016. The next challenge is helping the birds reoccupy other parts of Santa Cruz and restore lost populations elsewhere in the archipelago.
+The next task, researchers say, is to help the birds spread back into other parts of Santa Cruz and, later, to lost populations elsewhere in the islands.
 
-Lorena Sánchez, Director of the Galápagos National Park, said the commitment of conservation teams and collaboration with scientific partners had been fundamental to the 2026 results, and that ongoing ecological restoration, field monitoring, and applied research sit behind every fledgling recorded.
+## Near Threatened worldwide, tiny on Santa Cruz
 
-## Conservation Status of the Brujo Flycatcher
+Globally, *Pyrocephalus nanus* is Near Threatened on the IUCN Red List, under criteria A2bce+4bce and B1ab(i,ii,iii,iv,v). The assessment is dated 3 June 2025 and was published that year. It estimates 36,000–72,000 mature birds, with a best estimate of 52,000, and a decreasing trend. The species is still fairly widespread on Isabela, and also on Pinzón and Pinta. The Santa Cruz group is a small, managed remnant. The 2026 breeding result is a field count, not a new Red List assessment.
 
-Globally, *Pyrocephalus nanus* is listed as Near Threatened (A2bce+4bce; B1ab(i,ii,iii,iv,v)) on the IUCN Red List, assessed 3 June 2025 and published in 2025. The assessment estimates 36,000–72,000 mature individuals (best estimate 52,000) and a decreasing overall trend. While the species is still relatively common on islands such as Isabela, Pinzón, and Pinta, its Santa Cruz subpopulation remains tiny and dependent on ongoing Scalesia forest restoration and parasite control.
+For natural history, range and the current Red List details, see the [brujo flycatcher encyclopedia page](/animals/brujo-flycatcher/).
