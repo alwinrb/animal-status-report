@@ -209,8 +209,8 @@ export interface UiStrings {
   storyFamilyTree: string;
   storyThisSpecies: string;
   storySources: string;
-  storyChartCaption: string;
-  storyChartScroll: string;
+  storyShowFigures: string;
+  storyPreliminary: string;
   storyTableCaption: string;
   storyYear: string;
   storyCount: string;

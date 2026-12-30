@@ -15,103 +15,130 @@ const { node, lang, animals } = Astro.props;
 const strings = t(lang);
 const page = node.slug ? animals.find((animal) => animal.data.slug === node.slug) : undefined;
 const label = page?.data.name ?? storyText(node.name, lang);
+const hasChildren = Boolean(node.children && node.children.length > 0);
 ---
 
-<li class:list={['tree-node', { 'is-current': node.current }]}>
-  <div class="tree-card">
-    {page && !node.current ? (
-      <a href={localizePath(`/animals/${page.data.slug}/`, lang)}>{label}</a>
-    ) : (
-      <span class="tree-name">{label}</span>
-    )}
-    {node.scientificName && <span class="tree-latin">{node.scientificName}</span>}
-    {node.current && <span class="tree-current">{strings.storyThisSpecies}</span>}
-    {node.divergence && <span class="tree-divergence">{storyText(node.divergence, lang)}</span>}
+<li class:list={['clado-node', { 'is-current': node.current, 'has-children': hasChildren }]}>
+  <div class="clado-row">
+    <span class="clado-elbow" aria-hidden="true"></span>
+    <div class="clado-label">
+      {page && !node.current ? (
+        <a href={localizePath(`/animals/${page.data.slug}/`, lang)}>{label}</a>
+      ) : (
+        <span class="clado-name">{label}</span>
+      )}
+      {node.scientificName && <span class="clado-latin">{node.scientificName}</span>}
+      {node.current && <span class="clado-current">{strings.storyThisSpecies}</span>}
+    </div>
   </div>
-  {node.children && node.children.length > 0 && (
-    <ul>
-      {node.children.map((child) => (
-        <Astro.self node={child} lang={lang} animals={animals} />
-      ))}
-    </ul>
+  {hasChildren && (
+    <div class="clado-branch">
+      {node.splitLabel && <p class="clado-split">{storyText(node.splitLabel, lang)}</p>}
+      <ul>
+        {node.children!.map((child) => (
+          <Astro.self node={child} lang={lang} animals={animals} />
+        ))}
+      </ul>
+    </div>
   )}
 </li>
 
 <style>
-  .tree-node,
-  .tree-node ul {
+  .clado-node,
+  .clado-node ul {
     list-style: none;
     margin: 0;
     padding: 0;
   }
-  .tree-node ul {
-    margin-left: 0.85rem;
-    padding-left: 0.95rem;
-    border-left: 2px solid var(--gold);
+  .clado-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.45rem;
+    min-width: 0;
   }
-  .tree-node {
-    position: relative;
-    margin: 0.55rem 0;
+  .clado-elbow {
+    display: none;
   }
-  .tree-node ul > .tree-node::before {
-    content: '';
-    position: absolute;
-    left: -0.95rem;
-    top: 1.15rem;
-    width: 0.85rem;
-    border-top: 2px solid var(--gold);
-  }
-  .tree-card {
+  .clado-label {
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
-    gap: 0.25rem 0.65rem;
-    background: var(--bg);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 0.55rem 0.75rem;
+    gap: 0.15rem 0.5rem;
+    min-width: 0;
+    padding: 0.15rem 0;
   }
-  .tree-node.is-current > .tree-card {
-    background: #f4efe4;
-    border-color: var(--gold);
-    box-shadow: inset 3px 0 0 var(--forest);
-  }
-  .tree-name,
-  .tree-card a {
+  .clado-name,
+  .clado-label a {
     font-weight: 650;
     color: var(--forest);
     text-decoration: none;
+    overflow-wrap: anywhere;
   }
-  .tree-card a:hover {
+  .clado-label a:hover {
     text-decoration: underline;
   }
-  .tree-latin {
+  .clado-latin {
     font-style: italic;
     color: var(--ink-muted);
-    font-size: 0.9rem;
+    font-size: 0.86rem;
   }
-  .tree-current,
-  .tree-divergence {
-    flex-basis: 100%;
-    font-size: 0.82rem;
-  }
-  .tree-current {
+  .clado-current {
     color: var(--gold-deep);
+    font-size: 0.75rem;
     font-weight: 700;
     letter-spacing: 0.04em;
     text-transform: uppercase;
   }
-  .tree-divergence {
-    color: var(--ink-muted);
+  .clado-node.is-current > .clado-row .clado-label {
+    background: #f4efe4;
+    border: 1px solid var(--gold);
+    border-radius: 8px;
+    padding: 0.35rem 0.55rem;
+  }
+  .clado-branch {
+    margin: 0.15rem 0 0.15rem 0.55rem;
+    padding-left: 0.95rem;
+    border-left: 2px solid var(--forest);
+  }
+  .clado-split {
+    margin: 0.15rem 0 0.35rem;
+    color: var(--gold-deep);
+    font-size: 0.82rem;
+    font-weight: 650;
+  }
+  .clado-branch > ul > .clado-node {
+    position: relative;
+    padding: 0.2rem 0;
+  }
+  .clado-branch > ul > .clado-node > .clado-row > .clado-elbow {
+    display: block;
+    flex: 0 0 0.85rem;
+    width: 0.85rem;
+    height: 0.85rem;
+    margin-top: 0.45rem;
+    border-bottom: 2px solid var(--forest);
+    border-left: 2px solid var(--forest);
+    border-bottom-left-radius: 6px;
+    transform: translateX(-0.95rem);
+  }
+  .clado-branch > ul > .clado-node > .clado-row {
+    margin-left: -0.85rem;
   }
   @media (max-width: 640px) {
-    .tree-node ul {
-      margin-left: 0.45rem;
-      padding-left: 0.7rem;
+    .clado-latin {
+      flex-basis: 100%;
     }
-    .tree-node ul > .tree-node::before {
-      left: -0.7rem;
-      width: 0.6rem;
+    .clado-branch {
+      margin-left: 0.35rem;
+      padding-left: 0.75rem;
+    }
+    .clado-branch > ul > .clado-node > .clado-row > .clado-elbow {
+      transform: translateX(-0.75rem);
+      flex-basis: 0.7rem;
+      width: 0.7rem;
+    }
+    .clado-branch > ul > .clado-node > .clado-row {
+      margin-left: -0.7rem;
     }
   }
 </style>

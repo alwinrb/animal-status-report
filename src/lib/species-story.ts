@@ -16,8 +16,8 @@ export interface FamilyTreeNode {
   /** Encyclopedia slug. Linked only when that page exists in the current language. */
   slug?: string;
   current?: boolean;
-  /** Approximate split from the parent branch, shown on this node. */
-  divergence?: LocalizedText;
+  /** Approximate date of the split among this node's children, shown at the branch point. */
+  splitLabel?: LocalizedText;
   children?: FamilyTreeNode[];
 }
 
@@ -34,10 +34,16 @@ export interface PopulationPoint {
   /** Short qualifier shown in the table, such as "about" or "mean count". */
   qualifier?: LocalizedText;
   source: StorySource;
+  /** Draw the segment into this point as a dashed line. */
+  dashedBefore?: boolean;
+  /** Preliminary figure, drawn as a hollow point. */
+  preliminary?: boolean;
 }
 
 export interface PopulationStory {
   heading: LocalizedText;
+  /** One plain sentence about the trend, shown above the chart. */
+  trend: LocalizedText;
   counted: LocalizedText;
   note?: LocalizedText;
   unit: LocalizedText;

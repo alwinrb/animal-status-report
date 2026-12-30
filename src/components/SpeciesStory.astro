@@ -22,6 +22,7 @@ const numberFormat = new Intl.NumberFormat(locale);
 const showStory = hasStoryContent(story);
 const chart = showStory && story.population ? buildPopulationChart(story.population.points) : undefined;
 const chartId = `population-chart-${slug}`;
+const hasPreliminary = Boolean(story?.population?.points.some((point) => point.preliminary));
 ---
 
 {showStory && story && (
@@ -55,16 +56,15 @@ const chartId = `population-chart-${slug}`;
   {story.population && chart && (
     <section class="story-block" aria-labelledby="population-heading">
       <h3 id="population-heading">{storyText(story.population.heading, lang)}</h3>
-      <p>{storyText(story.population.counted, lang)}</p>
+      <p class="story-trend">{storyText(story.population.trend, lang)}</p>
       <figure class="population-chart">
-        <div class="population-chart-scroll">
         <svg
           viewBox={`0 0 ${chart.width} ${chart.height}`}
           role="img"
           aria-labelledby={`${chartId}-title ${chartId}-desc`}
         >
           <title id={`${chartId}-title`}>{storyText(story.population.heading, lang)}</title>
-          <desc id={`${chartId}-desc`}>{storyText(story.population.counted, lang)}</desc>
+          <desc id={`${chartId}-desc`}>{storyText(story.population.trend, lang)}</desc>
           {chart.yTicks.map((tick) => (
             <g>
               <line
@@ -74,56 +74,69 @@ const chartId = `population-chart-${slug}`;
                 y2={tick.y}
                 class="chart-grid"
               />
-              <text x={chart.plotLeft - 8} y={tick.y + 4} class="chart-axis" text-anchor="end">
+              <text x={chart.plotLeft - 6} y={tick.y + 4} class="chart-axis" text-anchor="end">
                 {numberFormat.format(tick.value)}
               </text>
             </g>
           ))}
-          <polyline points={chart.line} class="chart-line" fill="none" />
+          {chart.segments.map((segment) => (
+            <line
+              x1={segment.x1}
+              y1={segment.y1}
+              x2={segment.x2}
+              y2={segment.y2}
+              class:list={['chart-line', { 'is-dashed': segment.dashed }]}
+            />
+          ))}
           {chart.points.map((point) => (
-            <circle cx={point.x} cy={point.y} r="4.5" class="chart-point">
+            <circle
+              cx={point.x}
+              cy={point.y}
+              r="4.2"
+              class:list={['chart-point', { 'is-preliminary': point.preliminary }]}
+            >
               <title>
                 {point.year}: {point.qualifier ? `${storyText(point.qualifier, lang)} ` : ''}{numberFormat.format(point.value)} {storyText(story.population!.unit, lang)}
               </title>
             </circle>
           ))}
           {chart.xLabels.map((label) => (
-            <text x={label.x} y={chart.height - 16} class="chart-axis" text-anchor="middle">{label.year}</text>
+            <text x={label.x} y={chart.height - 10} class="chart-axis" text-anchor="middle">{label.year}</text>
           ))}
         </svg>
-        </div>
-        <figcaption>
-          {strings.storyChartCaption}
-          <span class="chart-scroll-hint">{strings.storyChartScroll}</span>
-        </figcaption>
+        {hasPreliminary && <p class="chart-legend">{strings.storyPreliminary}</p>}
       </figure>
-      {story.population.note && <p class="story-note">{storyText(story.population.note, lang)}</p>}
-      <div class="story-table-wrap">
-        <table class="story-table">
-          <caption>{strings.storyTableCaption}</caption>
-          <thead>
-            <tr>
-              <th scope="col">{strings.storyYear}</th>
-              <th scope="col">{strings.storyCount}</th>
-              <th scope="col">{strings.storySource}</th>
-            </tr>
-          </thead>
-          <tbody>
-            {story.population.points.map((point) => (
+      <details class="story-details">
+        <summary>{strings.storyShowFigures}</summary>
+        <p>{storyText(story.population.counted, lang)}</p>
+        {story.population.note && <p class="story-note">{storyText(story.population.note, lang)}</p>}
+        <div class="story-table-wrap">
+          <table class="story-table">
+            <caption>{strings.storyTableCaption}</caption>
+            <thead>
               <tr>
-                <th scope="row">{point.year}</th>
-                <td>
-                  {point.qualifier ? `${storyText(point.qualifier, lang)} ` : ''}
-                  {numberFormat.format(point.value)}
-                </td>
-                <td>
-                  <a href={point.source.url} target="_blank" rel="noopener">{point.source.shortLabel ?? point.source.publisher ?? point.source.title}</a>
-                </td>
+                <th scope="col">{strings.storyYear}</th>
+                <th scope="col">{strings.storyCount}</th>
+                <th scope="col">{strings.storySource}</th>
               </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+            </thead>
+            <tbody>
+              {story.population.points.map((point) => (
+                <tr>
+                  <th scope="row">{point.year}</th>
+                  <td>
+                    {point.qualifier ? `${storyText(point.qualifier, lang)} ` : ''}
+                    {numberFormat.format(point.value)}
+                  </td>
+                  <td>
+                    <a href={point.source.url} target="_blank" rel="noopener">{point.source.shortLabel ?? point.source.publisher ?? point.source.title}</a>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </details>
     </section>
   )}
 
@@ -149,7 +162,7 @@ const chartId = `population-chart-${slug}`;
               </p>
               {event.source && (
                 <p class="timeline-source">
-                  <a href={event.source.url} target="_blank" rel="noopener">{event.source.publisher ?? event.source.title}</a>
+                  <a href={event.source.url} target="_blank" rel="noopener">{event.source.shortLabel ?? event.source.publisher ?? event.source.title}</a>
                 </p>
               )}
             </li>
@@ -174,9 +187,16 @@ const chartId = `population-chart-${slug}`;
     margin: 0 0 0.65rem;
     font-size: clamp(1.55rem, 2.4vw, 2rem);
   }
+  .story-lead,
+  .story-trend {
+    margin: 0 0 0.75rem;
+  }
   .story-lead {
-    margin: 0 0 0.4rem;
     color: var(--ink-muted);
+  }
+  .story-trend {
+    color: var(--forest);
+    font-weight: 600;
   }
   .story-block {
     margin-top: 1.6rem;
@@ -193,17 +213,13 @@ const chartId = `population-chart-${slug}`;
   .story-note,
   .story-sources,
   .timeline-source,
-  .population-chart figcaption {
+  .chart-legend {
     color: var(--ink-muted);
     font-size: 0.92rem;
   }
-  .chart-scroll-hint {
-    display: none;
-  }
   .family-tree-wrap {
-    overflow-x: auto;
     margin: 0.4rem 0 1rem;
-    padding: 0.4rem 0.2rem 0.6rem;
+    max-width: 100%;
   }
   .family-tree {
     list-style: none;
@@ -211,15 +227,12 @@ const chartId = `population-chart-${slug}`;
     padding: 0;
   }
   .population-chart {
-    margin: 0.4rem 0 0.9rem;
-  }
-  .population-chart-scroll {
-    overflow-x: auto;
+    margin: 0.2rem 0 0.8rem;
   }
   .population-chart svg {
     display: block;
     width: 100%;
-    min-width: 34rem;
+    max-width: 34rem;
     height: auto;
     background: var(--bg);
     border: 1px solid var(--border-subtle);
@@ -231,23 +244,49 @@ const chartId = `population-chart-${slug}`;
   }
   .chart-line {
     stroke: var(--forest);
-    stroke-width: 2.4;
-    stroke-linejoin: round;
+    stroke-width: 2.2;
     stroke-linecap: round;
+  }
+  .chart-line.is-dashed {
+    stroke-dasharray: 5 4;
   }
   .chart-point {
     fill: var(--gold);
     stroke: var(--forest);
-    stroke-width: 1.4;
+    stroke-width: 1.3;
+  }
+  .chart-point.is-preliminary {
+    fill: var(--bg);
+    stroke: var(--forest);
+    stroke-width: 2;
   }
   .chart-axis {
     fill: var(--ink-muted);
-    font-size: 15px;
+    font-size: 13px;
     font-family: var(--font-sans);
   }
-  .story-table-wrap {
-    overflow-x: auto;
+  .chart-legend {
+    margin: 0.4rem 0 0;
+  }
+  .story-details {
     margin-top: 0.4rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--bg);
+    padding: 0.35rem 0.8rem 0.2rem;
+  }
+  .story-details summary {
+    cursor: pointer;
+    font-weight: 650;
+    color: var(--forest);
+    padding: 0.45rem 0;
+  }
+  .story-details[open] {
+    padding-bottom: 0.8rem;
+  }
+  .story-table-wrap {
+    max-width: 100%;
+    overflow-x: auto;
   }
   .story-table {
     width: 100%;
@@ -263,10 +302,11 @@ const chartId = `population-chart-${slug}`;
   .story-table th,
   .story-table td {
     text-align: left;
-    padding: 0.4rem 0.5rem;
+    padding: 0.4rem 0.45rem;
     border-bottom: 1px solid var(--border-subtle);
     vertical-align: top;
   }
+  .story-table th:first-child,
   .story-table td:nth-child(2),
   .story-table th:nth-child(2) {
     white-space: nowrap;
@@ -311,11 +351,7 @@ const chartId = `population-chart-${slug}`;
   }
   @media (max-width: 640px) {
     .species-story {
-      padding: 1.2rem 1rem 1.05rem;
-    }
-    .chart-scroll-hint {
-      display: block;
-      margin-top: 0.25rem;
+      padding: 1.15rem 0.9rem 1rem;
     }
     .story-table {
       font-size: 0.86rem;

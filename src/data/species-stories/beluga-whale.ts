@@ -10,21 +10,21 @@ const hobbs2015 = {
   title: 'Estimated Abundance and Trend in Aerial Counts of Beluga Whales in Cook Inlet, Alaska, 1994–2012',
   url: 'https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/MFR/mfr771/mfr7712.pdf',
   publisher: 'Hobbs et al., Marine Fisheries Review (2015)',
-  shortLabel: 'Hobbs et al. 2015',
+  shortLabel: 'Hobbs 2015',
 };
 
 const goetz2023 = {
   title: 'Abundance of belugas in Cook Inlet, Alaska, June 2021 and June 2022',
   url: 'https://www.fisheries.noaa.gov/s3/2023-06/PR2023-03.pdf',
   publisher: 'Goetz et al., AFSC Processed Report 2023-03, NOAA Fisheries',
-  shortLabel: 'Goetz et al. 2023',
+  shortLabel: 'NOAA 2023',
 };
 
 const goetz2026 = {
   title: 'Transitioning to line-transect distance sampling: updated abundance and trend estimates for endangered Cook Inlet beluga whales',
   url: 'https://doi.org/10.1002/jwmg.70324',
   publisher: 'Goetz et al., Journal of Wildlife Management (2026)',
-  shortLabel: 'Goetz et al. 2026',
+  shortLabel: 'Goetz 2026',
 };
 
 const depleted = {
@@ -45,25 +45,25 @@ const criticalHabitat = {
   publisher: 'Federal Register, NOAA Fisheries (2011)',
 };
 
-const hobbsEstimate = {
-  en: 'NMFS estimate',
-  nl: 'NMFS-schatting',
-  es: 'estimación del NMFS',
-  fr: 'estimation du NMFS',
+const surveyEstimate = {
+  en: 'survey estimate',
+  nl: 'schatting van de telling',
+  es: 'estimación del censo',
+  fr: 'estimation du relevé',
 };
 
-const pointEstimate = {
-  en: 'point estimate',
-  nl: 'puntschatting',
-  es: 'estimación puntual',
-  fr: 'estimation ponctuelle',
+const laterSurvey = {
+  en: 'later survey estimate',
+  nl: 'latere schatting',
+  es: 'estimación de un censo posterior',
+  fr: 'estimation d’un relevé ultérieur',
 };
 
-const lineTransect = {
-  en: 'line-transect estimate',
-  nl: 'lijntransect-schatting',
-  es: 'estimación por transectos lineales',
-  fr: 'estimation par transect linéaire',
+const newMethod = {
+  en: 'new survey method',
+  nl: 'nieuwe telmethode',
+  es: 'nuevo método de censo',
+  fr: 'nouvelle méthode de relevé',
 };
 
 export const belugaWhaleStory: SpeciesStory = {
@@ -96,6 +96,12 @@ export const belugaWhaleStory: SpeciesStory = {
         fr: 'Monodontidae, les baleines blanches actuelles',
       },
       scientificName: 'Monodontidae',
+      splitLabel: {
+        en: 'About 6 million years ago',
+        nl: 'Ongeveer 6 miljoen jaar geleden',
+        es: 'Hace unos 6 millones de años',
+        fr: 'Il y a environ 6 millions d’années',
+      },
       children: [
         {
           id: 'beluga',
@@ -108,12 +114,6 @@ export const belugaWhaleStory: SpeciesStory = {
           scientificName: 'Delphinapterus leucas',
           slug: 'beluga-whale',
           current: true,
-          divergence: {
-            en: 'Split about 6 million years ago',
-            nl: 'Afgesplitst ongeveer 6 miljoen jaar geleden',
-            es: 'Separadas hace unos 6 millones de años',
-            fr: 'Séparés il y a environ 6 millions d’années',
-          },
         },
         {
           id: 'narwhal',
@@ -153,17 +153,23 @@ export const belugaWhaleStory: SpeciesStory = {
       es: 'Belugas de Cook Inlet, Alaska',
       fr: 'Bélugas de Cook Inlet, Alaska',
     },
+    trend: {
+      en: 'This is only the Cook Inlet population in Alaska. It fell sharply in the 1990s and has stayed in the low hundreds.',
+      nl: 'Dit is alleen de populatie in Cook Inlet in Alaska. Die zakte in de jaren negentig sterk en bleef daarna in de lage honderden.',
+      es: 'Esto es solo la población de Cook Inlet, en Alaska. Cayó con fuerza en los años noventa y desde entonces se ha mantenido en unos pocos cientos.',
+      fr: 'Il s’agit seulement de la population de Cook Inlet, en Alaska. Elle a fortement baissé dans les années 1990 et reste depuis à quelques centaines d’animaux.',
+    },
     counted: {
-      en: 'This chart is only the Cook Inlet population in Alaska, not belugas worldwide. NOAA Fisheries estimates abundance from aerial surveys, correcting for whales that are underwater or missed. An earlier Alaska survey estimated about 1,300 whales in 1979; that figure used a different method and is noted in the timeline, not plotted here. Survey methods also changed later, including a new line-transect survey in 2025.',
-      nl: 'Deze grafiek gaat alleen over de populatie in Cook Inlet in Alaska, niet over beloega’s wereldwijd. NOAA Fisheries schat de aantallen met vliegtuigtellingen, gecorrigeerd voor dieren die onder water zijn of gemist worden. Een eerdere telling in Alaska schatte in 1979 ongeveer 1.300 dieren; dat cijfer gebruikte een andere methode en staat in de tijdlijn, niet in deze grafiek. De telmethoden veranderden later opnieuw, waaronder een nieuwe lijntransecttelling in 2025.',
-      es: 'Este gráfico muestra solo la población de Cook Inlet, en Alaska, no las belugas de todo el mundo. NOAA Fisheries estima la abundancia con censos aéreos, corrigiendo las ballenas que están bajo el agua o que no se ven. Un censo anterior de Alaska estimó unas 1.300 ballenas en 1979; esa cifra usó otro método y se menciona en la cronología, no en este gráfico. Los métodos de censo también cambiaron después, incluido un nuevo censo por transectos lineales en 2025.',
-      fr: 'Ce graphique ne concerne que la population de Cook Inlet, en Alaska, et non les bélugas du monde entier. NOAA Fisheries estime l’abondance par des survols aériens, en corrigeant les animaux sous l’eau ou manqués. Un relevé antérieur de l’Alaska a estimé environ 1 300 animaux en 1979 ; ce chiffre reposait sur une autre méthode et figure dans la chronologie, pas sur ce graphique. Les méthodes ont encore changé ensuite, dont un nouveau relevé par transect linéaire en 2025.',
+      en: 'NOAA Fisheries counts these whales from the air and adjusts for animals that are underwater or missed. An earlier Alaska count of about 1,300 in 1979 used a different method, so it is on the timeline and not on this chart. A dashed line marks a change in counting method, or a gap of several years.',
+      nl: 'NOAA Fisheries telt deze walvissen vanuit de lucht en corrigeert voor dieren die onder water zijn of gemist worden. Een eerdere telling in Alaska van ongeveer 1.300 in 1979 gebruikte een andere methode, daarom staat die op de tijdlijn en niet in deze grafiek. Een stippellijn markeert een andere telmethode of een gat van meerdere jaren.',
+      es: 'NOAA Fisheries cuenta estas ballenas desde el aire y corrige los animales que están bajo el agua o que no se ven. Un censo anterior de Alaska, de unas 1.300 en 1979, usó otro método, así que aparece en la cronología y no en este gráfico. Una línea discontinua marca un cambio de método o un hueco de varios años.',
+      fr: 'NOAA Fisheries compte ces animaux depuis les airs et corrige ceux qui sont sous l’eau ou manqués. Un relevé antérieur de l’Alaska, d’environ 1 300 en 1979, utilisait une autre méthode : il figure donc dans la chronologie, pas sur ce graphique. Une ligne pointillée marque un changement de méthode ou un écart de plusieurs années.',
     },
     note: {
-      en: 'From 1994 to 2003 the points are revised NMFS abundance estimates. From 2004 to 2022 they are Bayesian point estimates. The imprecise 2021 survey is left out. NOAA’s official “best” estimate for 2022, a weighted average, was 331 whales. The 2025 point is a line-transect estimate of 371, so it should not be read as a simple continuation of the earlier series.',
-      nl: 'Van 1994 tot 2003 zijn de punten herziene NMFS-aantalschattingen. Van 2004 tot 2022 zijn het Bayesiaanse puntschattingen. De onnauwkeurige telling van 2021 is weggelaten. De officiële “beste” schatting van NOAA voor 2022, een gewogen gemiddelde, was 331 dieren. Het punt voor 2025 is een lijntransect-schatting van 371 en moet dus niet als een eenvoudig vervolg van de eerdere reeks worden gelezen.',
-      es: 'De 1994 a 2003 los puntos son estimaciones de abundancia revisadas del NMFS. De 2004 a 2022 son estimaciones puntuales bayesianas. Se omite el censo impreciso de 2021. La estimación “mejor” oficial de NOAA para 2022, un promedio ponderado, fue de 331 ballenas. El punto de 2025 es una estimación por transectos lineales de 371, así que no debe leerse como una continuación simple de la serie anterior.',
-      fr: 'De 1994 à 2003, les points sont des estimations d’abondance révisées du NMFS. De 2004 à 2022, ce sont des estimations ponctuelles bayésiennes. Le relevé imprécis de 2021 est omis. La « meilleure » estimation officielle de la NOAA pour 2022, une moyenne pondérée, était de 331 animaux. Le point de 2025 est une estimation par transect linéaire de 371 : il ne faut donc pas le lire comme une simple suite de la série précédente.',
+      en: 'From 1994 to 2003 the figures are revised estimates from the first regular aerial surveys. From 2004 the counts were recalculated with a newer method. The 2021 survey was too uncertain to include. NOAA’s official figure for 2022, an average of recent surveys, was 331 whales. The 2025 survey used a new flight pattern, so that point should not be read as a simple continuation of the earlier line.',
+      nl: 'Van 1994 tot 2003 zijn de cijfers herziene schattingen van de eerste regelmatige vliegtuigtellingen. Vanaf 2004 werden de tellingen herberekend met een nieuwere methode. De telling van 2021 was te onzeker om op te nemen. Het officiële cijfer van NOAA voor 2022, een gemiddelde van recente tellingen, was 331 walvissen. De telling van 2025 gebruikte een nieuw vliegpatroon, dus dat punt is geen eenvoudig vervolg van de eerdere lijn.',
+      es: 'De 1994 a 2003 las cifras son estimaciones revisadas de los primeros censos aéreos regulares. Desde 2004 los recuentos se recalcularon con un método más nuevo. El censo de 2021 fue demasiado incierto para incluirlo. La cifra oficial de NOAA para 2022, un promedio de censos recientes, fue de 331 ballenas. El censo de 2025 usó un nuevo patrón de vuelo, así que ese punto no debe leerse como una continuación simple de la línea anterior.',
+      fr: 'De 1994 à 2003, les chiffres sont des estimations révisées des premiers relevés aériens réguliers. À partir de 2004, les comptages ont été recalculés avec une méthode plus récente. Le relevé de 2021 était trop incertain pour être retenu. Le chiffre officiel de la NOAA pour 2022, une moyenne des relevés récents, était de 331 animaux. Le relevé de 2025 a suivi un nouveau plan de vol : ce point n’est donc pas une simple suite de la ligne précédente.',
     },
     unit: {
       en: 'whales',
@@ -172,29 +178,29 @@ export const belugaWhaleStory: SpeciesStory = {
       fr: 'baleines',
     },
     points: [
-      { year: 1994, value: 653, qualifier: hobbsEstimate, source: hobbs2015 },
-      { year: 1995, value: 491, qualifier: hobbsEstimate, source: hobbs2015 },
-      { year: 1996, value: 594, qualifier: hobbsEstimate, source: hobbs2015 },
-      { year: 1997, value: 440, qualifier: hobbsEstimate, source: hobbs2015 },
-      { year: 1998, value: 347, qualifier: hobbsEstimate, source: hobbs2015 },
-      { year: 1999, value: 367, qualifier: hobbsEstimate, source: hobbs2015 },
-      { year: 2000, value: 435, qualifier: hobbsEstimate, source: hobbs2015 },
-      { year: 2001, value: 386, qualifier: hobbsEstimate, source: hobbs2015 },
-      { year: 2002, value: 313, qualifier: hobbsEstimate, source: hobbs2015 },
-      { year: 2003, value: 357, qualifier: hobbsEstimate, source: hobbs2015 },
-      { year: 2004, value: 238, qualifier: pointEstimate, source: goetz2023 },
-      { year: 2005, value: 285, qualifier: pointEstimate, source: goetz2023 },
-      { year: 2006, value: 268, qualifier: pointEstimate, source: goetz2023 },
-      { year: 2007, value: 358, qualifier: pointEstimate, source: goetz2023 },
-      { year: 2008, value: 283, qualifier: pointEstimate, source: goetz2023 },
-      { year: 2009, value: 342, qualifier: pointEstimate, source: goetz2023 },
-      { year: 2010, value: 415, qualifier: pointEstimate, source: goetz2023 },
-      { year: 2012, value: 336, qualifier: pointEstimate, source: goetz2023 },
-      { year: 2014, value: 379, qualifier: pointEstimate, source: goetz2023 },
-      { year: 2016, value: 247, qualifier: pointEstimate, source: goetz2023 },
-      { year: 2018, value: 269, qualifier: pointEstimate, source: goetz2023 },
-      { year: 2022, value: 381, qualifier: pointEstimate, source: goetz2023 },
-      { year: 2025, value: 371, qualifier: lineTransect, source: goetz2026 },
+      { year: 1994, value: 653, qualifier: surveyEstimate, source: hobbs2015 },
+      { year: 1995, value: 491, qualifier: surveyEstimate, source: hobbs2015 },
+      { year: 1996, value: 594, qualifier: surveyEstimate, source: hobbs2015 },
+      { year: 1997, value: 440, qualifier: surveyEstimate, source: hobbs2015 },
+      { year: 1998, value: 347, qualifier: surveyEstimate, source: hobbs2015 },
+      { year: 1999, value: 367, qualifier: surveyEstimate, source: hobbs2015 },
+      { year: 2000, value: 435, qualifier: surveyEstimate, source: hobbs2015 },
+      { year: 2001, value: 386, qualifier: surveyEstimate, source: hobbs2015 },
+      { year: 2002, value: 313, qualifier: surveyEstimate, source: hobbs2015 },
+      { year: 2003, value: 357, qualifier: surveyEstimate, source: hobbs2015 },
+      { year: 2004, value: 238, qualifier: laterSurvey, source: goetz2023, dashedBefore: true },
+      { year: 2005, value: 285, qualifier: laterSurvey, source: goetz2023 },
+      { year: 2006, value: 268, qualifier: laterSurvey, source: goetz2023 },
+      { year: 2007, value: 358, qualifier: laterSurvey, source: goetz2023 },
+      { year: 2008, value: 283, qualifier: laterSurvey, source: goetz2023 },
+      { year: 2009, value: 342, qualifier: laterSurvey, source: goetz2023 },
+      { year: 2010, value: 415, qualifier: laterSurvey, source: goetz2023 },
+      { year: 2012, value: 336, qualifier: laterSurvey, source: goetz2023 },
+      { year: 2014, value: 379, qualifier: laterSurvey, source: goetz2023 },
+      { year: 2016, value: 247, qualifier: laterSurvey, source: goetz2023 },
+      { year: 2018, value: 269, qualifier: laterSurvey, source: goetz2023 },
+      { year: 2022, value: 381, qualifier: laterSurvey, source: goetz2023 },
+      { year: 2025, value: 371, qualifier: newMethod, source: goetz2026, dashedBefore: true },
     ],
   },
   timeline: {
@@ -202,30 +208,30 @@ export const belugaWhaleStory: SpeciesStory = {
       {
         year: 1979,
         text: {
-          en: 'NOAA Fisheries reports that an Alaska survey estimated about 1,300 Cook Inlet belugas, the highest historical figure it cites.',
-          nl: 'NOAA Fisheries meldt dat een telling in Alaska ongeveer 1.300 beloega’s in Cook Inlet schatte, het hoogste historische cijfer dat de dienst noemt.',
-          es: 'NOAA Fisheries indica que un censo de Alaska estimó unas 1.300 belugas en Cook Inlet, la cifra histórica más alta que cita.',
-          fr: 'NOAA Fisheries indique qu’un relevé de l’Alaska a estimé environ 1 300 bélugas dans Cook Inlet, le chiffre historique le plus élevé qu’elle cite.',
+          en: 'An Alaska survey estimated about 1,300 belugas in Cook Inlet.',
+          nl: 'Een telling in Alaska schatte ongeveer 1.300 beloega’s in Cook Inlet.',
+          es: 'Un censo de Alaska estimó unas 1.300 belugas en Cook Inlet.',
+          fr: 'Un relevé de l’Alaska a estimé environ 1 300 bélugas dans Cook Inlet.',
         },
         source: noaaSpecies,
       },
       {
         year: 1994,
         text: {
-          en: 'Regular NMFS aerial surveys began. The revised abundance estimate for that year was 653 whales.',
-          nl: 'De regelmatige vliegtuigtellingen van NMFS begonnen. De herziene aantalschatting voor dat jaar was 653 walvissen.',
-          es: 'Comenzaron los censos aéreos regulares del NMFS. La estimación de abundancia revisada de ese año fue de 653 ballenas.',
-          fr: 'Les survols réguliers du NMFS ont commencé. L’estimation d’abondance révisée pour cette année était de 653 animaux.',
+          en: 'Regular aerial surveys began, and the count for that year was 653 whales.',
+          nl: 'De regelmatige vliegtuigtellingen begonnen, en de telling voor dat jaar was 653 walvissen.',
+          es: 'Comenzaron los censos aéreos regulares, y el recuento de ese año fue de 653 ballenas.',
+          fr: 'Les relevés aériens réguliers ont commencé, et le dénombrement de cette année-là était de 653 animaux.',
         },
         source: hobbs2015,
       },
       {
         year: 1998,
         text: {
-          en: 'The revised abundance estimate fell to 347 whales after a steep decline in the mid-1990s.',
-          nl: 'De herziene aantalschatting zakte naar 347 walvissen na een steile achteruitgang midden jaren negentig.',
-          es: 'La estimación de abundancia revisada bajó a 347 ballenas tras un fuerte descenso a mediados de los años noventa.',
-          fr: 'L’estimation d’abondance révisée est tombée à 347 animaux après un fort déclin au milieu des années 1990.',
+          en: 'The count fell to 347 whales after a steep decline.',
+          nl: 'De telling zakte naar 347 walvissen na een steile achteruitgang.',
+          es: 'El recuento bajó a 347 ballenas tras un fuerte descenso.',
+          fr: 'Le dénombrement est tombé à 347 animaux après un fort déclin.',
         },
         source: hobbs2015,
       },
@@ -268,10 +274,10 @@ export const belugaWhaleStory: SpeciesStory = {
       {
         year: 2022,
         text: {
-          en: 'NOAA’s best abundance estimate was 331 whales, after a point estimate of 381 for that year’s survey.',
-          nl: 'De beste aantalschatting van NOAA was 331 walvissen, na een puntschatting van 381 voor de telling van dat jaar.',
-          es: 'La mejor estimación de abundancia de NOAA fue de 331 ballenas, tras una estimación puntual de 381 para el censo de ese año.',
-          fr: 'La meilleure estimation d’abondance de la NOAA était de 331 animaux, après une estimation ponctuelle de 381 pour le relevé de cette année-là.',
+          en: 'The survey count was 381 whales. NOAA’s official figure, an average of recent surveys, was 331.',
+          nl: 'De telling kwam uit op 381 walvissen. Het officiële cijfer van NOAA, een gemiddelde van recente tellingen, was 331.',
+          es: 'El recuento del censo fue de 381 ballenas. La cifra oficial de NOAA, un promedio de censos recientes, fue de 331.',
+          fr: 'Le relevé a donné 381 animaux. Le chiffre officiel de la NOAA, une moyenne des relevés récents, était de 331.',
         },
         source: goetz2023,
       },
@@ -284,10 +290,10 @@ export const belugaWhaleStory: SpeciesStory = {
           fr: 'décembre 2026',
         },
         text: {
-          en: 'A published analysis of the 2025 line-transect survey estimated 371 Cook Inlet belugas.',
-          nl: 'Een gepubliceerde analyse van de lijntransecttelling van 2025 schatte 371 beloega’s in Cook Inlet.',
-          es: 'Un análisis publicado del censo por transectos lineales de 2025 estimó 371 belugas en Cook Inlet.',
-          fr: 'Une analyse publiée du relevé par transect linéaire de 2025 a estimé 371 bélugas dans Cook Inlet.',
+          en: 'A new aerial survey estimated 371 belugas in Cook Inlet.',
+          nl: 'Een nieuwe vliegtuigtelling schatte 371 beloega’s in Cook Inlet.',
+          es: 'Un nuevo censo aéreo estimó 371 belugas en Cook Inlet.',
+          fr: 'Un nouveau relevé aérien a estimé 371 bélugas dans Cook Inlet.',
         },
         source: goetz2026,
       },
