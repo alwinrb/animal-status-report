@@ -1,7 +1,7 @@
 ---
 lang: en
 slug: black-faced-spoonbill-10-year-action-plan-2026
-title: "Black-faced Spoonbill Partners Adopt a 2026–2036 Plan After the Census Hit 7,746"
+title: "Black-faced spoonbills get a new 10-year conservation plan"
 date: "2026-12-14"
 summary: "On 14 December 2026 in Incheon, partners launched the third International Single Species Action Plan for the Black-faced Spoonbill. The 2026 winter census recorded 7,746 birds, and the species is now Vulnerable, yet disease risk, coastal energy projects, and climate change still require coordinated protection."
 relatedAnimalSlug: black-faced-spoonbill

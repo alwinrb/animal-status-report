@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: black-faced-spoonbill-10-year-action-plan-2026
-title: "Los socios de la espátula de cara negra adoptan un plan 2026–2036 después de que el censo llegara a 7.746 aves"
+title: "Las espátulas de cara negra reciben un nuevo plan de conservación de 10 años"
 date: "2026-12-14"
 summary: "El 14 de diciembre de 2026, en Incheon, los socios lanzaron el tercer Plan de Acción Internacional para la espátula de cara negra. El censo invernal de 2026 registró 7.746 aves y la especie figura ahora como Vulnerable, pero el riesgo de enfermedades, los proyectos energéticos costeros y el cambio climático siguen exigiendo una protección coordinada."
 relatedAnimalSlug: black-faced-spoonbill

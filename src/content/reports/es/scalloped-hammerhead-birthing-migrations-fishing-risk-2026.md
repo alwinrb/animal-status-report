@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: scalloped-hammerhead-birthing-migrations-fishing-risk-2026
-title: "Las cornudas comunes preñadas siguen de enero a junio una ruta hacia Panamá, y muchos rastreos terminan cerca de barcos pesqueros"
+title: "Las cornudas preñadas afrontan riesgo pesquero en el viaje a Panamá"
 date: "2026-12-28"
 publishedAt: "2026-12-28T18:00:00.000Z"
 summary: "El seguimiento de 60 cornudas presuntamente preñadas halló migraciones de parto hacia Panamá de enero a junio, con 19 de 60 señales de pesca probable."

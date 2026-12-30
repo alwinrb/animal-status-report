@@ -1,7 +1,7 @@
 ---
 lang: en
 slug: scalloped-hammerhead-birthing-migrations-fishing-risk-2026
-title: "Pregnant Scalloped Hammerheads Take a January–June Route to Panama, and Many Tracks End Near Fishing Boats"
+title: "Pregnant scalloped hammerheads face fishing risk on the way to Panama"
 date: "2026-12-28"
 publishedAt: "2026-12-28T18:00:00.000Z"
 summary: "Satellite tracking of 60 suspected pregnant scalloped hammerheads found January–June Panama birthing migrations, with 19 of 60 signals classed as likely fished."

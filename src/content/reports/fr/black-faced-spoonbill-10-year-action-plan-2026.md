@@ -1,7 +1,7 @@
 ---
 lang: fr
 slug: black-faced-spoonbill-10-year-action-plan-2026
-title: "Les partenaires de la spatule à face noire adoptent un plan 2026–2036 après un recensement de 7 746 oiseaux"
+title: "Les spatules à face noire reçoivent un nouveau plan de conservation de 10 ans"
 date: "2026-12-14"
 summary: "Le 14 décembre 2026, à Incheon, les partenaires ont lancé le troisième plan d’action international pour la spatule à face noire. Le recensement hivernal de 2026 a dénombré 7 746 oiseaux, et l’espèce est désormais Vulnérable, mais le risque de maladies, les projets énergétiques côtiers et le changement climatique exigent encore une protection coordonnée."
 relatedAnimalSlug: black-faced-spoonbill
