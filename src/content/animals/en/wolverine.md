@@ -25,7 +25,7 @@ quickFacts:
 - label: Weight
   value: Usually 10–20 kg; males larger than females
 - label: Lifespan
-  value: Often 8–13 years in the wild
+  value: Often about 5–7 years in the wild; some reach about 13
 - label: Diet
   value: Carrion, rodents, hares, and occasionally larger prey
 - label: Litter Size
@@ -69,7 +69,18 @@ sources:
 - title: Gulo gulo (Wolverine) — Europe IUCN Red List Assessment
   url: https://www.iucnredlist.org/species/9561/216872666
   publisher: IUCN Red List of Threatened Species (Andrén, 2025)
-lastUpdated: '2026-12-21'
+- title: North American Wolverine (Gulo gulo luscus)
+  url: https://www.fws.gov/species/north-american-wolverine-gulo-gulo-luscus
+  publisher: U.S. Fish & Wildlife Service
+- title: Gulo gulo — Fire Effects Information System
+  url: https://research.fs.usda.gov/feis/species-reviews/gugu
+  publisher: USDA Forest Service
+- title: Gulo gulo (Wolverine)
+  url: https://animaldiversity.org/accounts/Gulo_gulo/
+  publisher: Animal Diversity Web, University of Michigan
+seoTitle: "Wolverine (Gulo gulo): The Animal, Size and Habitat"
+seoDescription: "The wolverine (Gulo gulo) is the largest land-dwelling member of the weasel family. What it looks like, where it lives, what it eats, and its IUCN status."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -100,6 +111,14 @@ As a scavenger and predator, the wolverine helps recycle carrion and can influen
 Females usually den in snow tunnels or sheltered sites and give birth to two or three kits in late winter. Kits stay with the mother through their first summer and disperse later. Generation length is estimated at about 7 years in the global assessment.
 
 Reproductive rates are low, so populations recover slowly from extra mortality.
+
+## What kind of animal is the wolverine?
+
+The wolverine is a real mammal: *Gulo gulo*, the largest land-dwelling member of the weasel family. The English name is also used for a comic-book and film character, which is why many searches add the word “animal”. In Spanish it is the *glotón*, in Dutch the *veelvraat*, and in French the *glouton*.
+
+It has a stocky, bear-like build, a bushy tail, a broad head and large paws. For the North American subspecies, the U.S. Fish and Wildlife Service gives 12–18 kg for adult males and 8–12 kg for adult females. Strong jaws let it eat frozen meat and crush the bones of large hoofed animals such as deer, caribou and moose. It lives in boreal forest, tundra and mountains across northern Eurasia and North America, and is mostly solitary.
+
+In the wild, wolverines often live only about 5–7 years, though some reach about 13.
 
 ## Threats
 

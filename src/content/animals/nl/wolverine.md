@@ -25,7 +25,7 @@ quickFacts:
 - label: Gewicht
   value: Meestal 10–20 kg; mannetjes groter dan vrouwtjes
 - label: Levensduur
-  value: Vaak 8–13 jaar in het wild
+  value: Vaak ongeveer 5–7 jaar in het wild; sommige worden ongeveer 13
 - label: Dieet
   value: Aas, knaagdieren, hazen en soms grotere prooien
 - label: Worpgrootte
@@ -69,7 +69,18 @@ sources:
 - title: Gulo gulo (Wolverine) — Europe IUCN Red List Assessment
   url: https://www.iucnredlist.org/species/9561/216872666
   publisher: IUCN Red List of Threatened Species (Andrén, 2025)
-lastUpdated: '2026-12-21'
+- title: Noord-Amerikaanse veelvraat (Gulo gulo luscus)
+  url: https://www.fws.gov/species/north-american-wolverine-gulo-gulo-luscus
+  publisher: U.S. Fish & Wildlife Service
+- title: Gulo gulo — Fire Effects Information System
+  url: https://research.fs.usda.gov/feis/species-reviews/gugu
+  publisher: USDA Forest Service
+- title: Gulo gulo (veelvraat)
+  url: https://animaldiversity.org/accounts/Gulo_gulo/
+  publisher: Animal Diversity Web, University of Michigan
+seoTitle: "Veelvraat (wolverine): het dier, grootte en leefgebied"
+seoDescription: "De wolverine is de veelvraat (Gulo gulo), de grootste marterachtige op het land. Hoe hij eruitziet, waar hij leeft, wat hij eet en zijn IUCN-status."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -100,6 +111,14 @@ Als aaseter en predator helpt de veelvraat aas te recyclen en kan hij plaatselij
 Vrouwtjes maken meestal een hol in sneeuwtunnels of beschutte plekken en krijgen in de late winter twee of drie jongen. De jongen blijven de eerste zomer bij de moeder en verspreiden zich later. De generatielengte wordt in de wereldwijde beoordeling geschat op ongeveer 7 jaar.
 
 De voortplantingssnelheid is laag, zodat populaties langzaam herstellen van extra sterfte.
+
+## Wat voor dier is de veelvraat?
+
+De veelvraat is een echt zoogdier: *Gulo gulo*, de grootste marterachtige die op het land leeft. De Engelse naam *wolverine* is ook de naam van een strip- en filmpersonage, daarom zoeken veel mensen op “wolverine animal”. In het Spaans heet hij *glotón*, in het Frans *glouton*.
+
+Hij heeft een gedrongen, beerachtig lichaam, een borstelige staart, een brede kop en grote poten. Voor de Noord-Amerikaanse ondersoort noemt de U.S. Fish and Wildlife Service 12–18 kg voor volwassen mannetjes en 8–12 kg voor volwassen vrouwtjes. Met sterke kaken kan hij bevroren vlees eten en de botten van grote hoefdieren zoals herten, kariboes en elanden kraken. Hij leeft in boreaal bos, toendra en gebergten in het noorden van Eurazië en Noord-Amerika en is meestal solitair.
+
+In het wild leven veelvraten vaak maar ongeveer 5–7 jaar, al worden sommige ongeveer 13.
 
 ## Bedreigingen
 
