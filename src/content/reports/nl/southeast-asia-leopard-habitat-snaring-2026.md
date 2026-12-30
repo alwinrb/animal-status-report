@@ -1,13 +1,13 @@
 ---
 lang: nl
 slug: southeast-asia-leopard-habitat-snaring-2026
-title: "Zuidoost-Azië heeft nog verbonden luipaardbossen, maar strikken blokkeren een terugkeer"
+title: "Luipaardbossen in Zuidoost-Azië blijven verbonden, maar strikken blokkeren terugkeer"
 date: "2026-12-20"
-summary: "Een connectiviteitsstudie uit 2026 vindt nog bosverbindingen in Cambodja en Laos nadat Indochinese luipaarden daar verdwenen. De ondersoort blijft Ernstig bedreigd, en gekarteerde corridors blijven onveilig zolang strikken en prooiverlies doorgaan."
+summary: "Een studie uit 2026 laat zien dat bossen in Cambodja en Laos nog verbonden zijn nadat Indochinese luipaarden daar verdwenen. De ondersoort blijft Ernstig bedreigd, en die bossen blijven onveilig zolang strikken en prooiverlies doorgaan."
 relatedAnimalSlug: leopard
 region: Zuidoost-Azië
 topic: Habitatconnectiviteit en strikken
-conservationContext: "Het luipaard (Panthera pardus) staat als Kwetsbaar (A2cd) op de IUCN Rode Lijst, beoordeeld op 29 november 2023 en gepubliceerd in 2025, met een afnemende wereldwijde trend. De Indochinese ondersoort (Panthera pardus delacouri) is Ernstig bedreigd (A2b+3b+4b), met een geschatte 77–766 volwassen dieren en een afnemende trend. Het artikel uit 2026 in Ecology and Evolution gaat uit van minder dan 4% van het historische verspreidingsgebied; Mongabay, met verwijzing naar een studie uit 2024, noemt 2–6%. De connectiviteitsstudie is geen nieuwe Rode Lijst-beoordeling. Herstel hangt nog steeds af van minder strikken, herstel van prooi en bescherming van zwak beheerde grensbossen."
+conservationContext: "Het luipaard staat als Kwetsbaar op de IUCN Rode Lijst. De Indochinese ondersoort is Ernstig bedreigd, met een geschatte 77–766 volwassen dieren. Een artikel uit 2026 zet het resterende verspreidingsgebied op minder dan 4% van het historische gebied; een studie uit 2024, geciteerd door Mongabay, geeft 2–6%. De nieuwe connectiviteitsstudie is geen update van de Rode Lijst. Herstel hangt nog af van minder strikken, meer prooi en betere bescherming van grensbossen."
 sources:
   - title: "Enough habitat remains for Southeast Asia’s leopards to make a comeback — if the snaring stops"
     url: https://news.mongabay.com/2026/12/enough-habitat-remains-for-southeast-asias-leopards-to-make-a-comeback-if-the-snaring-stops/
@@ -30,26 +30,26 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:African_leopard_male.jpg
 ---
 
-Het Indochinese luipaard (*Panthera pardus delacouri*) bezet nu een klein restant van een vastelandgebied dat vroeger reikte van de Parelrivier in zuidelijk China tot Singapore. Een connectiviteitsartikel in *Ecology and Evolution*, gepubliceerd op 2 november 2026, stelt een smallere vraag: waar zouden de katten nog kunnen bewegen, zowel in bossen die hen nog herbergen als in bossen waar ze recent zijn verdwenen?
+Indochinese luipaarden zijn grotendeels verdwenen uit oostelijk Cambodja en zuidelijk Laos, maar de bossen daar vormen nog een groot aaneengesloten habitatblok. Een studie in *Ecology and Evolution* van november 2026 brengt in kaart waar de katten nog kunnen bewegen, en concludeert dat een terugkeer alleen mogelijk is als het strikken stopt en de prooi herstelt.
 
-De wereldwijde luipaardstatus vangt die ineenstorting niet. *Panthera pardus* staat als Kwetsbaar (A2cd) op de IUCN Rode Lijst, beoordeeld op 29 november 2023 en gepubliceerd in 2025, met een afnemende trend. De beoordeling van de ondersoort zet *P. p. delacouri* op Ernstig bedreigd (A2b+3b+4b), met 77–766 volwassen dieren en een afnemende trend. Het artikel uit 2026 beschrijft de ondersoort als beperkt tot minder dan 4% van het historische verspreidingsgebied. Mongabay, met verwijzing naar een studie uit 2024, meldt overleving in slechts 2–6% van dat vroegere gebied. Het artikel zelf schat ongeveer 622 resterende Indochinese luipaarden, met een bandbreedte van 114–1.130. Die latere cijfers vervangen de IUCN-beoordelingen niet.
+Die uitkomst telt omdat de ondersoort al dicht bij verdwijnen is. Het artikel schat dat er nog ongeveer 622 Indochinese luipaarden over zijn, binnen een ruime bandbreedte van 114 tot 1.130. De katten leefden ooit van zuidelijk China tot Singapore. Nu overleven ze vooral langs de grens tussen Thailand en Myanmar en op Schiereiland-Maleisië.
 
-## Twee bolwerken, en een derde landschap dat leeg is
+## Waar de resterende katten nog kunnen trekken
 
-Atzeni, Kamler, Ash en collega’s gebruikten resistant-kernelmodellering op een landbedekkingskaart uit 2015, waarbij wegen en bebouwing als harde barrières golden. Ze stelden een plafond van 200 kilometer voor gesimuleerde dispersie, en scoorden daarna 14 boscomplexen waar luipaarden nog voorkomen en 11 gebieden die voor een mogelijke terugkeer zijn voorgesteld.
+De onderzoekers scoorden hoe moeilijk verschillende landschappen voor een luipaard te doorkruisen zijn, en simuleerden daarna beweging tot 200 kilometer. Ze keken naar 14 bosgebieden die nog luipaarden herbergen en 11 plekken waar de katten recent zijn verdwenen.
 
-Het model rangschikt het Dawna–Tenasserim-landschap op de grens tussen Thailand en Myanmar, samen met Schiereiland-Maleisië, als de belangrijkste resterende bolwerken. In het oosten kwam het cluster Virachey–Xe Pian, Eastern Plains en Xe Xap naar voren als het structureel meest intacte blok, ook al zijn luipaarden uit die bossen verdwenen. De Cardamombergen in zuidwestelijk Cambodja bleven in elke weerstandsinstelling geïsoleerd; het artikel vermeldt daar geen luipaardwaarnemingen sinds 2016.
+De sterkste resterende bolwerken zijn het Dawna–Tenasserim-landschap op de grens tussen Thailand en Myanmar en Schiereiland-Maleisië. Mongabay, dat dezelfde studie beschreef, zette het verbonden grenshabitat op ongeveer 68.000 vierkante kilometer en beschreef de lege oostelijke bossen als ongeveer zo groot als Ierland. De centrale Dawna Range, die het Western Forest Complex in Thailand verbindt met de Karen Hills in Myanmar, is de belangrijkste corridor. Een groot deel van de kant van Myanmar is onbeschermd, en slechts ongeveer een kwart van de beschermde gebieden in Karen State wordt actief beheerd.
 
-Het verslag van Mongabay van 17 december voegt veldschaalcijfers uit dezelfde studie toe: ongeveer 68.000 km² verbonden habitat langs de grens tussen Thailand en Myanmar, en een oostelijk bosblok ongeveer zo groot als Ierland. Het nieuwsbericht noemt ook de centrale Dawna Range als de belangrijkste schakel tussen het Western Forest Complex in Thailand en de Karen Hills in Myanmar. Het artikel is het ermee eens dat deze corridor geen aangewezen beschermingsstatus heeft, en dat actief beheer ruwweg 26,8% van de beschermde gebieden in Karen State dekt.
+In het oosten gelden de bossen van Cambodja en Laos als de beste kandidaat voor een latere terugkeer, omdat ze nog aaneengesloten zijn. De Cardamombergen in zuidwestelijk Cambodja liggen meer geïsoleerd; het artikel vermeldt daar geen luipaardwaarnemingen sinds 2016.
 
-## Waarom een verbonden kaart geen veilige route is
+## Een kaart ziet geen strik
 
-De auteurs stellen duidelijk dat structurele verbindingen niet hetzelfde zijn als dieren die de oversteek overleven. Strikken en leeggeroofde prooibestanden blijven de urgente problemen in het vroegere oostelijke verspreidingsgebied. Hoofdauteur Luciano Atzeni en senior auteur David Macdonald zeiden tegen Mongabay dat de oostelijke bossen “niet geheel verloren” zijn, en dat de katten vooral verdwenen door niet-selectief strikken en het wegvallen van prooi.
+De auteurs waarschuwen dat verbonden bos niet hetzelfde is als veilig bos. Strikken en lege prooipopulaties verschijnen niet op een landbedekkingskaart, en de kaart zelf dateert uit 2015, dus latere ontbossing ontbreekt. Hoofdauteur Luciano Atzeni en senior auteur David Macdonald zeiden tegen Mongabay dat de oostelijke bossen “niet geheel verloren” zijn. Ze zeiden ook: “Een corridor kan open lijken op de kaart en in de praktijk toch dodelijk zijn.”
 
-De landbedekkingslaag dateert uit 2015, dus latere ontbossing ontbreekt in het model. Strikken verschijnen helemaal niet op een vegetatiekaart. Atzeni en Macdonald zeiden tegen Mongabay: “Een corridor kan open lijken op de kaart en in de praktijk toch dodelijk zijn.”
+Nieuwe wegen en industriegebieden vormen een extra risico, waaronder de Speciale Economische Zone Dawei en routes van Belt and Road door de grensbossen. Omdat veel van deze landschappen grenzen overschrijden, pleiten de auteurs ervoor dat buurlanden parken samen beheren, patrouilles delen en straffen voor wildcriminaliteit op elkaar afstemmen.
 
-Geplande werken vormen een extra risico. Het artikel wijst op de Speciale Economische Zone Dawei en transportcorridors van Belt and Road als bedreigingen voor habitatnetwerken in het Dawna–Tenasserim-landschap. Omdat verschillende van deze bossen op landsgrenzen liggen, pleiten de auteurs voor gezamenlijk beheer van aangrenzende parken, gedeelde patrouilles en afgestemde straffen voor wildcriminaliteit.
+## Wat de studie niet verandert
 
-De studie is een ruimtelijk planningsinstrument. Ze wijzigt de status Ernstig bedreigd van de ondersoort niet, en ze toont niet aan dat herintroductie klaar is om te beginnen. Elke terugkeer van luipaarden naar Cambodja of Laos zou nog steeds eerst vereisen dat strikken afnemen en prooi herstelt.
+Het luipaard als soort staat als Kwetsbaar op de IUCN Rode Lijst. De Indochinese ondersoort is Ernstig bedreigd, met een geschatte 77 tot 766 volwassen dieren. Gepubliceerde cijfers over het verspreidingsgebied verschillen: het artikel uit 2026 zegt dat minder dan 4 procent van het historische gebied over is, terwijl Mongabay, met verwijzing naar een studie uit 2024, 2 tot 6 procent noemt. Het nieuwe artikel is een planningskaart, geen nieuwe Rode Lijst-beoordeling, en het betekent niet dat herintroductie klaar is om te beginnen.
 
 Voor verspreiding, bedreigingen en de huidige Rode Lijst-gegevens, zie de [encyclopediepagina van het luipaard](/nl/animals/leopard/).
