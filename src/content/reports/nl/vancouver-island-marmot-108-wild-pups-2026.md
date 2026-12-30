@@ -1,14 +1,14 @@
 ---
 lang: nl
 slug: vancouver-island-marmot-108-wild-pups-2026
-title: "Vancouvermarmotten verwelkomen 108 in het wild geboren jongen in het op één na beste broedjaar ooit"
+title: "Wilde Vancouvermarmotten stijgen naar 428 na 108 jongen, terwijl tellingen bij Nanaimo Lakes dalen"
 date: "2026-12-30"
 publishedAt: "2026-12-30T12:00:00.000Z"
-summary: "Vancouvermarmotten kregen in 2026 108 in het wild geboren jongen, het op één na hoogste aantal ooit, terwijl de wilde populatie licht steeg tot 428 dieren."
+summary: "Eilandbrede veldtellingen zetten wilde Vancouvermarmotten in 2026 op 428. Jongentellingen verschillen per bron, de aantallen bij Nanaimo Lakes zakten, en de status Ernstig bedreigd uit 2017 blijft staan."
 relatedAnimalSlug: vancouver-island-marmot
 region: "Vancouvereiland, Canada"
 topic: Soortherstel
-conservationContext: "Wereldwijd staat Marmota vancouverensis als Ernstig bedreigd (C1+2a(i)) op de IUCN Rode Lijst, beoordeeld op 2 maart 2017 en gepubliceerd in 2017, met een afnemende trend en 90 volwassen dieren bij die beoordeling. In Canada staat de soort als Bedreigd op Schedule 1 van de Species at Risk Act; COSEWIC bevestigde de status Bedreigd in mei 2019. CHEK News meldde dat natuurbeschermers waarschuwen dat de marmot zich nog niet zonder herstelwerk in stand kan houden."
+conservationContext: "Wereldwijd staat Marmota vancouverensis als Ernstig bedreigd (C1+2a(i)) op de IUCN Rode Lijst, beoordeeld op 2 maart 2017 en gepubliceerd in 2017, met een afnemende trend en 90 volwassen dieren bij die beoordeling. In Canada staat de soort als Bedreigd op Schedule 1 van de Species at Risk Act. Veldtellingen van 428 wilde marmotten in 2026 komen uit nieuwsberichten die de Marmot Recovery Foundation citeren; het zijn geen nieuwe IUCN-beoordeling. Herstel hangt nog af van uitzettingen uit gevangenschap, bijvoeren, habitatwerk en het beperken van predatie."
 sources:
   - title: "Vancouver Island marmots welcome 108 wild-born pups in second-best breeding year on record"
     url: https://cheknews.ca/vancouver-island-marmots-welcome-108-wild-born-pups-in-second-best-breeding-year-on-record-1370611/
@@ -25,6 +25,12 @@ sources:
   - title: "Marmot Recovery Foundation"
     url: https://marmots.org/
     publisher: "Marmot Recovery Foundation"
+  - title: "COSEWIC assessment and status report on the Vancouver Island Marmot (Marmota vancouverensis) in Canada 2019"
+    url: https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/vancouver-island-marmot-2019.html
+    publisher: "COSEWIC (2019)"
+  - title: "2025 Annual Report"
+    url: https://marmots.org/wp-content/uploads/2026/02/2025-MRF-Annual-Report-Final-web.pdf
+    publisher: "Marmot Recovery Foundation (2025)"
 heroPhoto:
   src: /images/vancouver-island-marmot-hero.jpg
   alt: "Een Vancouvermarmot zittend op een steen tussen varens en struiken"
@@ -34,38 +40,30 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Vancouver_Island_marmot_(Marmota_vancouverensis)_Mt_Washington.jpg
 ---
 
-De Marmot Recovery Foundation zegt dat in 2026 **108** jongen van de Vancouvermarmot in het wild zijn geboren, het op één na hoogste aantal wilde geboorten ooit in één zomer. CHEK News meldde op 20 december 2026 dat het cijfer de verwachtingen van natuurbeschermers overtrof en net onder het record van vorig jaar bleef. De telling omvat geen jongen die via het beschermingsfokprogramma van de stichting zijn geboren.
+Veldploegen telden in 2026 **428** wilde Vancouvermarmotten (*Marmota vancouverensis*), een lichte stijging ten opzichte van het totaal van 2025. Dat eilandbrede cijfer verhult een splitsing: de aantallen bij Nanaimo Lakes daalden, terwijl de kant van Strathcona het sterkere van de twee herstelgebieden is geweest.
 
-De soort komt nergens anders voor. Toen de stichting in 2003 met herstelwerk begon, waren er in het wild minder dan **30** Vancouvermarmotten over. De wilde populatie steeg dit jaar licht tot **428** marmotten, tegenover **420** in 2025.
+De soort leeft alleen op Vancouvereiland. De Canadese herstelstrategie van 2020 behandelt haar als Bedreigd onder de federale Species at Risk Act, Schedule 1, en stelt als doel zichzelf in stand houdende populaties in minstens twee geografisch gescheiden delen van het historische verspreidingsgebied, zonder voortdurende uitzettingen. COSEWIC bevestigde die status Bedreigd in mei 2019. De telling van 2026 haalt die hersteltoets niet, en is geen nieuwe IUCN-beoordeling.
 
-## Een sterker broedjaar dan verwacht
+## Jongentellingen die niet overeenkomen tussen berichten
 
-De stichting had dit jaar een duidelijkere daling van het aantal geboorten verwacht, vanwege het aantal vrouwtjes dat in 2025 een nest kreeg. De meeste volwassen vrouwtjes planten zich om het jaar voort, omdat de lichamelijke eisen van winterslaap en het grootbrengen van jongen een volledig hersteljaar vragen.
+CHEK News meldde op 20 december 2026 dat de Marmot Recovery Foundation **108** jongen telde die dit jaar in het wild waren geboren, zonder de jongen uit het fokprogramma. NanaimoNewsNOW, op 10 december, gaf **105** jongen. De twee media verschillen ook over het totaal van vorig jaar: NanaimoNewsNOW noemde 2025 een record van **120** jongen, terwijl het jaarverslag 2025 van de stichting **116** jongen in 41 nesten telde. CHEK beschreef 2026 als het op één na hoogste jaar met wilde geboorten, net onder het vorige record, zonder het cijfer van vorig jaar te herhalen.
 
-In een bericht op sociale media, geciteerd door CHEK News, zei de stichting: “Through the summer we really felt like we were seeing a lot fewer pups than last year. We were expecting a bit of a downturn.” Zij voegde toe: “Our expectations can shape our perceptions, which is why we review the data carefully. And in this instance we couldn’t be happier to be proven wrong!”
+De stichting had een scherpere daling verwacht omdat veel vrouwtjes in 2025 een nest hadden, en volwassen vrouwtjes vaak maar om het jaar jongen krijgen. In een bericht op sociale media, geciteerd door CHEK, schreef de stichting dat de zomerindruk minder jongen suggereerde, en voegde later toe dat zorgvuldige controle van de gegevens die indruk weerlegde.
 
-Eerder in december zei Adam Taylor, uitvoerend directeur van de Marmot Recovery Foundation, tegen CHEK News dat beschermingsinspanningen, waaronder het uitzetten van ongeveer **40** in gevangenschap gefokte marmotten en het plaatsen van **28** bijvoerplaatsen, de populatie hielpen haar winst vast te houden ondanks minder gunstige omstandigheden.
+## Nanaimo Lakes zakt terwijl het eilandtotaal licht stijgt
 
-## Winst over het eiland, en een lokale daling rond Nanaimo
+NanaimoNewsNOW zette de zone Nanaimo Lakes op **149** marmotten, na **162** en daarna **153** in de twee eerdere seizoenen. Uitvoerend directeur Adam Taylor noemde de lokale daling “teleurstellend.” Hij zei tegen de krant dat deze zone, die Mount Arrowsmith omvat en zuidwaarts naar Heather Lake loopt, moeite heeft gehad terwijl Strathcona groeide.
 
-NanaimoNewsNOW meldde op 10 december 2026 dat een record van **428** marmotten op het eiland was geteld, tussen het gebied van Lake Cowichan en Strathcona Provincial Park. Hetzelfde artikel zei dat veldtechnici **149** marmotten documenteerden in de zone Nanaimo Lakes, tegenover **162** en **153** in de twee voorgaande jaren. Taylor noemde de daling “disappointing”.
+Taylor koppelde het lokale probleem aan sneeuw. Hogere toppen in Strathcona houden een dikkere winterlaag die de holen isoleert. Warmere winters met weinig sneeuw rond Nanaimo laten bomen oprukken in weiden die vroeger open bleven. Die bomen geven poema’s dekking, en predatie is de belangrijkste doodsoorzaak bij marmotten. Dunne sneeuw laat ook slechter voedsel achter voor een strikte planteneter. Taylor zei dat habitatrestauratie een groot deel is van de volgende stap bij Nanaimo Lakes.
 
-Hij zei tegen NanaimoNewsNOW: “A small step back in the Nanaimo Lakes area, and we’ve seen that in the last few years. The Nanaimo Lakes area has been struggling a little bit, while Strathcona has really been growing.” De populatie in het Nanaimo-gebied die in dat bericht wordt beschreven, omvat Mount Arrowsmith en loopt zuidwaarts tot voorbij de noordpunt van Cowichan Lake bij Heather Lake.
+Het jaarverslag 2025 van de stichting toonde al dezelfde regionale kanteling: Strathcona had 57% van de wilde marmotten en Nanaimo Lakes 37%. Dat verslag telde ook ongeveer **420** wilde marmotten aan het eind van 2025, dezelfde basis die CHEK later gebruikte voor de stijging naar 428.
 
-Taylor zei dat Strathcona Provincial Park hogere bergen heeft die meer sneeuwval brengen, wat de holen van marmotten isoleert en hun verblijven tijdens de winterslaap afsluit. Hij beschreef het Nanaimo-gebied, met kleinere bergen en de warme winters van de laatste tijd, als lastiger. Hij zei dat winters met zeer weinig sneeuw bomen laten groeien in gebieden die normaal boomvrij zijn, en dat bomen sluipdekking bieden aan predatoren zoals poema’s. Predatie, zei hij, is de belangrijkste doodsoorzaak bij marmotten. Hij zei ook dat een gebrek aan sneeuwval de voedingswaarde van vegetatie vermindert, omdat marmotten uitsluitend van plantaardig voedsel leven, en dat habitattherstel een groot deel is van de volgende stap in het gebied Nanaimo Lakes.
+## Herstelwerk draagt de populatie nog steeds
 
-Op 10 december meldde NanaimoNewsNOW dat dit jaar **105** jongen waren geteld, meer dan verwacht, en dat vorig jaar een record van **120** jongen was geteld. Het latere bericht van CHEK News van 20 december noemde het cijfer van de stichting van **108** in het wild geboren jongen.
+CHEK meldde dat in 2026 ongeveer **40** in gevangenschap gefokte marmotten werden uitgezet en dat **28** bijvoerplekken werden geplaatst. Het jaarverslag 2025 geeft een langere reeks: **726** in gevangenschap gefokte marmotten uitgezet sinds 2003, en **22** wilde marmotten gevonden op het dieptepunt in datzelfde jaar. CHEK en NanaimoNewsNOW beschrijven de wilde populatie begin jaren 2000 allebei als minder dan 30. De homepage van de stichting zegt dat er in 2004 minder dan 30 over waren. Die verslagen zijn het erover eens dat de wilde populatie heel klein was; ze gebruiken niet hetzelfde jaar of dezelfde telregel.
 
-NanaimoNewsNOW meldde ook dat een fokprogramma in samenwerking met dierentuinen in Calgary en Toronto cruciaal is geweest om de populaties te versterken, dat in 2003 minder dan **30** marmotten werden geteld, en dat sindsdien honderden dieren zijn uitgezet. Taylor zei dat de stichting werkt met een budget van ongeveer **1 miljoen dollar** per jaar, waarvan ruwweg **80%** uit particuliere giften komt en de rest van de provinciale en federale overheid en Mosaic Forest Management.
+NanaimoNewsNOW meldde een jaarbudget van ongeveer **$1 miljoen**, waarvan ruwweg **80%** uit private giften en de rest van Ottawa, Brits-Columbia en Mosaic Forest Management. De homepage van de stichting zegt dat meer dan 75% van de financiering van donateurs komt.
 
-## Nog afhankelijk van herstelwerk
-
-CHEK News meldde dat natuurbeschermers waarschuwen dat de soort nog een lange weg te gaan heeft voordat de populatie zich zonder herstelwerk in stand kan houden, en noemden de laatste geboortetelling toch een mijlpaal die het vieren waard is. De stichting zei: “The marmots are here today because of your support. Thank you!”
-
-## Beschermingsstatus van de Vancouvermarmot
-
-Wereldwijd staat *Marmota vancouverensis* als **Ernstig bedreigd (C1+2a(i))** op de IUCN Rode Lijst, beoordeeld op 2 maart 2017 en gepubliceerd in 2017, met een **afnemende** populatietrend. Die beoordeling vermeldde **90** volwassen dieren. In Canada staat de Vancouvermarmot als **Bedreigd** op Schedule 1 van de Species at Risk Act. COSEWIC wees de soort in 1978 voor het eerst aan als Bedreigd en bevestigde die status in mei 2019.
-
-De wilde telling van 428 marmotten in 2026 is een veldcijfer dat CHEK News en NanaimoNewsNOW meldden. Het is geen nieuwe IUCN-beoordeling en wijzigt de wereldwijde status Ernstig bedreigd niet. CHEK News meldde dat natuurbeschermers waarschuwen dat de soort zich nog niet zonder herstelwerk in stand kan houden.
+De IUCN-beoordeling van 2017 zet *Marmota vancouverensis* op Ernstig bedreigd onder criterium C1+2a(i), met een afnemende trend en 90 volwassen dieren. De Canadese herstelstrategie noemt steenarenden, poema’s en wolven als de belangrijkste predatoren, en eist een kans van meer dan 90% op voortbestaan over 100 jaar, zonder aanvulling, voordat herstel wordt uitgeroepen. De veldtelling van 2026 is een later censuscijfer. Ze herziet de Rode Lijst-categorie niet.
 
 Voor natuurlijke historie, verspreiding en de huidige Rode Lijst-gegevens, zie de [encyclopediepagina van de Vancouvermarmot](/nl/animals/vancouver-island-marmot/).
