@@ -31,30 +31,32 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_male_Rio_Negro_2.JPG
 ---
 
-El 10 de diciembre de 2026, el Gobierno del estado de Mato Grosso, en Brasil, con el apoyo de Panthera y una coalición mundial de financiadores filantrópicos, creó oficialmente el Refugio de Vida Silvestre Onça-Pintada (Jaguar) en los humedales del norte del Pantanal brasileño. La designación se hizo en Cuiabá por decreto del gobernador del estado y del secretario de Medio Ambiente.
+El estado brasileño de Mato Grosso creó un refugio de fauna para el jaguar el 10 de diciembre de 2026 y cerró un hueco entre dos parques existentes en el norte del Pantanal. La designación importa porque este humedal alberga una de las poblaciones de jaguar más densas del mundo, y sin embargo la mayor parte de la tierra es privada y solo una pequeña parte está formalmente protegida.
 
-El refugio protege 45.000 hectáreas (111.000 acres) centradas en el complejo del río Cuiabá. Conecta el Parque Nacional Pantanal Matogrossense, de Brasil, y el Parque Estatal Encontro das Águas, y cierra un hueco entre esas dos áreas protegidas.
+La nueva reserva, llamada Onça-Pintada, cubre 45.000 hectáreas (111.000 acres) en torno al río Cuiabá. Se sitúa entre dos bloques protegidos ya existentes — el parque nacional Pantanal Matogrossense y el parque estatal Encontro das Águas — de modo que los animales pueden pasar de uno a otro sin cruzar un hueco sin protección. El gobernador del estado y el secretario de Medio Ambiente firmaron el decreto en Cuiabá. Panthera y un grupo de donantes internacionales respaldaron el plan.
 
-## El eslabón que faltaba en un mosaico de conservación brasileño
+## Un bloque brasileño de 600.000 hectáreas
 
-El nuevo refugio añade el eslabón que faltaba a un mosaico de conservación brasileño interconectado de 600.000 hectáreas (1,48 millones de acres). Ese mosaico también conecta el Parque Estatal Guirá, la Estación Ecológica Taiamã, tres reservas privadas y los territorios indígenas Bahía dos Guató y Perigara. Panthera estima que la región recién conectada alberga unos 1.000 jaguares solo en el lado brasileño.
+Con el refugio en su sitio, Panthera describe un bloque brasileño de conservación unido de 600.000 hectáreas. Ese bloque incluye también el Parque Estatal Guirá, la Estación Ecológica Taiamã, tres reservas privadas y los territorios indígenas de Bahía dos Guató y Perigara. Panthera estima unos 1.000 jaguares en el lado brasileño de este paisaje recién conectado.
 
-El Pantanal es el mayor humedal tropical del mundo y alberga una de las densidades más altas de jaguar. Panthera señala que alrededor del 90% del Pantanal es de propiedad privada, sobre todo para ganadería, y que solo alrededor del 5% está formalmente protegido. La categoría de Refugio de Vida Silvestre del Sistema Nacional de Unidades de Conservación de la Naturaleza de Brasil permite actividades económicas gestionadas y medios de vida tradicionales junto con la protección de la biodiversidad, incluidas la investigación científica, el ecoturismo y la educación ambiental.
+El Pantanal es el mayor humedal tropical de la Tierra. Panthera dice que cerca del 90 por ciento es de propiedad privada, sobre todo como ranchos ganaderos, y solo cerca del 5 por ciento está formalmente protegido. Rainforest Trust da cifras similares: más del 90 por ciento de tierra privada y menos del 5 por ciento bajo protección formal. Un refugio de fauna en el sistema brasileño de áreas protegidas aún puede permitir investigación, turismo de bajo impacto, educación ambiental y medios de vida tradicionales, incluido el pastoreo extensivo en lugar de talar bosque.
 
-## Un corredor transfronterizo con Bolivia
+El refugio se armó con dos ranchos comprados para el proyecto, São José Velho y Porto Jofre, más parte de la propiedad Jofre Velho de Panthera, de 10.000 hectáreas, una base de investigación usada desde 2014 para el trabajo sobre el conflicto entre felinos y ganado.
 
-Conectado con el Área Natural de Manejo Integrado San Matías, de 2,9 millones de hectáreas en Bolivia, y extendiéndose hacia el Parque Nacional Otuquis, el refugio ayuda a asegurar un corredor sudamericano transfronterizo de 3,5 millones de hectáreas. Panthera describe ese corredor como más grande que Bélgica.
+## ¿Qué tamaño tiene el corredor transfronterizo?
 
-The Pew Charitable Trusts señala que, una vez que la red más amplia Brasil–Bolivia esté plenamente aplicada, el corredor podría abarcar 4,45 millones de hectáreas (11 millones de acres), lo que proporcionaría una de las mayores áreas del mundo de hábitat protegido continuo para el jaguar.
+Las fuentes no usan una sola cifra para el paisaje más amplio entre Brasil y Bolivia. Panthera dice que el bloque brasileño más la reserva boliviana de San Matías, de 2,9 millones de hectáreas, forma un corredor de 3,5 millones de hectáreas, mayor que Bélgica. Rainforest Trust describe un paisaje conectado de 8,6 millones de acres en los dos países, cercano a los 3,5 millones de hectáreas de Panthera. The Pew Charitable Trusts dice que, una vez esté en marcha la red más amplia, incluido el Parque Nacional Otuquis de Bolivia, el corredor podría llegar a 4,45 millones de hectáreas (11 millones de acres).
 
-## Financiación hasta 2030 y un fondo fiduciario a más largo plazo
+Pew también señala que mantener unidos ríos, pastizales y bosques permite a los jaguares moverse por su área y ayuda a otra fauna de humedal, incluidos nutrias gigantes, guacamayos jacintos, ciervos de los pantanos y venados de las pampas.
 
-El establecimiento y la gestión hasta 2030 cuentan con el respaldo de una inversión filantrópica colectiva de 15 millones de dólares. Entre los partidarios nombrados figuran The Pew Charitable Trusts, Rainforest Trust, Wyss Foundation, Oak Foundation, Hans Wilsdorf Foundation, Cartier Philanthropy, Ayers Wild Cat Conservation Trust y otros. Panthera y el Fondo Brasileño para la Biodiversidad (FUNBIO) están creando un fondo fiduciario a largo plazo destinado a financiar la gestión del refugio después de que se agote el fondo inicial de desembolso.
+## Dinero hasta 2030, y luego un fondo más largo
 
-## Beneficios más allá de los jaguares
+Un paquete filantrópico colectivo de 15 millones de dólares debe establecer el refugio y gestionarlo hasta 2030. Entre los apoyos nombrados están Pew, Rainforest Trust, la Wyss Foundation, Oak Foundation, Hans Wilsdorf Foundation, Cartier Philanthropy, Ayers Wild Cat Conservation Trust y otros. Panthera y FUNBIO, un organismo brasileño de financiación de la conservación, planean un fondo a más largo plazo para que la gestión continúe cuando se gaste el primer fondo.
 
-Proteger la conectividad de los humedales también beneficia a la fauna del Pantanal que comparte el territorio, incluidas las nutrias gigantes (*Pteronura brasiliensis*), los guacamayos jacinto (*Anodorhynchus hyacinthinus*), el ciervo de los pantanos y el venado de las pampas. The Pew Charitable Trusts señala que mantener conectados ríos, pastizales naturales y bosques permitirá a los jaguares desplazarse con libertad y, al mismo tiempo, sostendrá a estas otras especies que comparten el ecosistema.
+El gobernador Otaviano Pivetta dijo que los propietarios debían ser compensados antes de establecer la unidad. La secretaria de Medio Ambiente, Mauren Lazzaretti, dijo que un fondo de gestión dedicado apoyaría brigadas contra incendios y otros costes de funcionamiento.
 
-## Estado de conservación del jaguar
+## El jaguar sigue Casi amenazado
 
-El jaguar (*Panthera onca*) figura como Casi amenazado (A2cd) en la Lista Roja de la UICN, evaluado el 5 de agosto de 2016 y publicado en 2017. La tendencia poblacional es en disminución. La especie está amenazada por la deforestación, los incendios forestales, la fragmentación del hábitat y la caza ilegal. Casi amenazado significa que el jaguar está cerca de calificar como Vulnerable. Asegurar hábitat conectado en el Pantanal es una de las medidas que pueden ayudar a mantener intactos los reductos restantes.
+El jaguar (*Panthera onca*) sigue Casi amenazado (A2cd) en la Lista Roja de la UICN. La evaluación está fechada el 5 de agosto de 2016 y se publicó en 2017, con tendencia en disminución. Sospechó un declive del 20–25 por ciento en tres generaciones y advirtió que la especie podría calificar pronto como Vulnerable. La pérdida de bosque, el fuego, la fragmentación y la caza ilegal siguen impulsando esa presión. El nuevo refugio es una medida de hábitat. No cambia la clasificación de la Lista Roja.
+
+Para la historia natural, el área de distribución y los detalles actuales de la Lista Roja, véase la [página de enciclopedia del jaguar](/es/animals/jaguar/).

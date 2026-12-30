@@ -27,29 +27,38 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Sumiyoshimachi_(Uto,_Kumamoto)_VLux5_hdsr_pm09.jpg
 ---
 
-Le 14 décembre 2026, à Incheon, en République de Corée, le groupe de travail sur la spatule à face noire du East Asian–Australasian Flyway Partnership (EAAFP), en collaboration avec NEASPEC, la Hong Kong Bird Watching Society (HKBWS) et WWF-Hong Kong, a officiellement lancé l’**International Single Species Action Plan for the Conservation of the Black-faced Spoonbill (*Platalea minor*) 2026–2036**. Il s’agit de la troisième édition du plan, qui met à jour la stratégie de 2010.
+Un nouveau plan décennal pour la spatule à face noire a été lancé à Incheon le 14 décembre 2026. L’oiseau est revenu du bord de l’extinction, mais ceux qui le comptent chaque hiver disent que le rétablissement exige encore un soin coordonné des zones humides qu’il utilise.
 
-Ce lancement suit trois décennies de collaboration transfrontalière qui ont fait passer la population mondiale de moins de 300 individus à la fin des années 1980 à **7 746 oiseaux** dénombrés lors du recensement hivernal de 2026. Reflet de ce rétablissement, l’espèce a été déclassée sur la Liste rouge de l’UICN d’En danger à **Vulnérable** en 2025.
+Le plan est la troisième stratégie internationale pour l’espèce. Il remplace l’édition de 2010 et couvre 2026 à 2036. Il a été publié par le groupe de travail sur la spatule à face noire du East Asian–Australasian Flyway Partnership, avec NEASPEC, la Hong Kong Bird Watching Society et WWF-Hong Kong.
 
-## Un rétablissement qui dépend encore de la protection
+## Un recensement en milliers, après un décompte en centaines
 
-L’évaluation UICN de 2025, préparée par BirdLife International et évaluée le 18 juin 2025, classe *Platalea minor* comme Vulnérable selon le critère C2a(ii). La même évaluation estime 3 000–5 100 individus matures et une tendance actuelle stable. Les classements antérieurs étaient En danger critique de 1994 à 2000 et En danger de 2000 à 2025.
+Trente ans de travail par-delà les frontières ont fait passer la population mondiale de moins de 300 oiseaux à la fin des années 1980 à 7 746 lors du recensement hivernal de 2026. En 2025, l’UICN a fait passer l’espèce d’En danger à Vulnérable. C’est un gain réel. Ce n’est pas le signe que la protection peut s’arrêter.
 
-L’espèce reste dépendante de la conservation. Les partenaires du plan d’action identifient trois pressions émergentes : un risque accru de foyers de maladies aviaires, l’expansion rapide d’infrastructures côtières d’énergie renouvelable qui chevauchent des habitats critiques, et les effets à long terme du changement climatique.
+L’évaluation de BirdLife de 2025, datée du 18 juin, classe *Platalea minor* comme Vulnérable selon le critère C2a(ii), avec 3 000–5 100 oiseaux matures et une tendance stable. Les classements antérieurs étaient En danger critique de 1994 à 2000 et En danger de 2000 à 2025. Le total du recensement dépasse l’estimation des oiseaux matures parce que le décompte hivernal inclut les jeunes aussi bien que les adultes.
 
-Le Dr Kisup Lee, président du groupe de travail EAAFP sur la spatule à face noire, a déclaré : "A revised, forward-looking strategy is therefore essential to protect existing gains and ensure long-term resilience."
+Les auteurs du plan disent que l’espèce dépend encore d’une conservation active. Ils signalent trois pressions croissantes : un risque plus élevé de foyers de maladies aviaires, la croissance rapide de projets côtiers d’énergie renouvelable sur les sites d’alimentation et de repos, et les effets à long terme du changement climatique.
 
-## Quatre piliers pour 2026–2036
+Kisup Lee, qui préside le groupe de travail de la voie de migration, a dit qu’une stratégie révisée est nécessaire pour tenir les gains déjà obtenus et garder la population résiliente.
 
-Le nouveau plan repose sur quatre piliers clés :
+## Ce que le plan 2026–2036 demande aux gouvernements
 
-- **Protection des sites clés et gestion adaptative fondée sur la science** des habitats de reproduction, de halte et d’hivernage, y compris la protection juridique des sites critiques et des zones au-delà des limites des aires protégées existantes.
-- **Recherche et suivi**, y compris un suivi standardisé et la télémétrie satellitaire GPS, pour combler les lacunes sur l’écologie migratoire et évaluer les impacts cumulés du changement climatique et du changement d’usage des terres.
-- **CEPA et engagement des communautés locales**, inclus pour la première fois dans le plan d’action : Communication, Capacity Building, Education, Participation, and Awareness, avec la science citoyenne et une aquaculture et une agriculture favorables aux oiseaux.
-- **Politiques, réglementations et coopération internationale transfrontalière renforcées** via l’EAAFP, NEASPEC et des accords bilatéraux.
+Le document fixe quatre lignes de travail.
 
-Le plan a été élaboré en 22 mois, avec Simba Chan comme rédacteur en chef, grâce à des consultations réunissant plus de 50 experts dans l’aire de l’espèce, notamment la Chine (Chine continentale, Hong Kong, Macao et Taïwan), la République de Corée, le Japon, les Philippines, la Fédération de Russie et le Viet Nam.
+D’abord, une protection légale et une gestion quotidienne des sites de reproduction, d’escale et d’hivernage, y compris des lieux situés hors des limites actuelles des réserves.
 
-## Du redressement du recensement à la résilience à long terme
+Ensuite, des méthodes de suivi partagées et un pistage par satellite, afin que les chercheurs comblent les lacunes sur la migration et jugent les effets combinés du climat et du changement d’usage des terres.
 
-La spatule à face noire est un migrateur côtier d’Asie de l’Est qui se reproduit surtout sur des îles autour de la mer Jaune et hiverne du Japon et de la Corée vers le sud jusqu’à Taïwan, Hong Kong et la Chine continentale, avec des effectifs plus faibles plus au sud. Le plan 2026–2036 traite la hausse du recensement comme un gain de conservation qui exige encore une gestion active des zones humides utilisées à chaque étape du cycle annuel.
+Troisièmement, la communication publique, la formation, l’éducation et la participation locale. Ce volet est nouveau dans le plan. Il comprend la science citoyenne et des pratiques agricoles ou d’étangs piscicoles qui laissent de la place aux oiseaux.
+
+Quatrièmement, des règles plus fermes et une coopération via le partenariat de la voie de migration, NEASPEC et des accords bilatéraux.
+
+Le texte a été préparé en 22 mois, avec Simba Chan comme rédacteur en chef, après des échanges avec plus de 50 spécialistes. L’aire couverte comprend la Chine continentale, Hong Kong, Macao, Taïwan, la Corée du Sud, le Japon, les Philippines, la Russie et le Viet Nam. Le financement de départ est venu de NEASPEC, de POSCO International via le secrétariat de la voie de migration, de la Hong Kong Bird Watching Society et de WWF-Hong Kong.
+
+Jennifer George, directrice générale du partenariat de la voie de migration, a dit que la hausse des effectifs ne signifie pas que le travail est terminé, et que les nouvelles menaces obligeront les partenaires à continuer de s’adapter.
+
+## Un migrateur côtier qui a encore besoin de chaque halte
+
+La spatule à face noire se reproduit surtout sur des îles autour de la mer Jaune et hiverne du Japon et de la Corée vers le sud jusqu’à Taïwan, Hong Kong et la Chine continentale, avec des effectifs plus faibles plus au sud. Le nouveau plan traite la hausse du recensement comme un succès de conservation qui dépend encore des zones humides à chaque étape de l’année.
+
+Pour l’histoire naturelle, l’aire de répartition et les détails actuels de la Liste rouge, voir la [page encyclopédie de la spatule à face noire](/fr/animals/black-faced-spoonbill/).

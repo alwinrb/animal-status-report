@@ -28,32 +28,32 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Darwin%27s_Flycatcher_(Pyrocephalus_nanus)_(19204559603).jpg
 ---
 
-Op het eiland Santa Cruz in de Galápagosarchipel van Ecuador kende de endemische Darwins tiran, of brujo-tiran (*Pyrocephalus nanus*), in 2026 het beste broedseizoen dat ooit is gedocumenteerd. Tegen juni hadden onderzoekers **56 uitgevlogen jongen** vastgelegd, al meer dan de **39** van heel 2025. Mongabay meldde in december 2026 dat het seizoen uitkwam op **57 uitgevlogen jongen**.
+De Darwins tiran op Santa Cruz kende in 2026 het sterkste broedseizoen ooit, na tien jaar boswerk op één Galápagos-eiland. Het herstel telt omdat deze kleine scharlaken vogel op Santa Cruz bijna was verdwenen, ook al is hij op sommige andere eilanden van de archipel nog vrij algemeen.
 
-Het herstel volgt op tien jaar werk van de Charles Darwin Foundation (CDF) en de Galápagos National Park Directorate (GNPD). Tussen 2016 en 2026 groeide de populatie op Santa Cruz van naar schatting **ongeveer 30 individuen** tot **bijna 100**, volgens CDF-ornitholoog David Anchundia.
+Wetenschappers van de Darwin Foundation, samen met parkmedewerkers van de Galápagos, leiden het herstel. In 2016 schatten veldteams ongeveer 30 vogels op het hele eiland. In 2026 was dat cijfer gestegen tot bijna 100, volgens ornitholoog David Anchundia van de Darwin Foundation. Hij zei tegen Mongabay dat het totaal nog laag is, maar veel beter dan tien jaar eerder.
 
-## Een klein toevluchtsoord in hersteld Scalesia-bos
+## Twee tellingen, één seizoen
 
-De populatie op Santa Cruz overleeft in slechts ongeveer **19 hectare (47 acres)** actief beheerd, hersteld inheems hooglandbos van *Scalesia pedunculata*. Veldmedewerkers van de CDF en parkwachters van de GNPD onderhouden dat bos het hele jaar door en verwijderen invasieve planten handmatig en mechanisch — vooral snel teruggroeiende braamstruiken — zodat de vogels een open ondergroei hebben om op motten, vliegen, rupsen en spinnen te jagen.
+De bronnen geven niet hetzelfde aantal uitgevlogen jongen. In juni 2026 meldde de Darwin Foundation 56 jonge vogels die al uit het nest waren, meer dan de 39 die in heel 2025 werden geteld, terwijl sommige nesten nog actief waren. Mongabay meldde later 57 uitgevlogen jongen voor het seizoen. Beide cijfers zijn het beste broedresultaat tot nu toe voor deze populatie op Santa Cruz. Het lokale broedseizoen loopt traditioneel van december tot mei.
 
-De Charles Darwin Foundation meldde in juni 2026 dat de little vermilion flycatcher, lokaal bekend als pájaro brujo, ooit een gewone verschijning was in de agrarische hooglanden van het eiland. Tegenwoordig is het verspreidingsgebied op Santa Cruz veel kleiner en versnipperder dan vroeger. De vogels jagen door open ruimtes onder het kronendak. Als invasieve planten de bosbodem bedekken, wordt jagen moeilijk en hebben de vogels moeite om zichzelf en hun nestjongen te voeden.
+Op Santa Cruz bezetten de vogels nu ongeveer 19 hectare hersteld hooglandbos, gedomineerd door *Scalesia pedunculata*. Parkwachters en medewerkers van de stichting kappen het hele jaar invasieve planten, vooral braam, die snel terug groeit. De tirannen jagen op motten, vliegen, rupsen en spinnen in de open ruimte onder het bladerdak. Als die ondergroei vol woekerplanten zit, hebben volwassen vogels moeite om zichzelf en hun jongen te voeden.
 
-Anchundia zei: „De little vermilion flycatcher heeft een open bosondergroei nodig om doeltreffend te jagen. Als invasieve planten de overhand krijgen, hebben de vogels moeite om te foerageren, eieren uit te broeden en nestjongen groot te brengen. Het onderhoud van deze gebieden vraagt constant veldwerk.”
+Anchundia zei dat de vogels die open bosbodem nodig hebben om te jagen, en dat die vrijhouden voortdurend veldwerk is.
 
-## Van nestinjecties naar zelfberoking
+## Een parasiet, en een nesttruc
 
-Een tweede grote bedreiging is de invasieve vampiervlieg (*Philornis downsi*), waarvan de larven zich voeden met het bloed en de zachte weefsels van nestjongen. Jarenlang behandelden beschermingsteams afzonderlijke nesten met de hand of met lange stokken, een arbeidsintensief proces waarvoor ladders nodig waren om dicht genoeg bij het nest te komen en vogelveilig insecticide aan te brengen.
+Een tweede dreiging is de ingevoerde vogelvampiervlieg, *Philornis downsi*. De larven voeden zich met nestjongen. Jarenlang behandelden teams nesten met de hand of met lange stokken, en klommen zij op ladders om erbij te komen. Onderzoekers stapten later over op zelfberoking: zij zetten dispensers neer met nestvezels behandeld met een vogelveilig insecticide, en vrouwtjes verzamelen het materiaal en bouwen het in het nest.
 
-CDF-onderzoekers stapten later over op een techniek van „zelfberoking”. Zij plaatsen kleine dispensers met vogelveilig, met insecticide behandeld nestmateriaal bij broedterritoria, en vrouwelijke tirannen verzamelen de vezels en weven ze in hun nest. Hoofdonderzoeker Birgit Fessl zei dat het jaren duurde om te begrijpen hoe de vogels het behandelde materiaal het liefst ontvingen, en dat het plaatsen van dispensers in het hele broedgebied goed werkte. Zij voegde toe dat bijna elk nest dat na het uitvliegen werd gecontroleerd behandeld materiaal bevatte en geen tekenen van *Philornis*-besmetting vertoonde.
+Birgit Fessl, hoofdonderzoeker bij de Darwin Foundation, zei dat het jaren duurde om te leren hoe deze vogels de behandelde vezels het liefst aannamen. Zij zei dat dispensers verspreid over het broedgebied goed werkten, en dat bijna elk nest dat na het uitvliegen werd gecontroleerd behandeld materiaal bevatte en geen teken van de parasiet toonde.
 
-## Nog kwetsbaar, met een breder herstel in het verschiet
+Fessl noemde het seizoen van 2026 bemoedigend omdat het volgde op jaren veldwerk en vallen en opstaan. Zij zei dat de populatie op Santa Cruz nog kwetsbaar is, maar dat gerichte actie het broedsucces kan verhogen.
 
-Fessl zei dat het seizoen 2026 bijzonder bemoedigend was omdat het jaren van volhardend veldwerk, experimenten en adaptief beheer weerspiegelde. „De populatie op Santa Cruz blijft kwetsbaar, maar we zien nu duidelijk bewijs dat gerichte beschermingsmaatregelen het broedsucces kunnen verbeteren en de populatie kunnen helpen herstellen,” zei zij.
+Lorena Sánchez, die het nationale park leidt, zei dat het resultaat van 2026 rustte op veldteams, wetenschappelijke partners, habitatherstel en monitoring.
 
-Mongabay meldde Anchundia’s beoordeling in december in vergelijkbare bewoordingen: het eiland telt nu bijna 100 vogels, een laag aantal, maar een duidelijke verbetering ten opzichte van de ongeveer 30 die in 2016 werden geschat. De volgende uitdaging is de vogels te helpen andere delen van Santa Cruz opnieuw te bezetten en verloren populaties elders in de archipel te herstellen.
+De volgende taak, zeggen onderzoekers, is de vogels helpen terug te keren naar andere delen van Santa Cruz en later naar verloren populaties elders op de eilanden.
 
-Lorena Sánchez, directeur van het Galápagos National Park, zei dat de inzet van beschermingsteams en de samenwerking met wetenschappelijke partners fundamenteel waren voor de resultaten van 2026, en dat achter elk vastgelegd uitgevlogen jong voortdurende ecologische restauratie, veldmonitoring en toegepast onderzoek schuilgaan.
+## Wereldwijd gevoelig, klein op Santa Cruz
 
-## Beschermingsstatus van de Darwins tiran
+Wereldwijd staat *Pyrocephalus nanus* als Gevoelig op de IUCN Rode Lijst, onder de criteria A2bce+4bce en B1ab(i,ii,iii,iv,v). De beoordeling is gedateerd 3 juni 2025 en werd dat jaar gepubliceerd. Zij schat 36.000–72.000 volwassen vogels, met een beste schatting van 52.000, en een afnemende trend. De soort is nog vrij wijdverspreid op Isabela, en ook op Pinzón en Pinta. De groep op Santa Cruz is een klein, beheerd restant. Het broedresultaat van 2026 is een veldtelling, geen nieuwe Rode Lijst-beoordeling.
 
-Wereldwijd staat *Pyrocephalus nanus* als Gevoelig (A2bce+4bce; B1ab(i,ii,iii,iv,v)) op de IUCN Rode Lijst, beoordeeld op 3 juni 2025 en gepubliceerd in 2025. De beoordeling schat 36.000–72.000 volwassen dieren (beste schatting 52.000) en een overall afnemende trend. Hoewel de soort nog relatief algemeen is op eilanden zoals Isabela, Pinzón en Pinta, blijft de deelpopulatie op Santa Cruz klein en afhankelijk van voortdurend herstel van Scalesia-bos en parasietenbestrijding.
+Voor natuurlijke historie, verspreiding en de huidige Rode Lijst-gegevens, zie de [encyclopediepagina van de Darwins tiran](/nl/animals/brujo-flycatcher/).

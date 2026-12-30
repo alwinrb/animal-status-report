@@ -31,30 +31,32 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_male_Rio_Negro_2.JPG
 ---
 
-Op 10 december 2026 creëerde de regering van de Braziliaanse deelstaat Mato Grosso, gesteund door Panthera en een wereldwijde coalitie van filantropische financiers, officieel het Onça-Pintada (Jaguar) Wildlife Refuge in de noordelijke Pantanal-wetlands van Brazilië. De aanwijzing gebeurde in Cuiabá bij decreet van de gouverneur van de deelstaat en de minister van milieu.
+De Braziliaanse deelstaat Mato Grosso creëerde op 10 december 2026 een wildreservaat voor jaguars en sloot daarmee een gat tussen twee bestaande parken in de noordelijke Pantanal. De aanwijzing telt omdat dit wetland een van de dichtste jaguarpopulaties ter wereld herbergt, terwijl het meeste land privébezit is en slechts een klein deel formeel beschermd is.
 
-Het reservaat beschermt 45.000 hectare (111.000 acre) rond het Cuiabá-riviercomplex. Het verbindt het Braziliaanse Pantanal Matogrossense National Park en Encontro das Águas State Park, en sluit een gat tussen die twee beschermde gebieden.
+Het nieuwe reservaat, Onça-Pintada genoemd, beslaat 45.000 hectare (111.000 acres) rond de Cuiabá-rivier. Het ligt tussen twee bestaande beschermde blokken — het nationale park Pantanal Matogrossense en het staatspark Encontro das Águas — zodat dieren ertussen kunnen bewegen zonder een onbeschermd gat over te steken. De gouverneur van de deelstaat en de minister van milieu tekenden het decreet in Cuiabá. Panthera en een groep internationale donoren steunden het plan.
 
-## Een ontbrekende schakel in een Braziliaans beschermingsmozaïek
+## Een Braziliaans blok van 600.000 hectare
 
-Het nieuwe reservaat voegt de ontbrekende schakel toe aan een onderling verbonden Braziliaans beschermingsmozaïek van 600.000 hectare (1,48 miljoen acre). Dat mozaïek verbindt ook Guirá State Park, Taiamã Ecological Station, drie particuliere reservaten en de inheemse territoria Bahía dos Guató en Perigara. Panthera schat dat de nieuw verbonden regio alleen al aan de Braziliaanse kant ongeveer 1.000 jaguars herbergt.
+Met het reservaat beschrijft Panthera een aaneengesloten Braziliaans beschermingsblok van 600.000 hectare. Dat blok omvat ook het staatspark Guirá, het ecologisch station Taiamã, drie privéreservaten en de inheemse territoria Bahía dos Guató en Perigara. Panthera schat ongeveer 1.000 jaguars aan de Braziliaanse kant van dit nieuw verbonden landschap.
 
-De Pantanal is het grootste tropische wetland ter wereld en herbergt een van de hoogste jaguar-dichtheden. Panthera merkt op dat ongeveer 90% van de Pantanal particulier bezit is, vooral voor veeteelt, en dat slechts ongeveer 5% formeel beschermd is. De categorie Wildlife Refuge binnen Brazilië’s National System of Nature Conservation Units staat beheerde economische activiteiten en traditionele bestaanswijzen toe naast biodiversiteitsbescherming, inclusief wetenschappelijk onderzoek, ecotoerisme en milieueducatie.
+De Pantanal is het grootste tropische wetland op aarde. Panthera zegt dat ongeveer 90 procent privébezit is, vooral als veeboerderijen, en slechts ongeveer 5 procent formeel beschermd. Rainforest Trust geeft vergelijkbare cijfers: meer dan 90 procent privéland en minder dan 5 procent onder formele bescherming. Een wildreservaat onder het Braziliaanse systeem van beschermde gebieden kan nog steeds onderzoek, toerisme met lage impact, milieueducatie en traditionele bestaansmiddelen toelaten, inclusief begrazing in open veld in plaats van boskap.
 
-## Een grensoverschrijdende corridor met Bolivia
+Het reservaat werd samengesteld uit twee boerderijen die voor het project werden gekocht, São José Velho en Porto Jofre, plus een deel van Panthera’s bezit Jofre Velho van 10.000 hectare, een onderzoeksbasis die sinds 2014 wordt gebruikt voor werk aan conflict tussen katten en vee.
 
-Verbonden met Bolivia’s 2,9 miljoen hectare grote San Matías Integrated Management Natural Area, en doorlopend naar Otuquis National Park, helpt het reservaat een grensoverschrijdende Zuid-Amerikaanse corridor van 3,5 miljoen hectare veilig te stellen. Panthera beschrijft die corridor als groter dan België.
+## Hoe groot is de grensoverschrijdende corridor?
 
-The Pew Charitable Trusts merkt op dat, zodra het bredere netwerk tussen Brazilië en Bolivia volledig is uitgevoerd, de corridor 4,45 miljoen hectare (11 miljoen acre) kan beslaan en zo een van de grootste aaneengesloten gebieden van beschermd jaguarhabitat ter wereld biedt.
+Bronnen gebruiken niet één cijfer voor het bredere landschap tussen Brazilië en Bolivia. Panthera zegt dat het Braziliaanse blok plus het Boliviaanse reservaat San Matías van 2,9 miljoen hectare een corridor van 3,5 miljoen hectare vormt, groter dan België. Rainforest Trust beschrijft een verbonden landschap van 8,6 miljoen acres over de twee landen, wat dicht bij Panthera’s 3,5 miljoen hectare ligt. The Pew Charitable Trusts zegt dat de corridor 4,45 miljoen hectare (11 miljoen acres) kan bereiken zodra het bredere netwerk volledig staat, inclusief het Boliviaanse nationale park Otuquis.
 
-## Financiering tot 2030 en een langeretermijnfonds
+Pew merkt ook op dat het verbonden houden van rivieren, grasland en bos jaguars door hun verspreidingsgebied laat bewegen en andere wetlandfauna helpt, waaronder reuzenotters, hyacinthara’s, moerasherten en pampaherten.
 
-Oprichting en beheer tot 2030 worden gedragen door een gezamenlijke filantropische investering van 15 miljoen dollar. Genoemde steunverleners zijn onder meer The Pew Charitable Trusts, Rainforest Trust, Wyss Foundation, Oak Foundation, Hans Wilsdorf Foundation, Cartier Philanthropy, Ayers Wild Cat Conservation Trust en anderen. Panthera en het Brazilian Biodiversity Fund (FUNBIO) richten een langetermijnfonds op dat bedoeld is om het beheer van het reservaat te financieren nadat het eerste uitputtingsfonds is opgebruikt.
+## Geld tot 2030, daarna een langer fonds
 
-## Voordelen die verder reiken dan jaguars
+Een gezamenlijk filantropisch pakket van 15 miljoen dollar moet het reservaat oprichten en tot 2030 laten draaien. Genoemde steuners zijn onder meer Pew, Rainforest Trust, de Wyss Foundation, Oak Foundation, Hans Wilsdorf Foundation, Cartier Philanthropy, Ayers Wild Cat Conservation Trust en anderen. Panthera en FUNBIO, een Braziliaans financieringsorgaan voor natuurbehoud, plannen een langeretermijnfonds zodat beheer kan doorgaan nadat het eerste fonds is uitgegeven.
 
-Bescherming van wetlandverbindingen komt ook ten goede aan andere Pantanal-soorten die hetzelfde gebied delen, waaronder reuzenotters (*Pteronura brasiliensis*), hyacinthara’s (*Anodorhynchus hyacinthinus*), moerasherten en pampaherten. The Pew Charitable Trusts merkt op dat het verbonden houden van rivieren, natuurlijke graslanden en bossen jaguars vrij laat bewegen en tegelijk deze andere soorten ondersteunt die het ecosysteem delen.
+Gouverneur Otaviano Pivetta zei dat landeigenaren gecompenseerd moesten worden voordat de eenheid werd ingesteld. Milieuminister Mauren Lazzaretti zei dat een apart beheerfonds brandweerbrigades en andere lopende kosten zou steunen.
 
-## Beschermingsstatus van de jaguar
+## De jaguar blijft gevoelig
 
-De jaguar (*Panthera onca*) staat als Gevoelig (A2cd) op de IUCN Rode Lijst, beoordeeld op 5 augustus 2016 en gepubliceerd in 2017. De populatietrend is afnemend. De soort wordt bedreigd door ontbossing, natuurbranden, habitatversnippering en illegale jacht. Gevoelig betekent dat de jaguar dicht bij een kwalificatie als Kwetsbaar zit. Het veiligstellen van verbonden Pantanal-habitat is een van de maatregelen die kunnen helpen resterende bolwerken intact te houden.
+De jaguar (*Panthera onca*) blijft Gevoelig (A2cd) op de IUCN Rode Lijst. De beoordeling is gedateerd 5 augustus 2016 en werd in 2017 gepubliceerd, met een afnemende trend. Zij vermoedde een afname van 20–25 procent over drie generaties en waarschuwde dat de soort binnenkort als Kwetsbaar kan kwalificeren. Bosverlies, brand, versnippering en illegale jacht drijven die druk nog steeds. Het nieuwe reservaat is een habitatmaatregel. Het wijzigt de Rode Lijst-status niet.
+
+Voor natuurlijke historie, verspreiding en de huidige Rode Lijst-gegevens, zie de [encyclopediepagina van de jaguar](/nl/animals/jaguar/).

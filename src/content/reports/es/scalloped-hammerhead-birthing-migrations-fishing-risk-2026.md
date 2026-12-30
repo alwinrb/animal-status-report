@@ -34,44 +34,40 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Scalloped_hammerhead_cocos.jpg
 ---
 
-El 10 de diciembre de 2026, *Conservation Letters* publicó un estudio de seguimiento por satélite que muestra que las hembras presuntamente preñadas de cornuda común (*Sphyrna lewini*) realizan migraciones de parto predecibles desde islas oceánicas del Pacífico Oriental Tropical hacia viveros continentales, y que muchos de esos viajes terminan en una pesca probable.
+Casi uno de cada tres tiburones martillo o cornudas comunes marcados por satélite, y que se creían preñados, dejó de transmitir cerca de barcos pesqueros o puertos al salir de reservas insulares para parir. El hallazgo, publicado el 10 de diciembre de 2026, importa porque esta especie ya está En peligro crítico, y las hembras que llevan la siguiente generación abandonan los pocos lugares oceánicos donde aún se reúnen en número.
 
-El artículo, *Satellite Tracking Reveals Predictable Transboundary Birthing Migrations and Fishing Risk for Critically Endangered Scalloped Hammerhead Sharks*, fue escrito por Pelayo Salinas-de-León, Jeremy Vaudo, Ilena Zanella, Andrés López-Garo, Jorge Fontes, Enric Sala, Jenifer Suarez-Moncada y Mahmood Shivji. Las instituciones principales fueron el Save Our Seas Foundation Shark Research Centre (SOSF-SRC), el Guy Harvey Research Institute de la Nova Southeastern University en Florida, EE. UU., la Charles Darwin Foundation para las islas Galápagos y la Dirección del Parque Nacional Galápagos en Ecuador, con colaboradores de la Asociación Conservacionista Misión Tiburón, la Universidad de las Azores y National Geographic Pristine Seas.
+El trabajo de seguimiento apareció en *Conservation Letters*. De 2020 a 2025, los equipos marcaron 60 de esas hembras en la Reserva Marina de Galápagos, en Ecuador, y en el Parque Nacional Isla del Coco, en Costa Rica. Ambos sitios están en el Pacífico Oriental Tropical, un tramo de océano tratado durante mucho tiempo como último bastión de la especie. Hasta este estudio, el camino desde esos grupos de islas hasta las zonas de parto continentales estaba mal cartografiado.
 
-## Sesenta tiburones marcados en Galápagos y la isla del Coco
+## Panamá como principal costa de parto
 
-Entre 2020 y 2025, los investigadores colocaron dispositivos electrónicos de seguimiento por satélite en **60** hembras presuntamente preñadas de cornuda común en sitios de agregación oceánicos de la **Reserva Marina de Galápagos (Ecuador)** y del **Parque Nacional Isla del Coco (Costa Rica)**.
+Veintisiete de los tiburones marcados nadaron directamente hacia las costas de Centro y Sudamérica. Cubrieron unos 54 kilómetros al día. Sus rutas cruzaron aguas nacionales de seis países, desde México y Guatemala hacia el sur por Panamá, Colombia, Costa Rica y Ecuador, y también alta mar.
 
-**27** de los 60 tiburones realizaron migraciones de parto directas hacia el continente. Viajaron a un promedio de **54 km por día** a través de las zonas económicas exclusivas de **seis naciones** —Ecuador, Costa Rica, Colombia, Panamá, Guatemala y México— así como por aguas internacionales.
+Entre las hembras que completaron un viaje al continente, el 81 por ciento llegó a viveros de la costa pacífica de Panamá, a unos 1.500 kilómetros de Galápagos. Esas llegadas coincidieron con un aumento estacional conocido de cornudas recién nacidas en esa misma orilla, lo que apoya la idea de que las adultas viajaban allí para parir.
 
-El **81%** de las hembras migratorias llegó a viveros costeros a lo largo de la costa del Pacífico de **Panamá**, a unos **1.500 km** de la Reserva Marina de Galápagos. Su llegada coincide con un pico estacional conocido de neonatos (crías) de cornuda común a lo largo de la costa de Panamá.
+Otros dieciocho tiburones empezaron un rumbo continental y las marcas callaron antes de llegar a la costa. El resto se quedó cerca de las islas.
 
-Otros **18** tiburones empezaron a desplazarse hacia el continente, pero sus rastros terminaron antes de llegar a la costa. Los tiburones restantes permanecieron cerca de las islas.
+Los viajes hacia la orilla se concentraron de enero a junio. La mayoría siguió la dorsal submarina de Cocos hacia Panamá. Mahmood Shivji, coautor en la Nova Southeastern University y en el centro de investigación de tiburones de la Save Our Seas Foundation, dijo que el calendario y el destino repetidos dan a los gestores un objetivo claro de conservación.
 
-## Una ventana de enero a junio, sobre todo por la dorsal de Cocos
+De media, un tiburón marcado pasó el 47,4 por ciento de una migración dentro de un área marina protegida. Más de la mitad de cada viaje transcurrió, por tanto, en aguas sin esa protección.
 
-Las migraciones ocurrieron de forma predecible entre **enero y junio**, y la mayoría de los individuos siguió la **dorsal de Cocos** hacia Panamá.
+## Marcas mudas, también dentro de reservas de no extracción
 
-El profesor Mahmood Shivji, director del Save Our Seas Foundation Shark Research Center y del Guy Harvey Research Institute en NSU Florida y coautor del estudio, dijo: «Dos hallazgos notables fueron el momento predecible de las migraciones de parto de las cornudas preñadas, y cómo la mayoría de ellas se dirigió a la costa de Panamá. Esta consistencia en el momento y el destino de la migración de parto ofrece un objetivo claro para aplicar medidas de conservación que protejan a esta especie icónica y altamente amenazada».
+Diecinueve de las 60 marcas se detuvieron sin aviso a menos de 65 km de un barco o un puerto. Los investigadores clasificaron esos casos como pesca probable. Una marca muda no prueba una captura, pero las últimas posiciones quedaron cerca de actividad pesquera.
 
-En promedio, los tiburones seguidos pasaron menos de la mitad (**47,4%**) de sus migraciones dentro de áreas marinas protegidas.
+Siete de esos presuntos incidentes cayeron dentro de la reserva de Galápagos o del parque de la isla del Coco, ambos cerrados a la pesca de tiburones. Ese patrón apunta a pesca ilegal, no declarada y no reglamentada en aguas que deberían estar plenamente protegidas.
 
-## Pesca probable, incluso dentro de reservas de no extracción
+Pelayo Salinas-de-León, autor principal, dijo que las hembras preñadas sufren una pesca intensa, incluida la pesca ilegal en zonas que deberían estar totalmente cerradas, y que la protección tiene que coordinarse en toda la región.
 
-**19** de las 60 señales de seguimiento —casi un tercio— se detuvieron de forma inesperada a menos de **65 km** de un buque pesquero o un puerto. Los investigadores clasificaron estos casos como «probablemente pescados».
+El proyecto reunió a investigadores de tiburones de la Save Our Seas Foundation, la Nova Southeastern University, la Charles Darwin Foundation y las autoridades del parque de Galápagos, con socios en Costa Rica, las Azores y el programa Pristine Seas de National Geographic.
 
-**7** de esos presuntos incidentes de pesca ocurrieron dentro de áreas marinas protegidas de «no extracción» —la Reserva Marina de Galápagos y el Parque Nacional Isla del Coco—, lo que indica pesca ilegal, no declarada y no reglamentada (INDNR) incluso dentro de zonas estrictamente protegidas.
+## Un tiburón que nadó en sentido contrario
 
-El doctor Pelayo Salinas-de-León, autor principal e investigador de la Charles Darwin Foundation y del SOSF-SRC, dijo: «A pesar de un declive poblacional mundial estimado del 80%, se sabe muy poco sobre el comportamiento reproductivo de esta hermosa especie icónica. Nuestro estudio reveló por desgracia que las cornudas comunes están siendo diezmadas por altos niveles de prácticas pesqueras insostenibles —incluida la pesca ilegal en áreas que deberían estar completamente protegidas— mientras las hembras migran a través de múltiples jurisdicciones nacionales y aguas internacionales para dar a luz a sus crías. Necesitamos con urgencia una estrategia para proteger de forma eficaz a la cornuda común, y esa estrategia debe coordinarse y hacerse cumplir en toda la región».
+Un artículo aparte en *Frontiers in Marine Science*, fechado el 4 de diciembre de 2026, siguió a una sola hembra grávida a término marcada en Punta Chame, en Panamá. Parió durante la captura. En los 75 días siguientes la marca registró 3.131 kilómetros. Tras la suelta nadó 1.675 kilómetros hacia el suroeste, se mantuvo dentro del Corredor Marino del Pacífico Oriental Tropical y llegó a la reserva de Galápagos, donde permaneció unas dos semanas cerca de Wolf y Darwin, y también alrededor de Roca Redonda e Isabela. Un solo animal no representa a toda la población, pero el rastro muestra que el vivero costero panameño y la reserva insular están unidos en ambos sentidos.
 
-## Un rastro complementario de Panamá a Galápagos
+## El estado sigue siendo En peligro crítico
 
-Un estudio complementario publicado el 4 de diciembre de 2026 en *Frontiers in Marine Science* añade la dirección de retorno de esa conectividad. Rodríguez-Arriatti et al., en *Migration of a near-term gravid scalloped hammerhead shark (Sphyrna lewini) from a coastal nursery in Panama to the Galapagos Marine Reserve*, siguieron a una hembra grávida a término marcada en Punta Chame, Panamá. Recorrió **3.131 km** en **75 días**, incluido un viaje hacia el suroeste de **1.675 km** a través del Corredor Marino del Pacífico Oriental Tropical hasta la Reserva Marina de Galápagos. El rastro confirma además la conectividad bidireccional entre los viveros costeros panameños y las reservas insulares oceánicas.
+La cornuda común (*Sphyrna lewini*) sigue En peligro crítico (A2bd) en la Lista Roja de la UICN. Esa evaluación está fechada el 8 de noviembre de 2018 y se publicó en 2019, con tendencia en disminución. El análisis mundial ponderado estimó declives medianos del 76,9–97,3 por ciento en tres generaciones de unos 72 años. La Save Our Seas Foundation sitúa la caída mundial en más del 80 por ciento en las últimas siete décadas. La pesca de aletas y carne, la captura accidental y la reproducción lenta siguen impulsando el declive.
 
-## Estado de conservación de la cornuda común
-
-La cornuda común figura como **En peligro crítico (A2bd)** en la Lista Roja de la UICN, evaluada el 8 de noviembre de 2018 y publicada en 2019, con una tendencia poblacional **en disminución**. Se estima que la población mundial ha disminuido más del 80% en las últimas siete décadas. El análisis mundial ponderado de la UICN estimó reducciones medianas del 76,9–97,3% en tres generaciones de unos 72 años, impulsadas por pesquerías dirigidas al comercio de aletas de alto valor y a la carne, así como por la captura incidental, y agravadas por la reproducción lenta.
-
-Los estudios de diciembre de 2026 no cambian esa clasificación de la Lista Roja. Muestran que las hembras preñadas abandonan las reservas insulares por una ruta estacional predecible, pasan gran parte de esa ruta fuera de las áreas marinas protegidas y enfrentan un riesgo pesquero que puede extenderse incluso a zonas de no extracción. La protección de la especie depende, por tanto, de medidas coordinadas en las zonas económicas exclusivas y las aguas internacionales que los tiburones cruzan para dar a luz.
+Los resultados de seguimiento de diciembre son hallazgos de campo. No revisan la Lista Roja. Sí muestran que las hembras preñadas salen de reservas insulares por una ruta estacional, pasan gran parte de esa ruta fuera de aguas protegidas y pueden enfrentar pesca incluso dentro de zonas de no extracción.
 
 Para la historia natural, el área de distribución y los detalles actuales de la Lista Roja, véase la [página de enciclopedia de la cornuda común](/es/animals/scalloped-hammerhead/).

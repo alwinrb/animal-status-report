@@ -28,32 +28,32 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Darwin%27s_Flycatcher_(Pyrocephalus_nanus)_(19204559603).jpg
 ---
 
-Sur l’île Santa Cruz, dans l’archipel des Galápagos en Équateur, le moucherolle des Galápagos endémique, ou moucherolle vermillon des Galápagos (*Pyrocephalus nanus*), a connu en 2026 la meilleure saison de reproduction jamais documentée. En juin, les chercheurs avaient documenté **56 jeunes à l’envol**, dépassant déjà les **39** recensés sur toute l’année 2025. Mongabay a indiqué en décembre 2026 que la saison avait atteint **57 jeunes**.
+Le moucherolle des Galápagos à Santa Cruz a connu en 2026 sa saison de reproduction la plus forte jamais enregistrée, après dix ans de travail forestier sur une île de l’archipel. Ce rebond compte parce que ce petit oiseau écarlate avait presque disparu de Santa Cruz, même s’il reste assez commun sur certaines autres îles.
 
-Ce rétablissement suit une décennie de travail de la Fondation Charles Darwin (CDF) et de la Direction du parc national des Galápagos (GNPD). Entre 2016 et 2026, la population de l’île Santa Cruz est passée d’environ **30 individus** à **près de 100**, selon l’ornithologue de la CDF David Anchundia.
+Des scientifiques de la Fondation Darwin, avec le personnel du parc des Galápagos, mènent le rétablissement. En 2016, les équipes de terrain estimaient à environ 30 le nombre d’oiseaux sur toute l’île. En 2026, ce chiffre était monté à près de 100, selon l’ornithologue de la Fondation Darwin, David Anchundia. Il a dit à Mongabay que le total reste bas, mais bien meilleur qu’il y a dix ans.
 
-## Un refuge minuscule dans une forêt de Scalesia restaurée
+## Deux décomptes, une saison
 
-La population de Santa Cruz survit dans seulement environ **19 hectares (47 acres)** de forêt native d’altitude à *Scalesia pedunculata*, restaurée et gérée activement. Les assistants de terrain de la CDF et les gardes de la GNPD entretiennent cette forêt toute l’année, en éliminant manuellement et mécaniquement les plantes invasives — surtout les ronces à repousse rapide — afin que les oiseaux disposent d’un sous-bois ouvert pour chasser papillons de nuit, mouches, chenilles et araignées.
+Les sources ne donnent pas le même total de jeunes à l’envol. En juin 2026, la Fondation Darwin a fait état de 56 jeunes déjà hors du nid, plus que les 39 comptés sur toute l’année 2025, alors que certains nids étaient encore actifs. Mongabay a ensuite fait état de 57 jeunes pour la saison. L’un ou l’autre chiffre est le meilleur résultat de reproduction enregistré jusqu’ici pour cette population de Santa Cruz. La saison locale de reproduction va traditionnellement de décembre à mai.
 
-La Fondation Charles Darwin a indiqué en juin 2026 que le moucherolle vermillon, connu localement sous le nom de pájaro brujo, était autrefois une présence commune dans les hautes terres agricoles de l’île. Aujourd’hui, son aire à Santa Cruz est beaucoup plus petite et fragmentée qu’autrefois. Les oiseaux se nourrissent en fondant dans les espaces ouverts sous la canopée. Lorsque les plantes invasives recouvrent le sol forestier, la chasse devient difficile et les oiseaux peinent à se nourrir et à nourrir leurs oisillons.
+À Santa Cruz, les oiseaux occupent désormais environ 19 hectares de forêt d’altitude restaurée, dominée par *Scalesia pedunculata*. Les gardes du parc et le personnel de la fondation coupent les plantes invasives toute l’année, surtout la ronce, qui repousse vite. Les moucherolles chassent papillons de nuit, mouches, chenilles et araignées dans l’espace ouvert sous la canopée. Quand ce sous-bois se remplit de mauvaises herbes, les adultes peinent à se nourrir et à nourrir leurs poussins.
 
-Anchundia a déclaré : « Le moucherolle vermillon a besoin d’un sous-bois forestier ouvert pour chasser efficacement. Si les plantes invasives prennent le dessus, les oiseaux peinent à se nourrir, à couver les œufs et à élever les oisillons. Entretenir ces zones exige un travail de terrain constant. »
+Anchundia a dit que les oiseaux ont besoin de ce sol forestier ouvert pour chasser, et que le garder dégagé est un travail de terrain constant.
 
-## Des injections dans les nids à l’autofumigation
+## Un parasite, et une ruse de nid
 
-Une seconde menace majeure est la mouche vampire aviaire invasive (*Philornis downsi*), dont les larves se nourrissent du sang et des tissus mous des oisillons. Pendant des années, les équipes de conservation ont traité les nids un à un, à la main ou avec de longues perches, un processus très laborieux qui exigeait des échelles pour s’approcher assez près et appliquer un insecticide sans danger pour les oiseaux.
+Une seconde menace est la mouche vampire aviaire introduite, *Philornis downsi*. Ses larves se nourrissent des oisillons. Pendant des années, les équipes ont traité les nids à la main ou avec de longues perches, en grimpant sur des échelles pour les atteindre. Les chercheurs sont ensuite passés à l’autofumigation : ils disposent des distributeurs de fibres de nid traitées avec un insecticide sans danger pour les oiseaux, et les femelles collectent le matériau et l’intègrent au nid.
 
-Les chercheurs de la CDF sont ensuite passés à une technique d’« autofumigation ». Ils placent de petits distributeurs de matériau de nidification traité avec un insecticide sans danger pour les oiseaux près des territoires de reproduction, et les femelles collectent les fibres et les tissent dans leurs nids. La chercheuse principale Birgit Fessl a indiqué qu’il avait fallu des années pour comprendre comment les oiseaux préféraient recevoir le matériau traité, et que placer des distributeurs dans toute la zone de reproduction avait bien fonctionné. Elle a ajouté que presque tous les nids contrôlés après l’envol contenaient du matériau traité et ne montraient aucun signe d’infestation par *Philornis*.
+Birgit Fessl, chercheuse principale à la Fondation Darwin, a dit qu’il a fallu des années pour apprendre comment ces oiseaux préféraient prendre la fibre traitée. Elle a dit que des distributeurs placés dans toute la zone de reproduction ont bien fonctionné, et que presque chaque nid contrôlé après l’envol contenait du matériau traité et ne montrait aucun signe du parasite.
 
-## Encore vulnérable, avec un rétablissement plus large à venir
+Fessl a qualifié la saison 2026 d’encourageante parce qu’elle suivait des années de travail de terrain et d’essais. Elle a dit que la population de Santa Cruz reste vulnérable, mais qu’une action ciblée peut relever le succès de reproduction.
 
-Fessl a déclaré que la saison 2026 était particulièrement encourageante parce qu’elle reflétait des années de travail de terrain persévérant, d’expérimentation et de gestion adaptative. « La population de Santa Cruz reste vulnérable, mais nous voyons maintenant des preuves claires que des actions de conservation ciblées peuvent améliorer le succès de reproduction et aider la population à se rétablir », a-t-elle dit.
+Lorena Sánchez, qui dirige le parc national, a dit que le résultat de 2026 reposait sur les équipes de terrain, les partenaires scientifiques, la restauration de l’habitat et le suivi.
 
-Mongabay a rapporté en décembre l’évaluation d’Anchundia en des termes similaires : l’île compte désormais près de 100 oiseaux, un nombre faible, mais une nette amélioration par rapport aux quelque 30 estimés en 2016. Le prochain défi consiste à aider les oiseaux à réoccuper d’autres parties de Santa Cruz et à restaurer les populations perdues ailleurs dans l’archipel.
+La tâche suivante, disent les chercheurs, est d’aider les oiseaux à regagner d’autres parties de Santa Cruz et, plus tard, des populations perdues ailleurs dans les îles.
 
-Lorena Sánchez, directrice du parc national des Galápagos, a déclaré que l’engagement des équipes de conservation et la collaboration avec les partenaires scientifiques avaient été fondamentaux pour les résultats de 2026, et que derrière chaque jeune à l’envol recensé se trouvent une restauration écologique continue, un suivi de terrain et une recherche appliquée.
+## Quasi menacé dans le monde, minuscule à Santa Cruz
 
-## Statut de conservation du moucherolle des Galápagos
+À l’échelle mondiale, *Pyrocephalus nanus* est Quasi menacé sur la Liste rouge de l’UICN, selon les critères A2bce+4bce et B1ab(i,ii,iii,iv,v). L’évaluation est datée du 3 juin 2025 et a été publiée cette année-là. Elle estime 36 000–72 000 oiseaux matures, avec une meilleure estimation de 52 000, et une tendance en diminution. L’espèce reste assez répandue à Isabela, et aussi à Pinzón et Pinta. Le groupe de Santa Cruz est un reste petit et géré. Le résultat de reproduction de 2026 est un décompte de terrain, pas une nouvelle évaluation de la Liste rouge.
 
-À l’échelle mondiale, *Pyrocephalus nanus* est classé Quasi menacé (A2bce+4bce ; B1ab(i,ii,iii,iv,v)) sur la Liste rouge de l’UICN, évalué le 3 juin 2025 et publié en 2025. L’évaluation estime 36 000–72 000 individus matures (meilleure estimation 52 000) et une tendance globale en diminution. Bien que l’espèce reste relativement commune sur des îles telles qu’Isabela, Pinzón et Pinta, sa sous-population de Santa Cruz demeure minuscule et dépend de la restauration continue de la forêt de Scalesia et de la lutte contre les parasites.
+Pour l’histoire naturelle, l’aire de répartition et les détails actuels de la Liste rouge, voir la [page encyclopédie du moucherolle des Galápagos](/fr/animals/brujo-flycatcher/).
