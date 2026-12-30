@@ -27,29 +27,38 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Sumiyoshimachi_(Uto,_Kumamoto)_VLux5_hdsr_pm09.jpg
 ---
 
-El 14 de diciembre de 2026, en Incheon, República de Corea, el Grupo de Trabajo de la Espátula de Cara Negra de la East Asian–Australasian Flyway Partnership (EAAFP), en colaboración con NEASPEC, la Hong Kong Bird Watching Society (HKBWS) y WWF-Hong Kong, lanzó oficialmente el **International Single Species Action Plan for the Conservation of the Black-faced Spoonbill (*Platalea minor*) 2026–2036**. Es la tercera edición del plan y actualiza la estrategia de 2010.
+Un nuevo plan de diez años para la espátula de cara negra se lanzó en Incheon el 14 de diciembre de 2026. El ave ha vuelto desde el borde de la extinción, pero quienes la cuentan cada invierno dicen que la recuperación aún necesita un cuidado coordinado de los humedales que usa.
 
-El lanzamiento sigue a tres décadas de colaboración transfronteriza que hicieron crecer la población mundial desde menos de 300 individuos a finales de la década de 1980 hasta **7.746 aves** registradas en el censo invernal de 2026. Como reflejo de esa recuperación, la especie fue reclasificada en la Lista Roja de la UICN de En peligro a **Vulnerable** en 2025.
+El plan es la tercera estrategia internacional para la especie. Sustituye la edición de 2010 y cubre de 2026 a 2036. Lo emitió el grupo de trabajo de la espátula de cara negra de la East Asian–Australasian Flyway Partnership, con NEASPEC, la Hong Kong Bird Watching Society y WWF-Hong Kong.
 
-## Una recuperación que sigue dependiendo de la protección
+## Un censo en miles, después de un recuento en cientos
 
-La evaluación de la UICN de 2025, preparada por BirdLife International y evaluada el 18 de junio de 2025, clasifica a *Platalea minor* como Vulnerable según el criterio C2a(ii). La misma evaluación estima 3.000–5.100 individuos maduros y una tendencia actual estable. Las clasificaciones anteriores fueron En peligro crítico de 1994 a 2000 y En peligro de 2000 a 2025.
+Treinta años de trabajo a través de fronteras elevaron la población mundial de menos de 300 aves a finales de los años 1980 a 7.746 en el censo invernal de 2026. En 2025 la UICN pasó la especie de En peligro a Vulnerable. Es una ganancia real. No es una señal de que la protección pueda detenerse.
 
-La especie sigue dependiendo de la conservación. Los socios del plan de acción identifican tres presiones emergentes: un mayor riesgo de brotes de enfermedades aviares, la rápida expansión de infraestructura costera de energía renovable que se superpone a hábitats críticos, y los impactos a largo plazo del cambio climático.
+La evaluación de BirdLife de 2025, fechada el 18 de junio, clasifica a *Platalea minor* como Vulnerable bajo el criterio C2a(ii), con 3.000–5.100 aves maduras y una tendencia estable. Las clasificaciones anteriores fueron En peligro crítico de 1994 a 2000 y En peligro de 2000 a 2025. El total del censo es mayor que la estimación de aves maduras porque el recuento invernal incluye jóvenes además de adultos.
 
-El Dr. Kisup Lee, presidente del Grupo de Trabajo de la Espátula de Cara Negra de la EAAFP, dijo: "A revised, forward-looking strategy is therefore essential to protect existing gains and ensure long-term resilience."
+Los autores del plan dicen que la especie sigue dependiendo de una conservación activa. Señalan tres presiones en aumento: un mayor riesgo de brotes de enfermedades aviares, el crecimiento rápido de proyectos costeros de energía renovable en sitios de alimentación y descanso, y los efectos a largo plazo del cambio climático.
 
-## Cuatro pilares para 2026–2036
+Kisup Lee, que preside el grupo de trabajo de la vía migratoria, dijo que hace falta una estrategia revisada para sostener las ganancias ya logradas y mantener la población resiliente.
 
-El nuevo plan se apoya en cuatro pilares clave:
+## Lo que el plan 2026–2036 pide a los gobiernos
 
-- **Protección de sitios clave y gestión adaptativa basada en la ciencia** de hábitats de cría, escala e invernada, incluida la protección legal de sitios críticos y de áreas más allá de los límites de las áreas protegidas existentes.
-- **Investigación y seguimiento**, incluido el seguimiento estandarizado y la telemetría satelital GPS, para cerrar lagunas de conocimiento sobre la ecología migratoria y evaluar los impactos acumulativos del cambio climático y del cambio de uso del suelo.
-- **CEPA y participación de las comunidades locales**, incluidas por primera vez en el plan de acción: Communication, Capacity Building, Education, Participation, and Awareness, con ciencia ciudadana y acuicultura y agricultura favorables a las aves.
-- **Políticas, regulaciones y cooperación internacional transfronteriza más sólidas** a través de EAAFP, NEASPEC y acuerdos bilaterales.
+El documento fija cuatro líneas de trabajo.
 
-El plan se elaboró durante 22 meses, con Simba Chan como redactor jefe, mediante consultas con más de 50 expertos en el área de distribución, incluidos China (China continental, Hong Kong, Macao y Taiwán), la República de Corea, Japón, Filipinas, la Federación de Rusia y Vietnam.
+Primero, protección legal y gestión cotidiana de sitios de cría, escala e invernada, incluidos lugares fuera de los límites actuales de las reservas.
 
-## Del aumento en el censo a la resiliencia a largo plazo
+Segundo, métodos compartidos de seguimiento y rastreo por satélite, para que los investigadores cierren huecos sobre la migración y juzguen los efectos combinados del clima y del cambio de uso del suelo.
 
-La espátula de cara negra es un migrante costero de Asia Oriental que cría principalmente en islas alrededor del mar Amarillo e inverna desde Japón y Corea hacia el sur hasta Taiwán, Hong Kong y China continental, con números menores más al sur. El plan 2026–2036 trata el aumento del censo como un logro de conservación que aún requiere una gestión activa de los humedales que las aves usan en cada etapa del ciclo anual.
+Tercero, comunicación pública, formación, educación y participación local. Este eje es nuevo en el plan. Incluye ciencia ciudadana y prácticas agrícolas o de estanques de peces que dejan espacio a las aves.
+
+Cuarto, normas más firmes y cooperación a través de la asociación de la vía migratoria, NEASPEC y acuerdos bilaterales.
+
+El texto se preparó durante 22 meses, con Simba Chan como editor jefe, tras consultas con más de 50 especialistas. El área cubierta incluye China continental, Hong Kong, Macao, Taiwán, Corea del Sur, Japón, Filipinas, Rusia y Vietnam. La financiación inicial vino de NEASPEC, POSCO International a través de la secretaría de la vía migratoria, la Hong Kong Bird Watching Society y WWF-Hong Kong.
+
+Jennifer George, directora ejecutiva de la asociación de la vía migratoria, dijo que el aumento de números no significa que el trabajo haya terminado, y que las nuevas amenazas exigirán que los socios sigan adaptándose.
+
+## Un migrante costero que aún necesita cada parada
+
+La espátula de cara negra cría sobre todo en islas alrededor del mar Amarillo e inverna desde Japón y Corea hacia el sur hasta Taiwán, Hong Kong y China continental, con números menores más al sur. El nuevo plan trata el alza del censo como un éxito de conservación que aún depende de humedales en cada etapa del año.
+
+Para la historia natural, el área de distribución y los detalles actuales de la Lista Roja, véase la [página de enciclopedia de la espátula de cara negra](/es/animals/black-faced-spoonbill/).

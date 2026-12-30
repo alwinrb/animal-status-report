@@ -27,29 +27,38 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Sumiyoshimachi_(Uto,_Kumamoto)_VLux5_hdsr_pm09.jpg
 ---
 
-On 14 December 2026 in Incheon, Republic of Korea, the East Asian–Australasian Flyway Partnership (EAAFP) Black-faced Spoonbill Working Group, working with NEASPEC, the Hong Kong Bird Watching Society (HKBWS), and WWF-Hong Kong, officially launched the **International Single Species Action Plan for the Conservation of the Black-faced Spoonbill (*Platalea minor*) 2026–2036**. It is the third edition of the plan and updates the 2010 strategy.
+A new ten-year plan for the black-faced spoonbill was launched in Incheon on 14 December 2026. The bird has climbed back from the edge of extinction, yet the people who count it each winter say the recovery still needs coordinated care of the wetlands it uses.
 
-The launch follows three decades of transboundary collaboration that grew the global population from fewer than 300 individuals in the late 1980s to **7,746 birds** recorded in the 2026 winter census. Reflecting that recovery, the species was downlisted on the IUCN Red List from Endangered to **Vulnerable** in 2025.
+The plan is the third international strategy for the species. It replaces the 2010 edition and covers 2026 to 2036. It was issued by the black-faced spoonbill working group of the East Asian–Australasian Flyway Partnership, with NEASPEC, the Hong Kong Bird Watching Society and WWF-Hong Kong.
 
-## A Recovery That Still Depends on Protection
+## A census in the thousands, after a count in the hundreds
 
-The 2025 IUCN assessment, prepared by BirdLife International and assessed on 18 June 2025, lists *Platalea minor* as Vulnerable under criterion C2a(ii). The same assessment estimates 3,000–5,100 mature individuals and a stable current trend. Earlier listings were Critically Endangered from 1994 to 2000 and Endangered from 2000 to 2025.
+Thirty years of work across borders lifted the world population from under 300 birds in the late 1980s to 7,746 in the 2026 winter census. In 2025 the IUCN moved the species from Endangered to Vulnerable. That is a real gain. It is not a signal that protection can stop.
 
-The species remains conservation-dependent. The Action Plan partners identify three emerging pressures: a heightened risk of avian disease outbreaks, rapid expansion of coastal renewable energy infrastructure overlapping critical habitats, and long-term climate change impacts.
+BirdLife’s 2025 assessment, dated 18 June, lists *Platalea minor* as Vulnerable under criterion C2a(ii), with 3,000–5,100 mature birds and a stable trend. Earlier listings were Critically Endangered from 1994 to 2000 and Endangered from 2000 to 2025. The census total is higher than the mature-bird estimate because the winter count includes young birds as well as adults.
 
-Dr. Kisup Lee, Chair of the EAAFP Black-faced Spoonbill Working Group, said: "A revised, forward-looking strategy is therefore essential to protect existing gains and ensure long-term resilience."
+The plan’s authors say the species still depends on active conservation. They flag three rising pressures: a higher risk of bird disease outbreaks, fast growth of coastal renewable-energy projects on feeding and roosting sites, and the long-term effects of climate change.
 
-## Four Pillars for 2026–2036
+Kisup Lee, who chairs the flyway working group, said a revised strategy is needed to hold the gains already made and to keep the population resilient.
 
-The new plan sets out four key pillars:
+## What the 2026–2036 plan asks governments to do
 
-- **Key site protection and adaptive, science-based management** of breeding, stopover, and wintering habitats, including legal protection for critical sites and areas beyond existing protected-area boundaries.
-- **Research and monitoring**, including standardised monitoring and GPS satellite telemetry, to close knowledge gaps on migration ecology and to evaluate cumulative impacts of climate change and land-use change.
-- **CEPA and local community engagement**, included in the Action Plan for the first time: Communication, Capacity Building, Education, Participation, and Awareness, with citizen science and bird-friendly aquaculture and agriculture.
-- **Stronger policies, regulations, and transboundary international cooperation** through EAAFP, NEASPEC, and bilateral agreements.
+The document sets four lines of work.
 
-The plan was developed over 22 months, with Simba Chan as Editor-in-Chief, through consultations involving more than 50 experts across the species’ range, including China (Chinese Mainland, Hong Kong, Macao, and Taiwan), the Republic of Korea, Japan, the Philippines, the Russian Federation, and Viet Nam.
+First, legal protection and day-to-day management of breeding, stopover and wintering sites, including places that sit outside current reserve boundaries.
 
-## From Census Recovery to Long-Term Resilience
+Second, shared monitoring methods and satellite tracking, so researchers can fill gaps on migration and judge the combined effects of climate and land-use change.
 
-The Black-faced Spoonbill is a coastal East Asian migrant that breeds mainly on islands around the Yellow Sea and winters from Japan and Korea south to Taiwan, Hong Kong, and mainland China, with smaller numbers farther south. The 2026–2036 plan treats the census increase as a conservation gain that still needs active management of the wetlands the birds use at every stage of the annual cycle.
+Third, public communication, training, education and local participation. This strand is new to the plan. It includes citizen science and farming or fish-pond practices that leave room for the birds.
+
+Fourth, stronger rules and cooperation through the flyway partnership, NEASPEC and bilateral agreements.
+
+The text was prepared over 22 months, with Simba Chan as editor-in-chief, after talks with more than 50 specialists. The range covered includes mainland China, Hong Kong, Macao, Taiwan, South Korea, Japan, the Philippines, Russia and Viet Nam. Seed funding came from NEASPEC, POSCO International through the flyway secretariat, the Hong Kong Bird Watching Society and WWF-Hong Kong.
+
+Jennifer George, chief executive of the flyway partnership, said rising numbers do not mean the work is finished, and that new threats will require partners to keep adapting.
+
+## A coastal migrant that still needs every stop
+
+The black-faced spoonbill breeds mainly on islands around the Yellow Sea and winters from Japan and Korea south to Taiwan, Hong Kong and mainland China, with smaller numbers farther south. The new plan treats the census rise as a conservation success that still depends on wetlands at every stage of the year.
+
+For natural history, range and the current Red List details, see the [black-faced spoonbill encyclopedia page](/animals/black-faced-spoonbill/).
