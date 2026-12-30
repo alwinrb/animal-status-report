@@ -22,7 +22,7 @@ quickFacts:
   - label: Size
     value: Adults up to about 2 cm
   - label: Diet
-    value: Not stated on the FrogID or IUCN profiles used here
+    value: Unknown
   - label: Activity
     value: Males call in the wet season, mainly October to March
   - label: Primary Habitat
@@ -56,7 +56,7 @@ didYouKnow:
   - Two recorded clutches held 8 and 13 eggs, linked in a short chain.
   - Terrain NRM fenced 10 breeding plots of 10 by 10 metres on Mount Lewis to keep feral pigs out.
 relatedAnimals:
-  - corroboree-frog
+  - platypus
   - southern-cassowary
   - koala
 sources:

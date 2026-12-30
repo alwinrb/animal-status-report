@@ -22,7 +22,7 @@ quickFacts:
   - label: Taille
     value: Adultes jusqu’à environ 2 cm
   - label: Régime
-    value: Non indiqué sur les profils FrogID ou UICN utilisés ici
+    value: Inconnu
   - label: Activité
     value: Les mâles chantent en saison humide, surtout d’octobre à mars
   - label: Habitat principal
@@ -56,7 +56,7 @@ didYouKnow:
   - Deux pontes recensées comptaient 8 et 13 œufs, reliés en une courte chaîne.
   - Terrain NRM a clôturé 10 parcelles de reproduction de 10 mètres sur 10 au mont Lewis pour tenir les cochons féraux à l’écart.
 relatedAnimals:
-  - corroboree-frog
+  - platypus
   - southern-cassowary
   - koala
 sources:

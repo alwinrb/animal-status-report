@@ -22,7 +22,7 @@ quickFacts:
   - label: Tamaño
     value: Adultos de hasta unos 2 cm
   - label: Dieta
-    value: No indicado en los perfiles de FrogID o de la UICN usados aquí
+    value: Desconocida
   - label: Actividad
     value: Los machos cantan en la estación húmeda, sobre todo de octubre a marzo
   - label: Hábitat principal
@@ -56,7 +56,7 @@ didYouKnow:
   - Dos puestas registradas tenían 8 y 13 huevos, unidos en una cadena corta.
   - Terrain NRM cercó en Mount Lewis 10 parcelas de cría de 10 por 10 metros para dejar fuera a los cerdos asilvestrados.
 relatedAnimals:
-  - corroboree-frog
+  - platypus
   - southern-cassowary
   - koala
 sources:

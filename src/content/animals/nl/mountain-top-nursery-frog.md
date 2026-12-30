@@ -22,7 +22,7 @@ quickFacts:
   - label: Grootte
     value: Volwassen dieren tot ongeveer 2 cm
   - label: Dieet
-    value: Niet vermeld op de gebruikte FrogID- of IUCN-profielen
+    value: Onbekend
   - label: Activiteit
     value: Mannetjes roepen in het natte seizoen, vooral oktober tot maart
   - label: Voornaamste habitat
@@ -56,7 +56,7 @@ didYouKnow:
   - Twee beschreven legsels telden 8 en 13 eieren, verbonden in een kort snoer.
   - Terrain NRM omheinde op Mount Lewis 10 broedplots van 10 bij 10 meter om wilde varkens buiten te houden.
 relatedAnimals:
-  - corroboree-frog
+  - platypus
   - southern-cassowary
   - koala
 sources:
