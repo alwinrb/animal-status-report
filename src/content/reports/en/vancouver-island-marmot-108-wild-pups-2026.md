@@ -1,14 +1,14 @@
 ---
 lang: en
 slug: vancouver-island-marmot-108-wild-pups-2026
-title: "Vancouver Island Marmots Welcome 108 Wild-Born Pups in Second-Best Breeding Year on Record"
+title: "Wild Vancouver Island Marmots Rise to 428 After 108 Pups, While Nanaimo Lakes Counts Fall"
 date: "2026-12-30"
 publishedAt: "2026-12-30T12:00:00.000Z"
-summary: "Vancouver Island marmots produced 108 wild-born pups in 2026, the second-highest wild birth year on record, as the wild population rose slightly to 428."
+summary: "Island-wide field counts put wild Vancouver Island marmots at 428 in 2026. Pup tallies differ by source, Nanaimo Lakes numbers slipped, and the 2017 Critically Endangered listing is unchanged."
 relatedAnimalSlug: vancouver-island-marmot
 region: "Vancouver Island, Canada"
 topic: Species Recovery
-conservationContext: "Globally, Marmota vancouverensis is listed as Critically Endangered (C1+2a(i)) on the IUCN Red List, assessed 2 March 2017 and published in 2017, with a Decreasing trend and 90 mature individuals recorded at that assessment. In Canada the species is listed as Endangered on Schedule 1 of the Species at Risk Act; COSEWIC confirmed Endangered status in May 2019. CHEK News reported that conservationists caution the marmot still cannot sustain itself without recovery efforts."
+conservationContext: "Globally, Marmota vancouverensis is Critically Endangered (C1+2a(i)) on the IUCN Red List, assessed 2 March 2017 and published in 2017, with a Decreasing trend and 90 mature individuals at that assessment. In Canada the species is Endangered on Schedule 1 of the Species at Risk Act. Field counts of 428 wild marmots in 2026 come from news reports citing the Marmot Recovery Foundation; they are not a new IUCN assessment. Recovery still depends on captive releases, feeding, habitat work, and control of predation."
 sources:
   - title: "Vancouver Island marmots welcome 108 wild-born pups in second-best breeding year on record"
     url: https://cheknews.ca/vancouver-island-marmots-welcome-108-wild-born-pups-in-second-best-breeding-year-on-record-1370611/
@@ -25,6 +25,12 @@ sources:
   - title: "Marmot Recovery Foundation"
     url: https://marmots.org/
     publisher: "Marmot Recovery Foundation"
+  - title: "COSEWIC assessment and status report on the Vancouver Island Marmot (Marmota vancouverensis) in Canada 2019"
+    url: https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/vancouver-island-marmot-2019.html
+    publisher: "COSEWIC (2019)"
+  - title: "2025 Annual Report"
+    url: https://marmots.org/wp-content/uploads/2026/02/2025-MRF-Annual-Report-Final-web.pdf
+    publisher: "Marmot Recovery Foundation (2025)"
 heroPhoto:
   src: /images/vancouver-island-marmot-hero.jpg
   alt: "A Vancouver Island marmot sitting on a rock among ferns and shrubs"
@@ -34,38 +40,30 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Vancouver_Island_marmot_(Marmota_vancouverensis)_Mt_Washington.jpg
 ---
 
-The Marmot Recovery Foundation says **108** Vancouver Island marmot pups were born in the wild in 2026, the second-highest number of wild births ever recorded in a single summer. CHEK News reported on 20 December 2026 that the figure exceeded conservationists’ expectations and fell just shy of last year’s record. The tally does not include pups born through the foundation’s conservation breeding program.
+Field crews counted **428** wild Vancouver Island marmots (*Marmota vancouverensis*) in 2026, a small rise from the 2025 total. That island-wide figure hides a split: Nanaimo Lakes numbers fell, while the Strathcona side of the range has been the stronger of the two recovery areas.
 
-The species is found nowhere else. When the foundation began recovery work in 2003, fewer than **30** Vancouver Island marmots remained in the wild. The wild population rose slightly this year to **428** marmots, up from **420** in 2025.
+The species lives only on Vancouver Island. Canada’s 2020 recovery strategy treats it as Endangered under the federal Species at Risk Act, Schedule 1, and sets a goal of self-sustaining populations in at least two geographically separate parts of the historic range, without continued releases. COSEWIC confirmed that Endangered status in May 2019. The 2026 count does not meet the recovery test, and it is not a new IUCN assessment.
 
-## A stronger breeding year than expected
+## Pup counts that do not match across reports
 
-The foundation had anticipated a more significant decline in births this year because of the number of females that produced litters in 2025. Most adult female marmots breed every other year, with the physical demands of hibernation and raising pups requiring a full year of recovery.
+CHEK News reported on 20 December 2026 that the Marmot Recovery Foundation recorded **108** pups born in the wild this year, excluding young from the conservation breeding program. NanaimoNewsNOW, writing on 10 December, gave **105** pups. The two outlets also differ on last year’s total: NanaimoNewsNOW called 2025 a record **120** pups, while the foundation’s 2025 annual report counted **116** pups in 41 litters. CHEK described 2026 as the second-highest wild birth year, just short of the previous record, without restating last year’s number.
 
-In a social media post quoted by CHEK News, the foundation said: “Through the summer we really felt like we were seeing a lot fewer pups than last year. We were expecting a bit of a downturn.” It added: “Our expectations can shape our perceptions, which is why we review the data carefully. And in this instance we couldn’t be happier to be proven wrong!”
+The foundation had expected a sharper drop because many females had litters in 2025, and adult females often breed only every second year. In a social-media note quoted by CHEK, the foundation wrote that summer impressions suggested fewer pups, then added that careful review of the data proved those impressions wrong.
 
-Earlier in December, Marmot Recovery Foundation executive director Adam Taylor told CHEK News that conservation efforts, including the release of around **40** captive-bred marmots into the wild and the installation of **28** supplemental feeders, helped the population maintain its gains despite less favourable conditions.
+## Nanaimo Lakes slips while the island total edges up
 
-## Island-wide gains, and a local drop around Nanaimo
+NanaimoNewsNOW put the Nanaimo Lakes zone at **149** marmots, after **162** and then **153** in the two earlier seasons. Executive director Adam Taylor called the local drop “disappointing.” He told the paper that this zone, which includes Mount Arrowsmith and runs south toward Heather Lake, has struggled while Strathcona has grown.
 
-NanaimoNewsNOW reported on 10 December 2026 that a record **428** marmots were counted on the island between the Lake Cowichan area and Strathcona Provincial Park. The same article said field technicians documented **149** marmots in the Nanaimo Lakes zone, down from **162** and **153** during the prior two years. Taylor called the drop “disappointing.”
+Taylor linked the local problem to snow. Higher Strathcona peaks hold a deeper winter cover that insulates burrows. Warmer, low-snow winters around Nanaimo let trees move into meadows that used to stay open. Those trees give cougars cover, and predation is the main cause of marmot deaths. Thin snow also leaves poorer forage for a strict herbivore. Taylor said habitat restoration is a large part of the next step in Nanaimo Lakes.
 
-He told NanaimoNewsNOW: “A small step back in the Nanaimo Lakes area, and we’ve seen that in the last few years. The Nanaimo Lakes area has been struggling a little bit, while Strathcona has really been growing.” The Nanaimo-area population described in that report includes Mount Arrowsmith, extending south off the northern tip of Cowichan Lake at Heather Lake.
+The foundation’s 2025 annual report already showed the same regional tilt: Strathcona held 57% of wild marmots and Nanaimo Lakes 37%. That report also recorded about **420** wild marmots at the end of 2025, matching the baseline later used by CHEK for the rise to 428.
 
-Taylor said Strathcona Provincial Park has higher mountains that bring more snowfall, which insulates marmot burrows and seals their homes during hibernation. He described the Nanaimo area, with its smaller mountains and warm winters of late, as more challenging. He said winters with very little snow allow trees to grow into areas that are normally tree-free, and that trees provide stalking cover for predators such as cougars. Predation, he said, is the biggest cause of marmot mortality. He also said a lack of snowfall depletes the nutritional value of vegetation, because marmots rely exclusively on a herbivore diet, and that habitat restoration is a big part of the next step in the Nanaimo Lakes area.
+## Recovery work still carries the population
 
-On 10 December, NanaimoNewsNOW reported that **105** pups were counted this year, more than expected, and that a record **120** pups were counted last year. The later CHEK News report of 20 December cited the foundation’s figure of **108** wild-born pups.
+CHEK reported that about **40** captive-bred marmots were released in 2026 and that **28** supplemental feeders were installed. The 2025 annual report gives a longer series: **726** captive-bred marmots released since 2003, and **22** wild marmots located at the low point that same year. CHEK and NanaimoNewsNOW both describe the early-2000s wild population as fewer than 30. The foundation homepage says fewer than 30 remained in 2004. Those accounts agree that the wild population was tiny; they do not use the same year or the same counting rule.
 
-NanaimoNewsNOW also reported that a breeding program in partnership with Calgary- and Toronto-based zoos has been pivotal in bolstering populations, that fewer than **30** marmots were counted in 2003, and that hundreds of animals have since been released. Taylor said the foundation operates on a budget of about **$1 million** annually, with roughly **80%** of funding from private donations and the remainder from the provincial and federal governments and Mosaic Forest Management.
+NanaimoNewsNOW reported an annual budget of about **$1 million**, with roughly **80%** from private donations and the rest from Ottawa, British Columbia, and Mosaic Forest Management. The foundation homepage says over 75% of funding comes from donors.
 
-## Still dependent on recovery work
-
-CHEK News reported that conservationists caution the species still has a long way to go before its population can sustain itself without recovery efforts, while calling the latest birth count another milestone worth celebrating. The foundation said: “The marmots are here today because of your support. Thank you!”
-
-## Conservation Status of the Vancouver Island Marmot
-
-Globally, *Marmota vancouverensis* is listed as **Critically Endangered (C1+2a(i))** on the IUCN Red List, assessed on 2 March 2017 and published in 2017, with a **Decreasing** population trend. That assessment recorded **90** mature individuals. In Canada, the Vancouver Island marmot is listed as **Endangered** on Schedule 1 of the Species at Risk Act. COSEWIC first designated the species Endangered in 1978 and confirmed that status in May 2019.
-
-The 2026 wild count of 428 marmots is a field figure reported by CHEK News and NanaimoNewsNOW. It is not a new IUCN Red List assessment and does not change the worldwide Critically Endangered listing. CHEK News reported that conservationists caution the species still cannot sustain itself without recovery efforts.
+The 2017 IUCN assessment lists *Marmota vancouverensis* as Critically Endangered under criterion C1+2a(i), with a Decreasing trend and 90 mature individuals. The Canadian recovery strategy names golden eagles, cougars, and grey wolves as the main predators, and it requires a greater than 90% chance of persistence over 100 years, without augmentation, before recovery is declared. The 2026 field count is a later census figure. It does not revise the Red List category.
 
 For natural history, range, and the current Red List details, see the [Vancouver Island marmot encyclopedia page](/animals/vancouver-island-marmot/).

@@ -1,13 +1,13 @@
 ---
 lang: en
 slug: southeast-asia-leopard-habitat-snaring-2026
-title: "Enough Habitat Remains for Southeast Asia’s Leopards to Recover — If Snaring Stops"
+title: "Southeast Asia Still Has Connected Leopard Forests, but Snares Stand in the Way of a Return"
 date: "2026-12-20"
-summary: "A new connectivity study finds that forests in eastern Cambodia and southern Laos, emptied of leopards by indiscriminate snaring, still form the largest connected block of habitat in the analysis. Recovery depends on stopping snares, restoring prey, and protecting corridors along the Thailand–Myanmar border."
+summary: "A 2026 connectivity paper finds forest links still spanning Cambodia and Laos after Indochinese leopards vanished there. The cats remain Critically Endangered as a subspecies, and mapped corridors stay unsafe while snares and prey loss continue."
 relatedAnimalSlug: leopard
 region: Southeast Asia
 topic: Habitat Connectivity & Snaring
-conservationContext: "The leopard (Panthera pardus) is listed as Vulnerable (A2cd) on the IUCN Red List, assessed on 29 November 2023 and published in 2025, with a decreasing global trend. The Indochinese subspecies (Panthera pardus delacouri) is Critically Endangered (A2b+3b+4b), with 77–766 mature individuals estimated and a decreasing trend. Fewer than 1,000 Indochinese leopards are thought to remain, occupying only about 2–6% of their historical range. The subspecies is listed on CITES Appendix I as part of the species listing. Lasting recovery in Southeast Asia depends on ending indiscriminate snaring, restoring hoofed prey, securing unprotected corridors such as the central Dawna Range, and coordinating patrols and wildlife-crime penalties across borders."
+conservationContext: "The leopard (Panthera pardus) is Vulnerable (A2cd) on the IUCN Red List, assessed 29 November 2023 and published in 2025, with a decreasing global trend. The Indochinese subspecies (Panthera pardus delacouri) is Critically Endangered (A2b+3b+4b), with 77–766 mature individuals estimated and a decreasing trend. The 2026 Ecology and Evolution paper treats the subspecies as occupying under 4% of its historical range; Mongabay, citing a 2024 study, reports 2–6%. The connectivity study is not a new Red List assessment. Recovery still depends on cutting snaring, restoring prey, and protecting weakly managed border forests."
 sources:
   - title: "Enough habitat remains for Southeast Asia’s leopards to make a comeback — if the snaring stops"
     url: https://news.mongabay.com/2026/12/enough-habitat-remains-for-southeast-asias-leopards-to-make-a-comeback-if-the-snaring-stops/
@@ -30,26 +30,26 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:African_leopard_male.jpg
 ---
 
-Leopards have nearly disappeared from the forests of eastern Cambodia and southern Laos. Hunters’ snares killed the cats and stripped those forests of the large hoofed animals leopards need to eat. A new study nevertheless finds that the same forests still form the largest connected block of leopard habitat among the areas analyzed — an expanse roughly the size of Ireland.
+The Indochinese leopard (*Panthera pardus delacouri*) now occupies a small remnant of a mainland range that formerly stretched from the Pearl River in southern China down to Singapore. A connectivity paper in *Ecology and Evolution*, published on 2 November 2026, asks a narrower question: where could the cats still move, both in forests that still hold them and in forests where they have recently disappeared?
 
-The research, published in *Ecology and Evolution* by Luciano Atzeni, David Macdonald, and colleagues at the University of Oxford’s Wildlife Conservation Research Unit (WildCRU), modeled how leopards could still move among forests in Thailand, Myanmar, Malaysia, Cambodia, and Laos. The team examined 14 forest areas where leopards persist and 11 where they have recently disappeared.
+The global leopard listing does not capture that collapse. *Panthera pardus* is Vulnerable (A2cd) on the IUCN Red List, assessed on 29 November 2023 and published in 2025, with a decreasing trend. The subspecies assessment lists *P. p. delacouri* as Critically Endangered (A2b+3b+4b), with 77–766 mature individuals and a decreasing trend. The 2026 paper describes the subspecies as restricted to under 4% of its historical range. Mongabay, citing a 2024 study, reports survival in only 2–6% of that former range. The paper itself estimates about 622 Indochinese leopards remaining, with a range of 114–1,130. Those later figures do not replace the IUCN assessments.
 
-## A subspecies on a fraction of its former range
+## Two strongholds, and a third landscape that is empty
 
-The study focuses on the Indochinese leopard (*Panthera pardus delacouri*), found only in mainland Southeast Asia. It once ranged from the Pearl River in southern China to Singapore. Fewer than 1,000 Critically Endangered Indochinese leopards are estimated to remain. A 2024 study found that the cats now survive in only 2–6% of their historical range, mainly along the Thailand–Myanmar border and in Peninsular Malaysia.
+Atzeni, Kamler, Ash, and colleagues used resistant-kernel modelling on a 2015 land-cover map, with roads and built-up land treated as hard barriers. They set a 200-kilometre ceiling on simulated dispersal, then scored 14 forest complexes where leopards still occur and 11 areas proposed for a possible return.
 
-Young leopards typically leave the area where they were born and may travel long distances to find a territory. Populations stranded in small, isolated forests are especially likely to die out. To map remaining movement routes, the researchers scored land cover by how hard it would be for a leopard to cross: intact forest easiest, plantations and scrub harder, and highways and towns hardest. They then simulated leopard movement of up to 200 kilometers.
+The model ranks the Dawna–Tenasserim landscape on the Thailand–Myanmar border, together with Peninsular Malaysia, as the main remaining strongholds. In the east, the Virachey–Xe Pian, Eastern Plains, and Xe Xap cluster came out as the most structurally intact block, even though leopards have been lost from those forests. The Cardamom Mountains in southwestern Cambodia stayed isolated in every resistance setting; the paper notes no leopard records there since 2016.
 
-## Where the cats still live, and where they could return
+Mongabay’s 17 December account adds field-scale numbers from the same study: about 68,000 km² of connected habitat along the Thailand–Myanmar border, and an eastern forest block roughly the size of Ireland. The news report also names the central Dawna Range as the key link between Thailand’s Western Forest Complex and Myanmar’s Karen Hills. The paper agrees that this corridor has no designated conservation status, and that active management covers roughly 26.8% of Karen State’s protected areas.
 
-Among forests that still hold leopards, the Dawna–Tenasserim landscape along the Thailand–Myanmar border has the most room for movement, with about 68,000 km² of connected habitat. The study identified the central Dawna Range, which links Thailand’s Western Forest Complex with Myanmar’s Karen Hills, as the most critical link for survival across the remaining range. Much of the Myanmar side lacks formal protection, and only about a quarter of protected areas in Karen State are actively managed.
+## Why a connected map is not a safe route
 
-The forests of eastern Cambodia and southern Laos, though largely emptied of leopards and their prey, remain the strongest candidate for reintroduction — but only if snaring is brought under control and prey recover. Lead author Luciano Atzeni and senior author David Macdonald told Mongabay that those forests “are not entirely lost” and that the leopards disappeared mainly because of indiscriminate, untargeted snaring and the loss of prey.
+The authors are explicit that structural links are not the same as animals surviving the crossing. Snaring and emptied prey bases remain the urgent problems in the former eastern range. Lead author Luciano Atzeni and senior author David Macdonald told Mongabay that the eastern forests “are not entirely lost,” and that the cats disappeared mainly through untargeted snaring and the loss of prey.
 
-Cambodia’s Cardamom Mountains are cut off from other large forests, yet the model predicted more concentrated leopard movement there than at any other potential reintroduction site.
+The land-cover layer dates to 2015, so later clearing is missing from the model. Snares do not appear on a vegetation map at all. Atzeni and Macdonald told Mongabay: “A corridor can look open on the map and still be lethal in practice.”
 
-## Infrastructure, borders, and snares the map cannot see
+Planned works add a further risk. The paper flags the Dawei Special Economic Zone and Belt and Road transport corridors as threats to habitat networks in the Dawna–Tenasserim landscape. Because several of these forests sit on national borders, the authors call for joint management of adjoining parks, shared patrols, and aligned penalties for wildlife crime.
 
-Planned infrastructure adds another threat. The Dawei Special Economic Zone and Belt and Road projects could further fragment the Thailand–Myanmar forests, while roads, plantations, and dams are breaking up forests in Malaysia. Because many of these landscapes straddle borders, the authors call for neighboring countries to manage border parks jointly, coordinate patrols, share information on snares and wildlife trafficking, and harmonize penalties for wildlife crime.
+The study is a spatial planning tool. It does not change the Critically Endangered subspecies listing, and it does not show that reintroduction is ready to start. Any return of leopards to Cambodia or Laos would still require snaring to fall and prey to recover first.
 
-The model maps land cover, so it cannot see snares or forests emptied of prey. “A corridor can look open on the map and still be lethal in practice,” Atzeni and Macdonald said. The land-cover map also dates to the mid-2010s, and forest loss has continued since, so the connections represent a best-case picture. Even so, Atzeni said the results give reason for hope: the forests are still there, and many remain connected, both where leopards live today and where they could one day return.
+For range, threats, and the current Red List details, see the [leopard encyclopedia page](/animals/leopard/).

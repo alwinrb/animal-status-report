@@ -1,7 +1,7 @@
 ---
 lang: nl
 slug: scalloped-hammerhead-birthing-migrations-fishing-risk-2026
-title: "Satellietvolging toont voorspelbare geboortemigraties en visserijrisico voor geschulpte hamerhaaien"
+title: "Zwangere geschulpte hamerhaaien volgen van januari tot juni een route naar Panama, en veel sporen eindigen bij vissersboten"
 date: "2026-12-28"
 publishedAt: "2026-12-28T18:00:00.000Z"
 summary: "Volging van 60 vermoedelijk zwangere hamerhaaien toonde geboortemigraties naar Panama van januari tot juni; 19 van 60 signalen golden als waarschijnlijk bevist."

@@ -1,14 +1,14 @@
 ---
 lang: fr
 slug: wisdom-returns-midway-2026
-title: "Wisdom, le plus vieil oiseau sauvage bagué connu, revient à Midway"
+title: "L’albatros de Laysan Wisdom, bagué pour la première fois en 1956, est de nouveau observé à Midway"
 date: "2026-12-22"
 publishedAt: "2026-12-22T07:56:35.000Z"
-summary: "Wisdom, l’albatros de Laysan bagué Z333, est revenue à Midway le 6 décembre 2026. Elle a probablement au moins 75 ans."
+summary: "Le personnel a identifié Wisdom grâce à la bague Z333 le 6 décembre 2026. L’albatros de Laysan a probablement au moins 75 ans, et le classement Quasi menacé de 2018 reste inchangé."
 relatedAnimalSlug: laysan-albatross
 region: Pacifique Nord
 topic: Retour pour la saison de nidification
-conservationContext: "L’albatros de Laysan (Phoebastria immutabilis) est classé Quasi menacé (A4bd) sur la Liste rouge de l’UICN, évalué le 7 août 2018 et publié en 2018, avec une tendance stable et environ 1 600 000 individus matures. La réserve nationale de faune de l’atoll de Midway et le mémorial national de la bataille de Midway, au sein du monument marin national de Papahānaumokuākea, abritent près de 70 % des albatros de Laysan du monde. L’espèce reste exposée aux prises accessoires, à la pollution par le plastique et le plomb, aux espèces envahissantes et à la perte d’habitats de nidification bas."
+conservationContext: "L’albatros de Laysan (Phoebastria immutabilis) est classé Quasi menacé (A4bd) sur la Liste rouge de l’UICN, évalué le 7 août 2018 et publié en 2018, avec une tendance stable et environ 1 600 000 individus matures. Midway reste un site de nidification central : la page de la réserve du Service américain de la pêche et de la faune décrit près de trois millions d’oiseaux, et le communiqué de décembre 2026 indique que près de 70 % des albatros de Laysan dépendent de l’atoll. Les prises accessoires, le plastique et le plomb, les espèces envahissantes et la perte d’îles de nidification basses maintiennent encore ce classement. Le retour de Wisdom est une donnée de baguage, non une nouvelle évaluation de la Liste rouge."
 sources:
   - title: "Wisdom is back at Midway Atoll National Wildlife Refuge"
     url: https://www.fws.gov/press-release/2026-12/wisdom-back-midway-atoll-national-wildlife-refuge
@@ -28,26 +28,26 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Wisdom_arrives_on_Midway,_2025_(54936672899).jpg
 ---
 
-Wisdom, le plus vieil oiseau sauvage bagué connu, est revenu à la réserve nationale de faune de l’atoll de Midway et au mémorial national de la bataille de Midway pour la saison de nidification 2026–2027. Le Service américain de la pêche et de la faune a annoncé ce retour le 11 décembre 2026. Elle a été vue et identifiée pour la première fois cette saison le 6 décembre grâce à la bague de sa patte portant l’inscription « Z333 ».
+Le 6 décembre 2026, des biologistes à Midway ont identifié un albatros de Laysan (*Phoebastria immutabilis*) grâce à la bague Z333. Le Service américain de la pêche et de la faune a annoncé l’observation le 11 décembre. L’oiseau, connu sous le nom de Wisdom, avait été noté pour la dernière fois en train de pondre en 2024.
 
-Wisdom est un albatros de Laysan (*Phoebastria immutabilis*), appelé *mōlī* en hawaïen. Le biologiste Chandler Robbins l’a baguée pour la première fois en 1956, sous la présidence d’Eisenhower, après qu’elle eut pondu un œuf. Les albatros de Laysan ne sont pas connus pour se reproduire avant l’âge de cinq ans, ce qui rend probable que Wisdom ait au moins 75 ans.
+Son âge est déduit. Chandler Robbins a posé cette bague en 1956, après qu’elle eut déjà produit un œuf. Cette espèce n’est pas connue pour nicher avant l’âge de cinq ans, elle a donc probablement au moins 75 ans. En hawaïen, l’albatros s’appelle *mōlī*.
 
-## Une nouvelle saison après 2024
+## Un oiseau longévif d’une espèce encore classée
 
-Les albatros s’apparient en général pour la vie, mais lorsqu’un partenaire ne revient plus au nid, ils cherchent un nouveau compagnon. La dernière fois que Wisdom a pondu un œuf, c’était en 2024, avec un partenaire relativement nouveau après que son compagnon de longue date, connu sous le nom d’Akeakamai, eut cessé de revenir. Cette saison, les biologistes l’ont observée en comportement nuptial avec un autre partenaire potentiel, nouveau. Ce comportement comprend le lissage des plumes, les danses de cour et la construction commune d’une coupe de nid pouvant accueillir un œuf.
+L’évaluation UICN de 2018 place l’albatros de Laysan en Quasi menacé selon le critère A4bd. La même évaluation enregistre une tendance stable et environ 1 600 000 individus matures. Les évaluateurs ont conservé cette catégorie parce que les prises accessoires à la palangre, le plastique et le plomb, les prédateurs introduits et l’inondation des îles basses pourraient encore entraîner un déclin modérément rapide. Le retour d’un oiseau à la colonie ne révise pas ce classement.
 
-Le personnel de la réserve a précédemment estimé que Wisdom a produit 50 à 60 œufs et jusqu’à 30 poussins ayant pris leur envol. Beaucoup de ses descendants survivants ont aussi élevé des poussins à Midway.
+Une seconde page officielle aide à situer l’observation. La fiche de la réserve du Service américain de la pêche et de la faune décrit Midway comme un sanctuaire de près de trois millions d’oiseaux et comme la plus grande colonie d’albatros du monde. Le communiqué de décembre donne des chiffres voisins : plus de 3 millions d’oiseaux marins utilisent la réserve et le mémorial, dont près de 70 pour cent des albatros de Laysan et près de 40 pour cent des albatros à pieds noirs (*kaʻupu*). Les albatros à queue courte, menacés (*makalena*), y nichent aussi, avec plus de 22 espèces d’oiseaux marins.
 
-« Le retour de Wisdom illustre vraiment la majesté de ces espèces longévives et tout ce qu’il nous reste à découvrir à leur sujet », a déclaré Morgan Walter, gestionnaire par intérim de la réserve. « En tant qu’ambassadrice emplumée de l’atoll de Midway, Wisdom me donne de l’espoir pour la santé de nos océans et la résilience de la nature. »
+## Parade après un partenaire absent
 
-## Midway, bastion des oiseaux marins
+Wisdom n’a pas pondu après 2024. Son partenaire de longue date, Akeakamai, avait cessé de revenir, et elle a niché cette année-là avec un compagnon plus récent. Cette saison, le personnel l’a vue parader avec un autre oiseau, avec lissage mutuel, figures de danse et travail commun sur une coupe de nid. Les couples restent en général ensemble, mais un partenaire absent peut conduire à un nouveau lien.
 
-Pendant la saison de nidification, les couples comme les albatros juvéniles et non appariés pratiquent des danses de cour élaborées. Près de 70 % des albatros de Laysan du monde et près de 40 % des albatros à pieds noirs (*kaʻupu*), ainsi que les albatros à queue courte menacés (*makalena*), dépendent de Midway. Outre les albatros, plus de 22 espèces d’oiseaux marins y nichent. Au total, plus de 3 millions d’oiseaux marins utilisent la réserve et le mémorial.
+Le personnel de la réserve a précédemment situé son total au cours de sa vie entre 50 et 60 œufs, avec jusqu’à 30 jeunes ayant quitté le nid. Certains de ces descendants ont eux-mêmes élevé des jeunes sur le même atoll.
 
-Le suivi scientifique soutient cette gestion. Les recensements annuels, les inventaires et les programmes de baguage orientent les décisions de la réserve. Le premier albatros a été bagué à Midway en 1936. À ce jour, plus de 275 000 albatros y ont été bagués.
+Le gestionnaire par intérim de la réserve, Morgan Walter, a déclaré : « Le retour de Wisdom montre la majesté de ces espèces longévives et tout ce qu’il nous reste à découvrir à leur sujet. »
 
-L’atoll de Midway se trouve à l’extrémité nord de l’archipel hawaïen, est géré par le Service américain de la pêche et de la faune et se situe dans le monument marin national de Papahānaumokuākea. Aussi appelé Kauaihelani, il offre un habitat de nidification à des millions d’oiseaux marins et constitue un lieu de mémoire de la bataille de Midway. La réserve et le mémorial sont actuellement fermés au public, et l’entrée nécessite un permis.
+## Pourquoi une bague de 1956 peut encore être lue
 
-## Pourquoi le retour de Wisdom compte
+Le baguage des albatros à Midway a commencé en 1936. Plus de 275 000 oiseaux y ont été marqués depuis. Les recensements annuels et ces bagues orientent les décisions de la réserve. Le Service américain de la pêche et de la faune a créé la réserve en 1988, et le mémorial national de la bataille de Midway a été ajouté en 2000. L’atoll se trouve dans le monument marin national de Papahānaumokuākea et est aussi appelé Kauaihelani. Les visites publiques sont fermées, et l’entrée exige un permis.
 
-L’évaluation UICN de 2018 classe l’albatros de Laysan comme Quasi menacé parce que les menaces documentées et l’incertitude sur leurs effets futurs ont conduit à projeter un déclin modérément rapide sur trois générations. Les pressions principales comprennent les prises accessoires à la palangre, l’ingestion de plastique et de plomb, les prédateurs introduits et l’élévation du niveau de la mer sur les îles de nidification basses. Le retour de Wisdom ne change pas cette évaluation de l’espèce. Il montre toutefois qu’un oiseau bagué en 1956 peut encore rejoindre les mêmes sites de nidification, et que le baguage de long terme et la protection de la réserve restent essentiels pour comprendre et sauvegarder les oiseaux marins de Midway.
+Pour l’aire de répartition, les menaces et les détails actuels de la Liste rouge, voir la [page encyclopédie de l’albatros de Laysan](/fr/animals/laysan-albatross/).
