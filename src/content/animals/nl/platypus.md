@@ -19,11 +19,11 @@ quickFacts:
   - label: Wetenschappelijke naam
     value: Ornithorhynchus anatinus
   - label: Lengte
-    value: Ongeveer 40–50 cm inclusief de staart
+    value: Mannetjes 40–63 cm, vrouwtjes 37–55 cm, van snavel tot staartpunt
   - label: Gewicht
-    value: 0,7–2,4 kg
+    value: Mannetjes 0,8–3,0 kg; vrouwtjes 0,6–1,7 kg
   - label: Levensduur
-    value: Tot ongeveer 12–20 jaar
+    value: Tot 24 jaar in het wild en 30 jaar in gevangenschap
   - label: Dieet
     value: Aquatische insectenlarven, rivierkreeften, garnalen en andere ongewervelden
   - label: Legselgrootte
@@ -67,7 +67,18 @@ sources:
   - title: "A national assessment of the conservation status of the platypus"
     url: https://www.unsw.edu.au/content/dam/pdfs/science/ces/research-reports/2021-10-platypus/2021-10-platypus-1.pdf
     publisher: University of New South Wales (2021)
-lastUpdated: "2026-12-20"
+  - title: "Kerncijfers van het vogelbekdier"
+    url: https://platypus.asn.au/platypus-vital-statistics/
+    publisher: "Australian Platypus Conservancy"
+  - title: "Gif en sporen van het vogelbekdier"
+    url: https://platypus.asn.au/platypus-venom-and-spurs/
+    publisher: "Australian Platypus Conservancy"
+  - title: "Vogelbekdier"
+    url: https://australian.museum/learn/animals/mammals/platypus/
+    publisher: "Australian Museum"
+seoTitle: "Vogelbekdier (platypus): kenmerken, lengte en leefgebied"
+seoDescription: "Het vogelbekdier, of platypus, is een eierleggend Australisch zoogdier. Hoe groot het is, waar het leeft, wat het eet en waarom het mannetje giftig is."
+lastUpdated: "2026-12-30"
 featured: true
 ---
 
@@ -100,6 +111,16 @@ Holen en foerageren verbinden ook aquatische voedselwebben met de oeverzone.
 Vogelbekdieren paren in de late winter of het voorjaar. Het vrouwtje legt één tot drie eieren in een nesthol en broedt ze uit door zich eromheen te krullen. Jongen zijn piepklein en voeden zich met melk die de moeder op haar vacht afscheidt, omdat cloacadieren geen tepels hebben.
 
 Jongen verlaten het hol na enkele maanden. De IUCN-beoordeling gebruikt een generatielengte van ongeveer 9 tot 12 jaar.
+
+## Grootte, leefgebied en gif van het vogelbekdier
+
+Het vogelbekdier is een cloacadier: een zoogdier dat eieren legt. In het Engels heet het *platypus*, in het Spaans *ornitorrinco* en in het Frans *ornithorynque*.
+
+Volwassen mannetjes zijn 40–63 cm lang van de snavelpunt tot de staartpunt en wegen 0,8–3,0 kg. Volwassen vrouwtjes zijn 37–55 cm lang en wegen 0,6–1,7 kg. Dieren in het koudere zuiden van het verspreidingsgebied zijn meestal groter dan die in het noorden. Er zijn leeftijden tot 24 jaar in het wild en 30 jaar in gevangenschap vastgelegd.
+
+De soort leeft alleen in Oost-Australië, in zoetwaterrivieren, beken en meren van Queensland, New South Wales, Victoria en Tasmanië, met een geïntroduceerde populatie op Kangaroo Island. Het eet larven van waterinsecten, rivierkreeften en garnalen. Tijdens het duiken sluit het ogen en oren en vindt het prooi met elektroreceptoren in de snavel.
+
+Volwassen mannetjes hebben aan elke achterenkel een spoor die verbonden is met een gifklier. Het gif is voor zover bekend niet dodelijk voor mensen, maar veroorzaakt hevige pijn en zwelling die weken kan aanhouden. Mannetjes maken het vooral in de paartijd aan, en het dient vermoedelijk vooral tegen rivaliserende mannetjes.
 
 ## Bedreigingen
 

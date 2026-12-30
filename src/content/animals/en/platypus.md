@@ -19,11 +19,11 @@ quickFacts:
   - label: Scientific Name
     value: Ornithorhynchus anatinus
   - label: Length
-    value: About 40–50 cm including the tail
+    value: Males 40–63 cm, females 37–55 cm, from bill to tail tip
   - label: Weight
-    value: 0.7–2.4 kg
+    value: Males 0.8–3.0 kg; females 0.6–1.7 kg
   - label: Lifespan
-    value: Up to about 12–20 years
+    value: Up to 24 years in the wild and 30 years in captivity
   - label: Diet
     value: Aquatic insect larvae, crayfish, shrimp, and other invertebrates
   - label: Clutch Size
@@ -67,7 +67,18 @@ sources:
   - title: "A national assessment of the conservation status of the platypus"
     url: https://www.unsw.edu.au/content/dam/pdfs/science/ces/research-reports/2021-10-platypus/2021-10-platypus-1.pdf
     publisher: University of New South Wales (2021)
-lastUpdated: "2026-12-20"
+  - title: "Platypus vital statistics"
+    url: https://platypus.asn.au/platypus-vital-statistics/
+    publisher: "Australian Platypus Conservancy"
+  - title: "Platypus venom and spurs"
+    url: https://platypus.asn.au/platypus-venom-and-spurs/
+    publisher: "Australian Platypus Conservancy"
+  - title: "Platypus"
+    url: https://australian.museum/learn/animals/mammals/platypus/
+    publisher: "Australian Museum"
+seoTitle: "Platypus: Facts, Size, Venom and Where It Lives"
+seoDescription: "The platypus (Ornithorhynchus anatinus) is an egg-laying Australian mammal. How big it is, where it lives, what it eats, and why males are venomous."
+lastUpdated: "2026-12-30"
 featured: true
 ---
 
@@ -100,6 +111,16 @@ Burrows and foraging also link aquatic food webs to the riparian zone.
 Platypuses mate in late winter or spring. The female lays one to three eggs in a nesting burrow and incubates them by curling around them. Hatchlings are tiny and feed on milk that the mother secretes onto her fur, since monotremes have no nipples.
 
 Young leave the burrow after several months. The IUCN assessment uses a generation length of about 9 to 12 years.
+
+## Platypus size, habitat and venom
+
+The platypus is a monotreme: a mammal that lays eggs. In Spanish it is the *ornitorrinco*, in French the *ornithorynque*, and in Dutch the *vogelbekdier*.
+
+Adult males measure 40–63 cm from the tip of the bill to the tip of the tail and weigh 0.8–3.0 kg. Adult females measure 37–55 cm and weigh 0.6–1.7 kg. Animals in the colder south of the range tend to be larger than those in the north. Recorded lifespans reach 24 years in the wild and 30 years in captivity.
+
+The species lives only in eastern Australia, in freshwater rivers, streams and lakes of Queensland, New South Wales, Victoria and Tasmania, with an introduced population on Kangaroo Island. It feeds on aquatic insect larvae, crayfish and shrimp, diving with eyes and ears closed and locating prey with electroreceptors in the bill.
+
+Adult males have a spur on each hind ankle linked to a venom gland. The venom is not known to kill people, but it causes severe pain and swelling that can last weeks. Males produce it mainly in the breeding season, and it is thought to be used mostly against rival males.
 
 ## Threats
 

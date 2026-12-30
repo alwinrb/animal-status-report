@@ -19,11 +19,11 @@ quickFacts:
   - label: Nom scientifique
     value: Ornithorhynchus anatinus
   - label: Longueur
-    value: Environ 40–50 cm queue comprise
+    value: Mâles 40–63 cm, femelles 37–55 cm, du bec au bout de la queue
   - label: Poids
-    value: 0,7–2,4 kg
+    value: Mâles 0,8–3,0 kg ; femelles 0,6–1,7 kg
   - label: Longévité
-    value: Jusqu’à environ 12–20 ans
+    value: Jusqu’à 24 ans à l’état sauvage et 30 ans en captivité
   - label: Régime
     value: Larves d’insectes aquatiques, écrevisses, crevettes et autres invertébrés
   - label: Taille de ponte
@@ -67,7 +67,18 @@ sources:
   - title: "A national assessment of the conservation status of the platypus"
     url: https://www.unsw.edu.au/content/dam/pdfs/science/ces/research-reports/2021-10-platypus/2021-10-platypus-1.pdf
     publisher: University of New South Wales (2021)
-lastUpdated: "2026-12-20"
+  - title: "Données vitales de l’ornithorynque"
+    url: https://platypus.asn.au/platypus-vital-statistics/
+    publisher: "Australian Platypus Conservancy"
+  - title: "Venin et ergots de l’ornithorynque"
+    url: https://platypus.asn.au/platypus-venom-and-spurs/
+    publisher: "Australian Platypus Conservancy"
+  - title: "Ornithorynque"
+    url: https://australian.museum/learn/animals/mammals/platypus/
+    publisher: "Australian Museum"
+seoTitle: "Ornithorynque (platypus) : longueur, taille et habitat"
+seoDescription: "L'ornithorynque, ou platypus, est un mammifère australien qui pond des œufs. Longueur, taille, habitat, venin du mâle et statut UICN."
+lastUpdated: "2026-12-30"
 featured: true
 ---
 
@@ -100,6 +111,16 @@ Les terriers et l’alimentation relient aussi les réseaux trophiques aquatique
 Les ornithorynques s’accouplent à la fin de l’hiver ou au printemps. La femelle pond un à trois œufs dans un terrier de nidification et les incube en s’enroulant autour d’eux. Les nouveau-nés sont minuscules et se nourrissent du lait que la mère sécrète sur son pelage, car les monotrèmes n’ont pas de mamelons.
 
 Les jeunes quittent le terrier après plusieurs mois. L’évaluation de l’UICN utilise une durée de génération d’environ 9 à 12 ans.
+
+## Taille, habitat et venin de l'ornithorynque
+
+L’ornithorynque est un monotrème : un mammifère qui pond des œufs. En anglais il s’appelle *platypus*, en espagnol *ornitorrinco* et en néerlandais *vogelbekdier*.
+
+Les mâles adultes mesurent 40 à 63 cm de la pointe du bec au bout de la queue et pèsent 0,8 à 3,0 kg. Les femelles adultes mesurent 37 à 55 cm et pèsent 0,6 à 1,7 kg. Les animaux du sud, plus froid, sont généralement plus grands que ceux du nord. Des longévités allant jusqu’à 24 ans à l’état sauvage et 30 ans en captivité ont été enregistrées.
+
+L’espèce ne vit que dans l’est de l’Australie, dans les rivières, ruisseaux et lacs d’eau douce du Queensland, de la Nouvelle-Galles du Sud, du Victoria et de la Tasmanie, avec une population introduite sur l’île Kangourou. Il se nourrit de larves d’insectes aquatiques, d’écrevisses et de crevettes. En plongée, il ferme les yeux et les oreilles et repère ses proies grâce aux électrorécepteurs du bec.
+
+Les mâles adultes portent sur chaque cheville arrière un ergot relié à une glande à venin. Ce venin n’est pas connu pour tuer l’homme, mais il provoque une douleur intense et un gonflement qui peuvent durer des semaines. Les mâles le produisent surtout pendant la saison de reproduction, et il servirait principalement contre les mâles rivaux.
 
 ## Menaces
 
