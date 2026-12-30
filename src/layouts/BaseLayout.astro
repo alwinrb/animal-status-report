@@ -28,6 +28,7 @@ interface Props {
   lang?: Lang;
   showAd?: boolean;
   jsonLd?: JsonLd | JsonLd[];
+  appendSiteName?: boolean;
 }
 
 const {
@@ -39,6 +40,7 @@ const {
   lang = getLangFromPath(Astro.url.pathname),
   showAd = false,
   jsonLd,
+  appendSiteName = true,
 } = Astro.props;
 
 const adsensePublisherReady = hasAdSensePublisherId();
@@ -50,7 +52,9 @@ const localizedCanonical = localizePath(canonicalPath, lang);
 const canonicalUrl = new URL(localizedCanonical, siteUrl).toString();
 const fullOgImage = new URL(ogImage, siteUrl).toString();
 const metaDescription = trimMetaDescription(description);
-const fullTitle = title.includes('Animal Status Report') ? title : `${title} | Animal Status Report`;
+const fullTitle = !appendSiteName || title.includes('Animal Status Report')
+  ? title
+  : `${title} | Animal Status Report`;
 const jsonLdPayload = jsonLd ? serializeJsonLd(jsonLd) : undefined;
 const currentPath = Astro.url.pathname;
 const barePath = stripLangPrefix(currentPath);

@@ -19,11 +19,11 @@ quickFacts:
   - label: Nombre científico
     value: Ornithorhynchus anatinus
   - label: Longitud
-    value: Unos 40–50 cm incluida la cola
+    value: Machos 40–63 cm, hembras 37–55 cm, del pico a la punta de la cola
   - label: Peso
-    value: 0,7–2,4 kg
+    value: Machos 0,8–3,0 kg; hembras 0,6–1,7 kg
   - label: Esperanza de vida
-    value: Hasta unos 12–20 años
+    value: Hasta 24 años en libertad y 30 años en cautividad
   - label: Dieta
     value: Larvas de insectos acuáticos, cangrejos de río, camarones y otros invertebrados
   - label: Tamaño de puesta
@@ -67,7 +67,18 @@ sources:
   - title: "A national assessment of the conservation status of the platypus"
     url: https://www.unsw.edu.au/content/dam/pdfs/science/ces/research-reports/2021-10-platypus/2021-10-platypus-1.pdf
     publisher: University of New South Wales (2021)
-lastUpdated: "2026-12-20"
+  - title: "Datos vitales del ornitorrinco"
+    url: https://platypus.asn.au/platypus-vital-statistics/
+    publisher: "Australian Platypus Conservancy"
+  - title: "Veneno y espolones del ornitorrinco"
+    url: https://platypus.asn.au/platypus-venom-and-spurs/
+    publisher: "Australian Platypus Conservancy"
+  - title: "Ornitorrinco"
+    url: https://australian.museum/learn/animals/mammals/platypus/
+    publisher: "Australian Museum"
+seoTitle: "Ornitorrinco (platypus): qué es, dónde vive y tamaño"
+seoDescription: "El ornitorrinco, o platypus, es un mamífero australiano que pone huevos. Dónde vive, cuánto mide, qué come y por qué el macho es venenoso."
+lastUpdated: "2026-12-30"
 featured: true
 ---
 
@@ -100,6 +111,16 @@ Las madrigueras y el forrajeo también vinculan las redes tróficas acuáticas c
 Los ornitorrincos se aparean a finales del invierno o en primavera. La hembra pone de uno a tres huevos en una madriguera de nidificación y los incuba enrollándose alrededor de ellos. Las crías eclosionadas son diminutas y se alimentan de leche que la madre secreta sobre su pelaje, ya que los monotremas no tienen pezones.
 
 Los jóvenes abandonan la madriguera al cabo de varios meses. La evaluación de la UICN utiliza una duración de generación de unos 9 a 12 años.
+
+## Tamaño, hábitat y veneno del ornitorrinco
+
+El ornitorrinco es un monotrema: un mamífero que pone huevos. En inglés se llama *platypus*, en neerlandés *vogelbekdier* y en francés *ornithorynque*.
+
+Los machos adultos miden 40–63 cm desde la punta del pico hasta la punta de la cola y pesan 0,8–3,0 kg. Las hembras adultas miden 37–55 cm y pesan 0,6–1,7 kg. Los animales del sur, más frío, suelen ser más grandes que los del norte. Se han registrado edades de hasta 24 años en libertad y 30 años en cautividad.
+
+La especie vive solo en el este de Australia, en ríos, arroyos y lagos de agua dulce de Queensland, Nueva Gales del Sur, Victoria y Tasmania, con una población introducida en la isla Canguro. Se alimenta de larvas de insectos acuáticos, cangrejos de río y camarones. Al bucear cierra los ojos y los oídos y localiza a las presas con los electrorreceptores del pico.
+
+Los machos adultos tienen un espolón en cada tobillo trasero conectado a una glándula venenosa. No se sabe que el veneno mate a las personas, pero causa un dolor intenso y una hinchazón que pueden durar semanas. Los machos lo producen sobre todo en la época de cría, y se cree que sirve principalmente contra machos rivales.
 
 ## Amenazas
 

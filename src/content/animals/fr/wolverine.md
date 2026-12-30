@@ -25,7 +25,7 @@ quickFacts:
 - label: Poids
   value: En général 10–20 kg ; les mâles sont plus grands que les femelles
 - label: Longévité
-  value: Souvent 8–13 ans à l’état sauvage
+  value: Souvent environ 5–7 ans à l’état sauvage ; certains atteignent environ 13
 - label: Régime alimentaire
   value: Charognes, rongeurs, lièvres et parfois des proies plus grandes
 - label: Taille de la portée
@@ -69,7 +69,18 @@ sources:
 - title: Gulo gulo (Wolverine) — Europe IUCN Red List Assessment
   url: https://www.iucnredlist.org/species/9561/216872666
   publisher: IUCN Red List of Threatened Species (Andrén, 2025)
-lastUpdated: '2026-12-21'
+- title: Glouton nord-américain (Gulo gulo luscus)
+  url: https://www.fws.gov/species/north-american-wolverine-gulo-gulo-luscus
+  publisher: U.S. Fish & Wildlife Service
+- title: Gulo gulo — Fire Effects Information System
+  url: https://research.fs.usda.gov/feis/species-reviews/gugu
+  publisher: USDA Forest Service
+- title: Gulo gulo (glouton)
+  url: https://animaldiversity.org/accounts/Gulo_gulo/
+  publisher: Animal Diversity Web, University of Michigan
+seoTitle: "Glouton (wolverine) : l'animal, taille et habitat"
+seoDescription: "Le wolverine est le glouton (Gulo gulo), le plus grand mustélidé terrestre. À quoi il ressemble, où il vit, ce qu'il mange et son statut UICN."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -100,6 +111,14 @@ En tant que charognard et prédateur, le glouton aide à recycler les carcasses 
 Les femelles mettent généralement bas dans des tunnels de neige ou des sites abrités et donnent naissance à deux ou trois jeunes à la fin de l’hiver. Les jeunes restent avec la mère pendant leur premier été et se dispersent plus tard. La durée de génération est estimée à environ 7 ans dans l’évaluation mondiale.
 
 Les taux de reproduction sont faibles, de sorte que les populations se rétablissent lentement d’une mortalité supplémentaire.
+
+## Quel animal est le wolverine ?
+
+Le wolverine est un animal réel : *Gulo gulo*, en français **glouton**, le plus grand mustélidé terrestre. Son nom anglais est aussi celui d’un personnage de bande dessinée et de cinéma, d’où les recherches « wolverine animal ». En espagnol il s’appelle *glotón*, en néerlandais *veelvraat*.
+
+Il a un corps trapu, un peu comme un petit ours, une queue touffue, une tête large et de grandes pattes. Pour la sous-espèce nord-américaine, le U.S. Fish and Wildlife Service indique 12–18 kg pour les mâles adultes et 8–12 kg pour les femelles adultes. Ses mâchoires lui permettent de manger de la viande gelée et de broyer les os de grands ongulés comme les cerfs, les caribous et les élans. Il vit dans la forêt boréale, la toundra et les montagnes du nord de l’Eurasie et de l’Amérique du Nord, et il est le plus souvent solitaire.
+
+À l’état sauvage, les gloutons vivent souvent seulement environ 5–7 ans, même si certains atteignent environ 13 ans.
 
 ## Menaces
 

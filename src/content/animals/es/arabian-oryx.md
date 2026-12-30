@@ -68,7 +68,12 @@ sources:
   - title: "Sei whale and Arabian oryx recoveries highlight conservation wins – IUCN Red List"
     url: https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red
     publisher: IUCN (3 December 2026)
-lastUpdated: "2026-12-20"
+  - title: "Órix de Arabia"
+    url: https://www.ead.gov.ae/en/Discover-Our-Biodiversity/Mammals/Arabian-oryx
+    publisher: "Environment Agency – Abu Dhabi"
+seoTitle: "Órix de Arabia: el antílope blanco del desierto que regresó"
+seoDescription: "El órix de Arabia desapareció de la naturaleza en los años 70 y regresó gracias a la reintroducción. Características, hábitat y estado: Casi amenazado."
+lastUpdated: "2026-12-30"
 featured: true
 ---
 
@@ -101,6 +106,12 @@ Su recuperación también sostiene programas de guardas, la protección del háb
 Las hembras suelen dar a luz a una sola cría tras una gestación de unos ocho a nueve meses. Las crías pueden ponerse en pie poco después del nacimiento y se mantienen cerca de la manada. La evaluación de la UICN utiliza una duración de generación de 5,8 años.
 
 Como la población silvestre mundial sigue siendo pequeña y está repartida entre sitios aislados, cada nacimiento exitoso importa tanto para la diversidad genética como para el número de individuos.
+
+## Cómo regresó el órix de Arabia
+
+A comienzos de la década de 1970, la caza había eliminado a los últimos órices de Arabia salvajes. Después de que la especie desapareciera de la naturaleza, el jeque Zayed bin Sultan Al Nahyan, fundador de los Emiratos Árabes Unidos, impulsó un programa de conservación que ayudó a mantenerla en cautividad. Las primeras reintroducciones comenzaron en Omán en 1982, seguidas por Arabia Saudí, Israel y los EAU. Hoy viven poblaciones reintroducidas que cumplen los criterios en esos cuatro países, y en diciembre de 2026 la UICN pasó la especie de Vulnerable a Casi amenazado.
+
+El órix está adaptado a la vida en el desierto, con un pelaje blanco, pezuñas anchas para la arena blanda y cuernos largos y casi rectos que llevan ambos sexos.
 
 ## Amenazas
 

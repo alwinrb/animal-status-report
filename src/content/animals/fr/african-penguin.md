@@ -68,7 +68,12 @@ sources:
   - title: "African Penguin on the Brink of Extinction"
     url: https://www.birdlife.org/news/2024/11/20/african-penguin-on-the-brink-of-extinction/
     publisher: BirdLife International (20 November 2024)
-lastUpdated: "2026-12-22"
+  - title: "Manchot du Cap"
+    url: https://www.birdlife.org.za/red-list/african-penguin/
+    publisher: "BirdLife South Africa"
+seoTitle: "Manchot du Cap : où vit le manchot d'Afrique ?"
+seoDescription: "Le manchot du Cap, ou manchot africain, ne niche qu'en Namibie et en Afrique du Sud. Où il vit, comment le reconnaître et pourquoi il est en danger critique."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -99,6 +104,14 @@ En tant qu’oiseau marin plongeur en poursuite, le manchot du Cap est un préda
 Les couples pondent généralement deux œufs. Les deux parents incubent, puis gardent et nourrissent les poussins. La reproduction peut avoir lieu à différents moments de l’année selon la colonie. La pénurie de nourriture réduit le succès reproducteur et peut amener les adultes à sauter une saison de reproduction.
 
 L’évaluation de 2024 a utilisé des dénombrements récents de colonies et des tendances projetées sur trois générations.
+
+## Où vivent les manchots du Cap ?
+
+Le manchot du Cap se reproduit uniquement en Namibie et en Afrique du Sud. Les colonies se trouvent sur des îles et sur quelques sites continentaux, et les oiseaux se nourrissent dans le courant du Benguela. Parmi les colonies continentales connues figurent Boulders Beach, près du Cap, et Stony Point. On l’appelle aussi manchot africain.
+
+C’est un manchot de taille moyenne, d’environ 60 à 70 cm, avec une bande noire sur la poitrine et une tache de peau rose au-dessus de chaque œil.
+
+Les dénombrements de 2023 ont trouvé environ 9 900 couples nicheurs. En 2024, l’UICN a classé l’espèce En danger critique après un déclin très rapide, dû surtout au manque de nourriture.
 
 ## Menaces
 

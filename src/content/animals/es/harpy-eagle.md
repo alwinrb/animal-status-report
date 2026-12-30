@@ -65,7 +65,12 @@ sources:
   - title: "Harpia harpyja (Harpy Eagle) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/22695998/197957213
     publisher: IUCN Red List of Threatened Species (BirdLife International, 2021)
-lastUpdated: "2026-12-20"
+  - title: "Águila harpía"
+    url: https://peregrinefund.org/projects/harpy-eagle
+    publisher: "The Peregrine Fund"
+seoTitle: "Águila harpía: una de las águilas más grandes, con garras enormes"
+seoDescription: "El águila harpía (Harpia harpyja) es una de las águilas más grandes y poderosas, con garras del tamaño de las de un oso grizzly. Tamaño, presas y estado."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -96,6 +101,12 @@ Como depredador superior del dosel, el águila harpía captura perezosos, monos 
 La hembra suele poner uno o dos huevos, pero las parejas suelen criar un solo polluelo. La incubación dura unas ocho semanas, y el ave joven puede seguir dependiendo muchos meses. Los intentos de cría suelen espaciarse dos o más años. La evaluación de la UICN utiliza una duración de generación de 20 años, de modo que tres generaciones abarcan unos 60 años.
 
 Esa reproducción lenta significa que la supervivencia de los adultos y la protección de los árboles de nido importan más que breves picos de éxito reproductor.
+
+## ¿Cómo de grande y fuerte es el águila harpía?
+
+El águila harpía es una de las águilas más grandes y poderosas. The Peregrine Fund describe garras del tamaño de las de un oso grizzly, y señala que el ave levanta con frecuencia presas de más de 15 libras (unos 7 kg), a veces tan pesadas como la propia águila. La envergadura es de unos 1,8–2,2 m, y las hembras, de hasta unos 9 kg, son mucho más pesadas que los machos.
+
+Caza perezosos, monos y otros animales de tamaño medio en el dosel de la selva tropical de tierras bajas, desde el sur de México hasta el norte de Argentina. La UICN la clasifica como Vulnerable por la pérdida de bosque y la caza.
 
 ## Amenazas
 

@@ -66,7 +66,12 @@ sources:
   - title: "Birgus latro (Coconut Crab) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/2811/126813586
     publisher: IUCN Red List of Threatened Species (Cumberlidge, 2020)
-lastUpdated: "2026-12-22"
+  - title: "A Mighty Claw : force de pince du crabe de cocotier"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5120803/
+    publisher: "Oka, Tomita et Miyamoto, PLOS ONE (2016)"
+seoTitle: "Crabe de cocotier : où il vit, ce qu'il mange et sa taille"
+seoDescription: "Le crabe de cocotier (Birgus latro) est le plus grand arthropode terrestre. Où il vit, ce qu'il mange, sa taille et pourquoi il est Vulnérable."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -95,6 +100,14 @@ Les crabes de cocotier sont d’importants nécrophages et prédateurs de graine
 ## Reproduction et cycle de vie
 
 L’accouplement a lieu à terre. Les femelles portent les œufs puis libèrent les larves dans la mer. Les larves passent environ quatre à six semaines dans l’océan avant de s’installer et de gagner la terre. Les juvéniles peuvent utiliser des coquilles un temps, puis les abandonner. La croissance est lente, et les adultes peuvent vivre des décennies.
+
+## Où vit le crabe de cocotier et que mange-t-il ?
+
+Le crabe de cocotier vit sur les îles tropicales des océans Indien et Pacifique, de la côte est de l’Afrique à l’Indonésie, la Micronésie, la Mélanésie et la Polynésie, jusqu’à Pitcairn à l’est. Les adultes vivent sur terre, généralement à quelques kilomètres de la mer, dans les forêts côtières, sur les rivages rocheux et à l’intérieur des îles, du niveau de la mer jusqu’à environ 300 m.
+
+Il mange des fruits, des noix et des graines, y compris les noix de coco, qu’il peut ouvrir avec ses pinces, et il se nourrit aussi de charognes. Une étude de 2016 publiée dans *PLOS ONE* a mesuré des forces de pince allant jusqu’à 1 765 newtons chez des crabes sauvages et estimé environ 3 300 newtons pour un crabe de 4 kg, plus que la morsure de la plupart des prédateurs terrestres. Les grands adultes peuvent dépasser 4 kg et atteindre environ un mètre d’envergure entre les pattes.
+
+L’UICN classe l’espèce Vulnérable, surtout à cause de la capture pour la consommation, de la perte d’habitat et des prédateurs introduits.
 
 ## Menaces
 

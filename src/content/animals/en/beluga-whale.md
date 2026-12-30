@@ -23,7 +23,7 @@ quickFacts:
   - label: Weight
     value: About 700–1,600 kg
   - label: Lifespan
-    value: Several decades
+    value: Up to about 90 years
   - label: Diet
     value: Fish, squid, shrimp, and other marine prey
   - label: Calving
@@ -67,7 +67,12 @@ sources:
   - title: "Delphinapterus leucas Cook Inlet subpopulation — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/61442/50384653
     publisher: IUCN Red List of Threatened Species (Lowry, Hobbs & O’Corry-Crowe, 2019)
-lastUpdated: "2026-12-22"
+  - title: "Beluga Whale"
+    url: https://www.fisheries.noaa.gov/species/beluga-whale
+    publisher: "NOAA Fisheries"
+seoTitle: "Beluga Whale: The White Whale of the Arctic"
+seoDescription: "The beluga (Delphinapterus leucas) is the white whale of the Arctic. What it is, where it lives, what it eats, and how many remain."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -96,6 +101,14 @@ Belugas are predators of fish and invertebrates in Arctic food webs and are them
 ## Reproduction & Life Cycle
 
 Females usually give birth to a single calf. Calves nurse for more than a year and stay with the mother. The IUCN assessment estimated that about 68% of individuals in a pristine population would be mature, and used that value to derive about 136,000 mature individuals from a total of about 200,000.
+
+## Beluga: whale or dolphin, and how many are there?
+
+The beluga is a toothed whale. NOAA Fisheries places *Delphinapterus leucas* in the family Monodontidae. The genus name means “dolphin without a fin,” which is why some people call it a dolphin, but it is not a member of the oceanic dolphin family. In Spanish the usual name is *ballena beluga*.
+
+Belugas live in Arctic and subarctic waters off Alaska, Canada, Greenland and Russia, including coastal bays, estuaries and waters among sea ice. They eat fish such as salmon, cod and herring, and invertebrates such as squid and shrimp.
+
+The 2017 IUCN assessment estimated about 136,000 mature individuals worldwide, with total abundance likely above 200,000. NOAA Fisheries lists a lifespan of up to about 90 years.
 
 ## Threats
 

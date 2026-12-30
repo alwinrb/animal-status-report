@@ -25,7 +25,7 @@ quickFacts:
 - label: Peso
   value: Por lo general 10–20 kg; los machos son mayores que las hembras
 - label: Esperanza de vida
-  value: A menudo 8–13 años en libertad
+  value: A menudo unos 5–7 años en libertad; algunos llegan a unos 13
 - label: Dieta
   value: Carroña, roedores, liebres y a veces presas mayores
 - label: Tamaño de la camada
@@ -69,7 +69,18 @@ sources:
 - title: Gulo gulo (Wolverine) — Europe IUCN Red List Assessment
   url: https://www.iucnredlist.org/species/9561/216872666
   publisher: IUCN Red List of Threatened Species (Andrén, 2025)
-lastUpdated: '2026-12-21'
+- title: Glotón norteamericano (Gulo gulo luscus)
+  url: https://www.fws.gov/species/north-american-wolverine-gulo-gulo-luscus
+  publisher: U.S. Fish & Wildlife Service
+- title: Gulo gulo — Fire Effects Information System
+  url: https://research.fs.usda.gov/feis/species-reviews/gugu
+  publisher: USDA Forest Service
+- title: Gulo gulo (glotón)
+  url: https://animaldiversity.org/accounts/Gulo_gulo/
+  publisher: Animal Diversity Web, University of Michigan
+seoTitle: "Glotón (wolverine): el animal, características y hábitat"
+seoDescription: "El wolverine es el glotón (Gulo gulo), el mayor mustélido terrestre. Cómo es este animal, dónde vive, qué come y su estado según la UICN."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -100,6 +111,14 @@ Como carroñero y depredador, el glotón ayuda a reciclar carroña y puede influ
 Las hembras suelen criar en túneles de nieve o lugares resguardados y paren dos o tres crías a finales del invierno. Las crías permanecen con la madre durante su primer verano y se dispersan más tarde. La duración de generación se estima en unos 7 años en la evaluación mundial.
 
 Las tasas reproductivas son bajas, por lo que las poblaciones se recuperan despacio de una mortalidad adicional.
+
+## ¿Qué animal es el wolverine?
+
+El wolverine es un animal real: *Gulo gulo*, en español **glotón**, el mayor miembro terrestre de la familia de los mustélidos. El nombre inglés coincide con el de un personaje de cómic y de cine, por eso mucha gente busca «wolverine animal». En neerlandés se llama *veelvraat* y en francés *glouton*.
+
+Tiene un cuerpo robusto, parecido al de un oso pequeño, cola espesa, cabeza ancha y patas grandes. Para la subespecie norteamericana, el Servicio de Pesca y Vida Silvestre de Estados Unidos indica 12–18 kg en los machos adultos y 8–12 kg en las hembras adultas. Sus mandíbulas le permiten comer carne congelada y triturar huesos de grandes ungulados como ciervos, caribúes y alces. Vive en bosques boreales, tundra y montañas del norte de Eurasia y Norteamérica, y suele ser solitario.
+
+En libertad, los glotones suelen vivir solo unos 5–7 años, aunque algunos llegan a unos 13.
 
 ## Amenazas
 

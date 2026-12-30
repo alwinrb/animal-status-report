@@ -64,7 +64,15 @@ sources:
   - title: "Dendroaspis polylepis (Black Mamba) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/177584/15627370
     publisher: IUCN Red List of Threatened Species (Branch et al., 2021)
-lastUpdated: "2026-12-23"
+  - title: "Serpent terrestre le plus rapide"
+    url: https://www.guinnessworldrecords.com/world-records/70269-fastest-land-snake
+    publisher: "Guinness World Records"
+  - title: "Dendroaspis polylepis (mamba noir)"
+    url: https://animaldiversity.org/accounts/Dendroaspis_polylepis/
+    publisher: "Animal Diversity Web, University of Michigan"
+seoTitle: "Black mamba (mamba noir) : danger, vitesse et taille"
+seoDescription: "Le black mamba, ou mamba noir (Dendroaspis polylepis), est un serpent venimeux d'Afrique. Danger, vitesse, taille, habitat et statut UICN."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -87,6 +95,14 @@ En tant que prédateur de rongeurs et d’autres petits vertébrés, le mamba ai
 ## Reproduction et cycle de vie
 
 Les femelles pondent des œufs dans des sites chauds et humides tels que troncs creux ou termitières. Les nouveau-nés sont venimeux dès la naissance. Les données de reproduction à l’échelle de l’aire restent limitées.
+
+## Le mamba noir (black mamba) est-il dangereux, et à quelle vitesse se déplace-t-il ?
+
+Le mamba noir, appelé *black mamba* en anglais, doit son nom à l’intérieur sombre de sa bouche ; le corps est olive à gris-brun. Les adultes atteignent souvent 2 à 3 m, et les grands individus peuvent dépasser 4 m.
+
+Le Guinness World Records classe le mamba noir comme le serpent terrestre le plus rapide, avec 16 à 19 km/h sur de courtes distances en terrain plat. Il cherche généralement à fuir. Acculé, il peut dresser l’avant du corps, déployer un capuchon étroit et ouvrir la gueule pour montrer l’intérieur sombre.
+
+Son venin est très puissant, et une morsure peut tuer une personne. Une morsure est une urgence médicale qui nécessite une prise en charge hospitalière rapide et un sérum antivenimeux. La plupart des morsures surviennent lorsque le serpent est surpris ou ne peut pas s’échapper.
 
 ## Menaces
 

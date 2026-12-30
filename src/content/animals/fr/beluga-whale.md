@@ -23,7 +23,7 @@ quickFacts:
   - label: Poids
     value: Environ 700–1 600 kg
   - label: Longévité
-    value: Plusieurs décennies
+    value: Jusqu’à environ 90 ans
   - label: Régime
     value: Poissons, calmars, crevettes et autres proies marines
   - label: Mise bas
@@ -67,7 +67,12 @@ sources:
   - title: "Delphinapterus leucas Cook Inlet subpopulation — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/61442/50384653
     publisher: IUCN Red List of Threatened Species (Lowry, Hobbs & O’Corry-Crowe, 2019)
-lastUpdated: "2026-12-22"
+  - title: "Béluga"
+    url: https://www.fisheries.noaa.gov/species/beluga-whale
+    publisher: "NOAA Fisheries"
+seoTitle: "Béluga : la baleine blanche de l'Arctique"
+seoDescription: "Le béluga (Delphinapterus leucas) est la baleine blanche de l'Arctique. Ce qu'il est, où il vit, ce qu'il mange et combien il en reste."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -96,6 +101,14 @@ Les bélugas sont des prédateurs de poissons et d’invertébrés dans les rés
 ## Reproduction et cycle de vie
 
 Les femelles mettent généralement bas un seul petit. Les petits tètent plus d’un an et restent avec la mère. L’évaluation de l’UICN a estimé qu’environ 68 % des individus d’une population intacte seraient matures, et a utilisé cette valeur pour dériver environ 136 000 individus matures à partir d’un total d’environ 200 000.
+
+## Béluga : baleine ou dauphin, et combien en reste-t-il ?
+
+Le béluga est une baleine à dents, un cétacé odontocète. NOAA Fisheries le classe dans la famille des Monodontidae. Le nom de genre signifie « dauphin sans nageoire », d’où l’habitude de l’appeler parfois dauphin, mais il n’appartient pas à la famille des dauphins océaniques. En espagnol, le nom courant est *ballena beluga*.
+
+Les bélugas vivent dans les eaux arctiques et subarctiques au large de l’Alaska, du Canada, du Groenland et de la Russie, y compris les baies côtières, les estuaires et les zones de banquise. Ils mangent des poissons comme le saumon, la morue et le hareng, ainsi que des invertébrés comme les calmars et les crevettes.
+
+L’évaluation de l’UICN de 2017 estimait environ 136 000 individus matures dans le monde, avec une abondance totale probablement supérieure à 200 000. NOAA Fisheries indique une longévité pouvant atteindre environ 90 ans.
 
 ## Menaces
 

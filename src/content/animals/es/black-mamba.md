@@ -64,7 +64,15 @@ sources:
   - title: "Dendroaspis polylepis (Black Mamba) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/177584/15627370
     publisher: IUCN Red List of Threatened Species (Branch et al., 2021)
-lastUpdated: "2026-12-23"
+  - title: "Serpiente terrestre más rápida"
+    url: https://www.guinnessworldrecords.com/world-records/70269-fastest-land-snake
+    publisher: "Guinness World Records"
+  - title: "Dendroaspis polylepis (mamba negra)"
+    url: https://animaldiversity.org/accounts/Dendroaspis_polylepis/
+    publisher: "Animal Diversity Web, University of Michigan"
+seoTitle: "Mamba negra (black mamba): veneno, velocidad y tamaño"
+seoDescription: "La mamba negra, o black mamba (Dendroaspis polylepis), es una serpiente venenosa de África. Veneno, velocidad, tamaño, hábitat y estado UICN."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -87,6 +95,14 @@ Como depredadora de roedores y otros pequeños vertebrados, la mamba ayuda a reg
 ## Reproducción y ciclo de vida
 
 Las hembras ponen huevos en sitios cálidos y húmedos como troncos huecos o termiteros. Las crías son venenosas desde el nacimiento. Los datos de reproducción a escala del área siguen siendo limitados.
+
+## ¿Cómo de peligrosa y rápida es la mamba negra?
+
+La mamba negra, llamada *black mamba* en inglés, debe su nombre al interior oscuro de la boca; el cuerpo es de color oliva a gris parduzco. Los adultos suelen medir 2–3 m, y los ejemplares grandes pueden superar los 4 m.
+
+Guinness World Records considera a la mamba negra la serpiente terrestre más rápida, con 16–19 km/h en carreras cortas sobre terreno llano. Normalmente intenta escapar. Si se ve acorralada, puede levantar la parte delantera del cuerpo, extender una capucha estrecha y abrir la boca para mostrar el interior oscuro.
+
+El veneno es muy potente y una mordedura puede matar a una persona. Una mordedura es una emergencia médica que requiere atención hospitalaria urgente y suero antiofídico. La mayoría de las mordeduras ocurren cuando la serpiente es sorprendida o no puede huir.
 
 ## Amenazas
 

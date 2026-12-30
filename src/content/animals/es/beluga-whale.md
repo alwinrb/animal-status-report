@@ -23,7 +23,7 @@ quickFacts:
   - label: Peso
     value: Unos 700–1.600 kg
   - label: Esperanza de vida
-    value: Varias décadas
+    value: Hasta unos 90 años
   - label: Dieta
     value: Peces, calamar, camarón y otras presas marinas
   - label: Parto
@@ -67,7 +67,12 @@ sources:
   - title: "Delphinapterus leucas Cook Inlet subpopulation — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/61442/50384653
     publisher: IUCN Red List of Threatened Species (Lowry, Hobbs & O’Corry-Crowe, 2019)
-lastUpdated: "2026-12-22"
+  - title: "Ballena beluga"
+    url: https://www.fisheries.noaa.gov/species/beluga-whale
+    publisher: "NOAA Fisheries"
+seoTitle: "Beluga: la ballena blanca del Ártico, hábitat y población"
+seoDescription: "La beluga (Delphinapterus leucas) es la ballena blanca del Ártico. Qué es, dónde vive, qué come y cuántas belugas quedan según la UICN."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -96,6 +101,14 @@ Las belugas son depredadoras de peces e invertebrados en las redes tróficas ár
 ## Reproducción y ciclo de vida
 
 Las hembras suelen dar a luz una sola cría. Las crías maman más de un año y permanecen con la madre. La evaluación de la UICN estimó que alrededor del 68% de los individuos de una población prístina serían maduros, y usó ese valor para derivar unos 136.000 individuos maduros a partir de un total de unos 200.000.
+
+## Beluga: ¿ballena o delfín, y cuántas hay?
+
+La beluga es una ballena dentada, un cetáceo odontoceto. NOAA Fisheries la sitúa en la familia Monodontidae. El nombre del género significa «delfín sin aleta», por eso a veces se la llama delfín, pero no pertenece a la familia de los delfines oceánicos. El nombre habitual en esta página es ballena beluga.
+
+Las belugas viven en aguas árticas y subárticas frente a Alaska, Canadá, Groenlandia y Rusia, incluidas bahías costeras, estuarios y zonas de hielo marino. Comen peces como salmón, bacalao y arenque, e invertebrados como calamar y camarón.
+
+La evaluación de la UICN de 2017 estimó unos 136.000 individuos maduros en el mundo, con una abundancia total probablemente superior a 200.000. NOAA Fisheries indica una esperanza de vida de hasta unos 90 años.
 
 ## Amenazas
 

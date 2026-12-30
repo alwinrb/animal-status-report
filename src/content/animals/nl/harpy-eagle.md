@@ -65,7 +65,12 @@ sources:
   - title: "Harpia harpyja (Harpy Eagle) — IUCN Red List Assessment"
     url: https://www.iucnredlist.org/species/22695998/197957213
     publisher: IUCN Red List of Threatened Species (BirdLife International, 2021)
-lastUpdated: "2026-12-20"
+  - title: "Harpij"
+    url: https://peregrinefund.org/projects/harpy-eagle
+    publisher: "The Peregrine Fund"
+seoTitle: "Harpij: een van de grootste arenden, met enorme klauwen"
+seoDescription: "De harpij (Harpia harpyja) is een van de grootste en sterkste arenden, met klauwen zo groot als die van een grizzlybeer. Grootte, prooi en status."
+lastUpdated: "2026-12-30"
 featured: false
 ---
 
@@ -96,6 +101,12 @@ Als toppredator van het kroondak neemt de harpij luiaards, apen en andere middel
 Het vrouwtje legt meestal één of twee eieren, maar paren brengen doorgaans één jong groot. Het broeden duurt ongeveer acht weken, en de jonge vogel kan vele maanden afhankelijk blijven. Broedpogingen liggen vaak twee of meer jaar uit elkaar. De IUCN-beoordeling gebruikt een generatielengte van 20 jaar, zodat drie generaties ongeveer 60 jaar beslaan.
 
 Die trage voortplanting betekent dat overleving van volwassen vogels en bescherming van nestbomen zwaarder wegen dan korte pieken in broedsucces.
+
+## Hoe groot en hoe sterk is de harpij?
+
+De harpij is een van de grootste en sterkste arenden. The Peregrine Fund beschrijft klauwen zo groot als die van een grizzlybeer, en schrijft dat de vogel geregeld prooien van meer dan 15 pond (ongeveer 7 kg) optilt, soms even zwaar als de arend zelf. De spanwijdte is ongeveer 1,8–2,2 m, en vrouwtjes, tot ongeveer 9 kg, zijn veel zwaarder dan mannetjes.
+
+Hij jaagt op luiaards, apen en andere middelgrote dieren in het kronendak van laaglandtropisch bos, van zuidelijk Mexico tot noordelijk Argentinië. De IUCN classificeert hem als Kwetsbaar vanwege bosverlies en jacht.
 
 ## Bedreigingen
 
