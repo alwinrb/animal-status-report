@@ -34,44 +34,40 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Scalloped_hammerhead_cocos.jpg
 ---
 
-On 10 December 2026, *Conservation Letters* published a satellite-tracking study showing that suspected pregnant female scalloped hammerhead sharks (*Sphyrna lewini*) make predictable birthing migrations from offshore islands in the Eastern Tropical Pacific toward mainland nurseries — and that many of those journeys end in likely fishing.
+Nearly one in three satellite-tagged scalloped hammerheads thought to be pregnant stopped transmitting near fishing boats or ports as they left island reserves to give birth. The finding, published on 10 December 2026, matters because this shark is already Critically Endangered, and the females carrying the next generation are leaving the few offshore places where they still gather in numbers.
 
-The paper, *Satellite Tracking Reveals Predictable Transboundary Birthing Migrations and Fishing Risk for Critically Endangered Scalloped Hammerhead Sharks*, was written by Pelayo Salinas-de-León, Jeremy Vaudo, Ilena Zanella, Andrés López-Garo, Jorge Fontes, Enric Sala, Jenifer Suarez-Moncada, and Mahmood Shivji. Lead institutions were the Save Our Seas Foundation Shark Research Centre (SOSF-SRC), the Guy Harvey Research Institute at Nova Southeastern University in Florida, USA, the Charles Darwin Foundation for the Galápagos Islands, and the Galápagos National Park Directorate in Ecuador, with collaborators from Asociación Conservacionista Misión Tiburón, the University of the Azores, and National Geographic Pristine Seas.
+The tracking work appeared in *Conservation Letters*. From 2020 through 2025, teams tagged 60 such females at the Galápagos Marine Reserve in Ecuador and at Cocos Island National Park in Costa Rica. Both sites sit in the Eastern Tropical Pacific, a stretch of ocean long treated as a last stronghold for the species. Until this study, the path from those island groups to mainland pupping grounds was poorly mapped.
 
-## Sixty sharks tagged at Galápagos and Cocos Island
+## Panama as the main pupping coast
 
-Between 2020 and 2025, researchers placed electronic satellite tracking devices on **60** suspected pregnant female scalloped hammerheads at offshore aggregation sites in the **Galápagos Marine Reserve (Ecuador)** and **Cocos Island National Park (Costa Rica)**.
+Twenty-seven of the tagged sharks swam directly toward Central and South American shores. They covered about 54 kilometres a day. Their routes ran through national waters claimed by six countries, from Mexico and Guatemala south through Panama, Colombia, Costa Rica and Ecuador, and through the high seas.
 
-**27** of the 60 sharks made direct birthing migrations toward the mainland. They travelled at an average of **54 km per day** across the exclusive economic zones of **six nations** — Ecuador, Costa Rica, Colombia, Panama, Guatemala, and Mexico — as well as international waters.
+Among the females that finished a mainland trip, 81 percent arrived at nurseries on Panama’s Pacific coast, roughly 1,500 kilometres from the Galápagos. Those arrivals lined up with a known seasonal rise in newborn scalloped hammerheads along the same shore, which supports the view that the adults were travelling there to pup.
 
-**81%** of the migrating females ended up at coastal nursery sites along the Pacific coast of **Panama**, roughly **1,500 km** from the Galápagos Marine Reserve. Their arrival coincides with a known seasonal peak in scalloped hammerhead neonates (pups) along Panama’s coast.
+Eighteen other sharks began a mainland run, then the tags fell silent before they reached the coast. The remaining animals stayed near the islands.
 
-An additional **18** sharks began moving toward the mainland, but their tracks ended before they reached the coast. The remaining sharks stayed near the islands.
+The shoreward trips clustered from January through June. Most sharks followed the underwater Cocos Ridge toward Panama. Mahmood Shivji, a co-author at Nova Southeastern University and the Save Our Seas Foundation’s shark research centre, said the repeated calendar and destination give managers a clear conservation target.
 
-## A January-to-June window, mostly along the Cocos Ridge
+On average, a tagged shark spent 47.4 percent of a migration inside a marine protected area. More than half of each journey therefore ran through water without that protection.
 
-The migrations occurred predictably between **January and June**, with most individuals following the **Cocos Ridge** toward Panama.
+## Silent tags, including inside no-take reserves
 
-Prof. Mahmood Shivji, director of the Save Our Seas Foundation Shark Research Center and Guy Harvey Research Institute at NSU Florida and a co-author of the study, said: “Two remarkable findings were the predictable timing in birthing migrations by the pregnant hammerheads, and how most of them headed to the Panama coast. This consistency in birthing migration timing and destination provides a clear target for implementing conservation measures to protect this iconic, highly endangered species.”
+Nineteen of the 60 tags stopped without warning less than 65 km from a boat or a harbour. The researchers classed those cases as likely fished. A silent tag is not proof of capture, but the last positions sat close to fishing activity.
 
-On average, tracked sharks spent less than half (**47.4%**) of their migrations inside marine protected areas.
+Seven of those suspected incidents fell inside the Galápagos reserve or Cocos Island park, both closed to shark fishing. That pattern points to illegal, unreported and unregulated fishing in waters that are supposed to be fully protected.
 
-## Likely fishing, including inside no-take reserves
+Pelayo Salinas-de-León, the lead author, said pregnant females are being hit by heavy fishing, including illegal fishing in zones meant to be fully closed, and that protection has to be coordinated across the whole region.
 
-**19** of the 60 tracking signals — nearly one-third — stopped unexpectedly within **65 km** of a fishing vessel or port. Researchers classified these cases as “likely fished”.
+The project brought together shark researchers from the Save Our Seas Foundation, Nova Southeastern University, the Charles Darwin Foundation and Galápagos park authorities, with partners in Costa Rica, the Azores and National Geographic’s Pristine Seas programme.
 
-**7** of those suspected fishing incidents occurred inside “no-take” marine protected areas — the Galápagos Marine Reserve and Cocos Island National Park — indicating Illegal, Unreported and Unregulated (IUU) fishing even inside strictly protected zones.
+## One shark that swam the other way
 
-Dr. Pelayo Salinas-de-León, lead author and a researcher with the Charles Darwin Foundation and SOSF-SRC, said: “Despite an estimated 80% global population decline, very little is known about the reproductive behavior of this beautiful, iconic species. Our study unfortunately revealed that scalloped hammerheads are being decimated by high levels of unsustainable fishing practices – including illegal fishing in areas that are meant to be completely protected – as females migrate across multiple country jurisdictions and international waters to give birth to their young. We urgently need a strategy to effectively protect the scalloped hammerhead shark, and that strategy needs to be coordinated and enforced across the entire region.”
+A separate paper in *Frontiers in Marine Science*, dated 4 December 2026, followed a single near-term pregnant female tagged at Punta Chame in Panama. She gave birth during capture. Over the next 75 days the tag logged 3,131 kilometres. After release she swam 1,675 kilometres southwest, stayed inside the Eastern Tropical Pacific Marine Corridor, and reached the Galápagos reserve, where she lingered for about two weeks near Wolf and Darwin, and also around Roca Redonda and Isabela. One animal cannot stand for the whole population, but the track shows that Panama’s coastal nursery and the island reserve are linked in both directions.
 
-## A complementary track from Panama to the Galápagos
+## Status stays Critically Endangered
 
-A complementary study published on 4 December 2026 in *Frontiers in Marine Science* adds the return direction of that connectivity. Rodríguez-Arriatti et al., in *Migration of a near-term gravid scalloped hammerhead shark (Sphyrna lewini) from a coastal nursery in Panama to the Galapagos Marine Reserve*, tracked a near-term gravid female tagged in Punta Chame, Panama. She travelled **3,131 km** over **75 days**, including a **1,675 km** southwestward journey through the Eastern Tropical Pacific Marine Corridor to the Galápagos Marine Reserve. The track further confirms two-way connectivity between Panamanian coastal nurseries and offshore island reserves.
+The scalloped hammerhead (*Sphyrna lewini*) is still Critically Endangered (A2bd) on the IUCN Red List. That assessment is dated 8 November 2018 and was published in 2019, with a Decreasing trend. The weighted global analysis estimated median declines of 76.9–97.3 percent over three generations of about 72 years. Save Our Seas Foundation reporting puts the worldwide drop at more than 80 percent over the past seven decades. Fishing for fins and meat, accidental capture, and slow breeding still drive the decline.
 
-## Conservation Status of the Scalloped Hammerhead
+The December tracking results are field findings. They do not revise the Red List. They do show that pregnant females leave island reserves on a seasonal route, spend much of that route outside protected water, and can face fishing even inside no-take zones.
 
-The scalloped hammerhead is listed as **Critically Endangered (A2bd)** on the IUCN Red List, assessed on 8 November 2018 and published in 2019, with a **Decreasing** population trend. The global population is estimated to have declined by more than 80% over the past seven decades. The IUCN weighted global analysis estimated median reductions of 76.9–97.3% over three generations of about 72 years, driven by targeted fisheries for the high-value fin trade and meat as well as bycatch, and compounded by slow reproduction.
-
-The December 2026 studies do not change that Red List listing. They show that pregnant females leave island reserves on a predictable seasonal route, spend much of that route outside marine protected areas, and face fishing risk that can extend even into no-take zones. Protection of the species therefore depends on coordinated measures across the exclusive economic zones and international waters that the sharks cross to give birth.
-
-For natural history, range, and the current Red List details, see the [Scalloped Hammerhead encyclopedia page](/animals/scalloped-hammerhead/).
+For natural history, range and the current Red List details, see the [Scalloped Hammerhead encyclopedia page](/animals/scalloped-hammerhead/).

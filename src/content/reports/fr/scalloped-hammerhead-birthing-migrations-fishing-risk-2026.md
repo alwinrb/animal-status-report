@@ -34,44 +34,40 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Scalloped_hammerhead_cocos.jpg
 ---
 
-Le 10 décembre 2026, *Conservation Letters* a publié une étude de suivi par satellite montrant que des femelles présumées gestantes de requin-marteau halicorne (*Sphyrna lewini*) effectuent des migrations de mise bas prévisibles depuis des îles du large du Pacifique oriental tropical vers des nurseries continentales — et que beaucoup de ces trajets se terminent par une pêche probable.
+Près d’un requin-marteau halicorne sur trois, parmi ceux marqués par satellite et présumés gestants, a cessé d’émettre près de bateaux de pêche ou de ports en quittant des réserves insulaires pour mettre bas. Ce résultat, publié le 10 décembre 2026, compte parce que l’espèce est déjà En danger critique, et que les femelles qui portent la génération suivante quittent les rares sites du large où elles se rassemblent encore en nombre.
 
-L’article, *Satellite Tracking Reveals Predictable Transboundary Birthing Migrations and Fishing Risk for Critically Endangered Scalloped Hammerhead Sharks*, a été rédigé par Pelayo Salinas-de-León, Jeremy Vaudo, Ilena Zanella, Andrés López-Garo, Jorge Fontes, Enric Sala, Jenifer Suarez-Moncada et Mahmood Shivji. Les institutions principales étaient le Save Our Seas Foundation Shark Research Centre (SOSF-SRC), le Guy Harvey Research Institute de la Nova Southeastern University en Floride, États-Unis, la Charles Darwin Foundation pour les îles Galápagos et la Direction du parc national des Galápagos en Équateur, avec des collaborateurs de l’Asociación Conservacionista Misión Tiburón, de l’Université des Açores et de National Geographic Pristine Seas.
+Le travail de suivi est paru dans *Conservation Letters*. De 2020 à 2025, les équipes ont marqué 60 de ces femelles dans la réserve marine des Galápagos, en Équateur, et dans le parc national de l’île Cocos, au Costa Rica. Les deux sites se trouvent dans le Pacifique oriental tropical, un secteur longtemps traité comme dernier bastion de l’espèce. Jusqu’à cette étude, le trajet entre ces groupes d’îles et les zones de mise bas continentales était mal cartographié.
 
-## Soixante requins marqués aux Galápagos et à l’île Cocos
+## Le Panama comme principale côte de mise bas
 
-Entre 2020 et 2025, les chercheurs ont placé des dispositifs électroniques de suivi par satellite sur **60** femelles présumées gestantes de requin-marteau halicorne sur des sites d’agrégation au large de la **réserve marine des Galápagos (Équateur)** et du **parc national de l’île Cocos (Costa Rica)**.
+Vingt-sept des requins marqués ont nagé directement vers les côtes d’Amérique centrale et du Sud. Ils ont parcouru environ 54 kilomètres par jour. Leurs routes ont traversé les eaux nationales de six pays, du Mexique et du Guatemala vers le sud par le Panama, la Colombie, le Costa Rica et l’Équateur, ainsi que la haute mer.
 
-**27** des 60 requins ont effectué des migrations de mise bas directes vers le continent. Ils ont parcouru en moyenne **54 km par jour** à travers les zones économiques exclusives de **six nations** — l’Équateur, le Costa Rica, la Colombie, le Panama, le Guatemala et le Mexique — ainsi que les eaux internationales.
+Parmi les femelles qui ont achevé un trajet vers le continent, 81 pour cent sont arrivées dans des nurseries de la côte pacifique du Panama, à environ 1 500 kilomètres des Galápagos. Ces arrivées ont coïncidé avec une hausse saisonnière connue de nouveau-nés de requin-marteau halicorne le long de ce même rivage, ce qui appuie l’idée que les adultes s’y rendaient pour mettre bas.
 
-**81 %** des femelles migratrices ont abouti dans des nurseries côtières le long de la côte pacifique du **Panama**, à environ **1 500 km** de la réserve marine des Galápagos. Leur arrivée coïncide avec un pic saisonnier connu de nouveau-nés (jeunes) de requin-marteau halicorne le long de la côte du Panama.
+Dix-huit autres requins ont commencé une course vers le continent, puis les balises se sont tues avant d’atteindre la côte. Les animaux restants sont restés près des îles.
 
-**18** autres requins ont commencé à se déplacer vers le continent, mais leurs traces se sont arrêtées avant d’atteindre la côte. Les requins restants sont restés près des îles.
+Les trajets vers le rivage se sont groupés de janvier à juin. La plupart des requins ont suivi la dorsale sous-marine de Cocos vers le Panama. Mahmood Shivji, coauteur à la Nova Southeastern University et au centre de recherche sur les requins de la Save Our Seas Foundation, a dit que le calendrier et la destination répétés donnent aux gestionnaires une cible claire de conservation.
 
-## Une fenêtre de janvier à juin, surtout le long de la dorsale de Cocos
+En moyenne, un requin marqué a passé 47,4 pour cent d’une migration à l’intérieur d’une aire marine protégée. Plus de la moitié de chaque trajet s’est donc déroulée dans des eaux sans cette protection.
 
-Les migrations ont eu lieu de façon prévisible entre **janvier et juin**, la plupart des individus suivant la **dorsale de Cocos** vers le Panama.
+## Des balises muettes, y compris dans des réserves sans prélèvement
 
-Le professeur Mahmood Shivji, directeur du Save Our Seas Foundation Shark Research Center et du Guy Harvey Research Institute à NSU Florida et coauteur de l’étude, a déclaré : « Deux résultats remarquables ont été le calendrier prévisible des migrations de mise bas des requins-marteaux gestants, et le fait que la plupart d’entre eux se sont dirigés vers la côte du Panama. Cette constance dans le calendrier et la destination de la migration de mise bas fournit une cible claire pour mettre en œuvre des mesures de conservation afin de protéger cette espèce emblématique, fortement menacée. »
+Dix-neuf des 60 balises se sont arrêtées sans prévenir à moins de 65 km d’un bateau ou d’un port. Les chercheurs ont classé ces cas comme pêche probable. Une balise muette ne prouve pas une capture, mais les dernières positions se trouvaient près d’une activité de pêche.
 
-En moyenne, les requins suivis ont passé moins de la moitié (**47,4 %**) de leurs migrations à l’intérieur d’aires marines protégées.
+Sept de ces incidents présumés sont tombés dans la réserve des Galápagos ou le parc de l’île Cocos, tous deux fermés à la pêche aux requins. Ce schéma indique une pêche illicite, non déclarée et non réglementée dans des eaux censées être entièrement protégées.
 
-## Pêche probable, y compris dans des réserves sans prélèvement
+Pelayo Salinas-de-León, auteur principal, a dit que les femelles gestantes subissent une pêche intense, y compris une pêche illégale dans des zones censées être entièrement fermées, et que la protection doit être coordonnée dans toute la région.
 
-**19** des 60 signaux de suivi — près d’un tiers — se sont arrêtés de façon inattendue à moins de **65 km** d’un navire de pêche ou d’un port. Les chercheurs ont classé ces cas comme « probablement pêchés ».
+Le projet a réuni des chercheurs sur les requins de la Save Our Seas Foundation, de la Nova Southeastern University, de la Charles Darwin Foundation et des autorités du parc des Galápagos, avec des partenaires au Costa Rica, aux Açores et du programme Pristine Seas de National Geographic.
 
-**7** de ces incidents de pêche présumés se sont produits à l’intérieur d’aires marines protégées « sans prélèvement » — la réserve marine des Galápagos et le parc national de l’île Cocos — ce qui indique une pêche illicite, non déclarée et non réglementée (INN) même dans des zones strictement protégées.
+## Un requin qui a nagé dans l’autre sens
 
-Le docteur Pelayo Salinas-de-León, auteur principal et chercheur à la Charles Darwin Foundation et au SOSF-SRC, a déclaré : « Malgré un déclin mondial estimé de 80 % de la population, on sait très peu de choses sur le comportement reproducteur de cette belle espèce emblématique. Notre étude a malheureusement révélé que les requins-marteaux halicornes sont décimés par des niveaux élevés de pratiques de pêche non durables — y compris la pêche illégale dans des zones censées être entièrement protégées — alors que les femelles migrent à travers plusieurs juridictions nationales et les eaux internationales pour donner naissance à leurs petits. Nous avons un besoin urgent d’une stratégie pour protéger efficacement le requin-marteau halicorne, et cette stratégie doit être coordonnée et appliquée dans toute la région. »
+Un article distinct dans *Frontiers in Marine Science*, daté du 4 décembre 2026, a suivi une seule femelle gravide presque à terme marquée à Punta Chame, au Panama. Elle a mis bas pendant la capture. Au cours des 75 jours suivants, la balise a enregistré 3 131 kilomètres. Après le relâcher, elle a nagé 1 675 kilomètres vers le sud-ouest, est restée dans le corridor marin du Pacifique tropical oriental et a atteint la réserve des Galápagos, où elle est restée environ deux semaines près de Wolf et Darwin, et aussi autour de Roca Redonda et Isabela. Un seul animal ne représente pas toute la population, mais la trace montre que la nurserie côtière panaméenne et la réserve insulaire sont reliées dans les deux sens.
 
-## Une trace complémentaire du Panama vers les Galápagos
+## Le statut reste En danger critique
 
-Une étude complémentaire publiée le 4 décembre 2026 dans *Frontiers in Marine Science* ajoute le sens inverse de cette connectivité. Rodríguez-Arriatti et al., dans *Migration of a near-term gravid scalloped hammerhead shark (Sphyrna lewini) from a coastal nursery in Panama to the Galapagos Marine Reserve*, ont suivi une femelle gravide presque à terme marquée à Punta Chame, au Panama. Elle a parcouru **3 131 km** en **75 jours**, dont un trajet de **1 675 km** vers le sud-ouest à travers le corridor marin du Pacifique tropical oriental jusqu’à la réserve marine des Galápagos. La trace confirme encore la connectivité bidirectionnelle entre les nurseries côtières panaméennes et les réserves insulaires du large.
+Le requin-marteau halicorne (*Sphyrna lewini*) reste En danger critique (A2bd) sur la Liste rouge de l’UICN. Cette évaluation est datée du 8 novembre 2018 et a été publiée en 2019, avec une tendance en diminution. L’analyse mondiale pondérée a estimé des déclins médians de 76,9–97,3 pour cent sur trois générations d’environ 72 ans. La Save Our Seas Foundation situe la baisse mondiale à plus de 80 pour cent au cours des sept dernières décennies. La pêche pour les ailerons et la viande, les captures accidentelles et une reproduction lente continuent d’entraîner le déclin.
 
-## Statut de conservation du requin-marteau halicorne
-
-Le requin-marteau halicorne est classé **En danger critique (A2bd)** sur la Liste rouge de l’UICN, évalué le 8 novembre 2018 et publié en 2019, avec une tendance de population **en diminution**. La population mondiale est estimée avoir diminué de plus de 80 % au cours des sept dernières décennies. L’analyse mondiale pondérée de l’UICN a estimé des réductions médianes de 76,9–97,3 % sur trois générations d’environ 72 ans, entraînées par les pêcheries ciblées pour le commerce d’ailerons de grande valeur et la viande ainsi que par les captures accidentelles, et aggravées par une reproduction lente.
-
-Les études de décembre 2026 ne modifient pas ce classement de la Liste rouge. Elles montrent que les femelles gestantes quittent les réserves insulaires selon une route saisonnière prévisible, passent une grande partie de ce trajet hors des aires marines protégées, et font face à un risque de pêche qui peut s’étendre même dans les zones sans prélèvement. La protection de l’espèce dépend donc de mesures coordonnées dans les zones économiques exclusives et les eaux internationales que les requins traversent pour mettre bas.
+Les résultats de suivi de décembre sont des constats de terrain. Ils ne révisent pas la Liste rouge. Ils montrent en revanche que les femelles gestantes quittent les réserves insulaires selon une route saisonnière, passent une grande partie de ce trajet hors des eaux protégées, et peuvent rencontrer la pêche même dans des zones sans prélèvement.
 
 Pour l’histoire naturelle, l’aire de répartition et les détails actuels de la Liste rouge, voir la [page encyclopédie du requin-marteau halicorne](/fr/animals/scalloped-hammerhead/).

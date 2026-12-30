@@ -34,44 +34,40 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Scalloped_hammerhead_cocos.jpg
 ---
 
-Op 10 december 2026 publiceerde *Conservation Letters* een satellietvolgstudie die aantoont dat vermoedelijk zwangere vrouwtjes van de geschulpte hamerhaai (*Sphyrna lewini*) voorspelbare geboortemigraties maken van afgelegen eilanden in de Oostelijke Tropische Stille Oceaan naar kraamgebieden aan het vasteland — en dat veel van die reizen eindigen in waarschijnlijke bevissing.
+Bijna een op de drie satellietgezenderde geschulpte hamerhaaien die vermoedelijk zwanger waren, stopte met zenden bij vissersboten of havens terwijl zij eilandreservaten verlieten om te baren. Die bevinding, gepubliceerd op 10 december 2026, telt omdat deze haai al ernstig bedreigd is, en de vrouwtjes die de volgende generatie dragen de weinige afgelegen plekken verlaten waar zij nog in groten getale samenkomen.
 
-Het artikel, *Satellite Tracking Reveals Predictable Transboundary Birthing Migrations and Fishing Risk for Critically Endangered Scalloped Hammerhead Sharks*, is geschreven door Pelayo Salinas-de-León, Jeremy Vaudo, Ilena Zanella, Andrés López-Garo, Jorge Fontes, Enric Sala, Jenifer Suarez-Moncada en Mahmood Shivji. De leidende instellingen waren het Save Our Seas Foundation Shark Research Centre (SOSF-SRC), het Guy Harvey Research Institute van Nova Southeastern University in Florida, VS, de Charles Darwin Foundation voor de Galápagoseilanden en de Galápagos National Park Directorate in Ecuador, met medewerkers van Asociación Conservacionista Misión Tiburón, de Universiteit van de Azoren en National Geographic Pristine Seas.
+Het volgonderzoek verscheen in *Conservation Letters*. Van 2020 tot en met 2025 zenderden teams 60 van zulke vrouwtjes in het Galápagos Marien Reservaat in Ecuador en in Cocos Island National Park in Costa Rica. Beide plekken liggen in de Oostelijke Tropische Stille Oceaan, een zeegebied dat lang als laatste bolwerk van de soort gold. Tot deze studie was de route van die eilandgroepen naar kraamgebieden aan het vasteland slecht in kaart gebracht.
 
-## Zestig haaien gezenderd bij de Galápagos en Cocoseiland
+## Panama als belangrijkste kust om te baren
 
-Tussen 2020 en 2025 plaatsten onderzoekers elektronische satellietzenders op **60** vermoedelijk zwangere vrouwtjes van de geschulpte hamerhaai bij verzamelplaatsen in het **Galápagos Marien Reservaat (Ecuador)** en **Cocos Island National Park (Costa Rica)**.
+Zevenentwintig van de gezenderde haaien zwommen rechtstreeks naar de kusten van Midden- en Zuid-Amerika. Zij legden ongeveer 54 kilometer per dag af. Hun routes liepen door nationale wateren van zes landen, van Mexico en Guatemala zuidwaarts via Panama, Colombia, Costa Rica en Ecuador, en door volle zee.
 
-**27** van de 60 haaien maakten rechtstreekse geboortemigraties naar het vasteland. Zij zwommen gemiddeld **54 km per dag** door de exclusieve economische zones van **zes landen** — Ecuador, Costa Rica, Colombia, Panama, Guatemala en Mexico — en door internationale wateren.
+Van de vrouwtjes die een tocht naar het vasteland voltooiden, kwam 81 procent aan bij kraamgebieden aan de Pacifische kust van Panama, ongeveer 1.500 kilometer van de Galápagos. Die aankomsten vielen samen met een bekende seizoenspiek van pasgeboren geschulpte hamerhaaien langs dezelfde kust, wat de lezing steunt dat de volwassen dieren daarheen trokken om te baren.
 
-**81%** van de migrerende vrouwtjes kwam uit bij kustkraamgebieden langs de Pacifische kust van **Panama**, ongeveer **1.500 km** van het Galápagos Marien Reservaat. Hun aankomst valt samen met een bekende seizoenspiek van pasgeboren geschulpte hamerhaaien langs de kust van Panama.
+Achttien andere haaien begonnen een tocht naar het vasteland, waarna de zenders zwegen voordat zij de kust bereikten. De overige dieren bleven bij de eilanden.
 
-Nog eens **18** haaien begonnen richting het vasteland te trekken, maar hun sporen eindigden voordat zij de kust bereikten. De overige haaien bleven bij de eilanden.
+De tochten naar de kust vielen tussen januari en juni. De meeste haaien volgden de onderzeese Cocosrug richting Panama. Mahmood Shivji, medeauteur aan Nova Southeastern University en het haaienonderzoekscentrum van de Save Our Seas Foundation, zei dat de herhaalde kalender en bestemming beheerders een duidelijk beschermingsdoel geven.
 
-## Een venster van januari tot juni, meestal langs de Cocosrug
+Gemiddeld bracht een gezenderde haai 47,4 procent van een migratie door binnen een beschermd zeegebied. Meer dan de helft van elke reis liep dus door water zonder die bescherming.
 
-De migraties vonden voorspelbaar plaats tussen **januari en juni**, waarbij de meeste dieren de **Cocosrug** volgden richting Panama.
+## Zwijgende zenders, ook in no-take-reservaten
 
-Prof. Mahmood Shivji, directeur van het Save Our Seas Foundation Shark Research Center en het Guy Harvey Research Institute aan NSU Florida en medeauteur van de studie, zei: „Twee opmerkelijke bevindingen waren de voorspelbare timing van de geboortemigraties van de zwangere hamerhaaien, en hoe de meeste van hen naar de kust van Panama trokken. Deze consistentie in timing en bestemming van de geboortemigratie biedt een duidelijk doelwit voor het invoeren van beschermingsmaatregelen om deze iconische, sterk bedreigde soort te beschermen.”
+Negentien van de 60 zenders stopten onverwacht op minder dan 65 km van een boot of een haven. De onderzoekers merkten die gevallen aan als waarschijnlijk bevist. Een zwijgende zender bewijst geen vangst, maar de laatste posities lagen dicht bij visserijactiviteit.
 
-Gemiddeld brachten de gevolgde haaien minder dan de helft (**47,4%**) van hun migraties door binnen beschermde zeegebieden.
+Zeven van die vermoedelijke incidenten vielen binnen het Galápagosreservaat of het park rond Cocoseiland, beide gesloten voor haaienvisserij. Dat patroon wijst op illegale, ongemelde en ongereguleerde visserij in wateren die volledig beschermd zouden moeten zijn.
 
-## Waarschijnlijke bevissing, ook binnen no-take-reservaten
+Pelayo Salinas-de-León, de hoofdauteur, zei dat zwangere vrouwtjes zwaar onder druk staan van visserij, inclusief illegale visserij in zones die volledig gesloten horen te zijn, en dat bescherming in de hele regio moet worden gecoördineerd.
 
-**19** van de 60 volgsignalen — bijna een derde — stopten onverwacht binnen **65 km** van een vissersvaartuig of haven. Onderzoekers classificeerden deze gevallen als „waarschijnlijk bevist”.
+Het project bracht haaienonderzoekers van de Save Our Seas Foundation, Nova Southeastern University, de Charles Darwin Foundation en de Galápagos-parkautoriteiten samen, met partners in Costa Rica, op de Azoren en van National Geographics programma Pristine Seas.
 
-**7** van die vermoedelijke visserij-incidenten vonden plaats binnen „no-take”-beschermde zeegebieden — het Galápagos Marien Reservaat en Cocos Island National Park — wat wijst op illegale, ongemelde en ongereguleerde (IUU) visserij zelfs binnen strikt beschermde zones.
+## Eén haai die de andere kant op zwom
 
-Dr. Pelayo Salinas-de-León, hoofdauteur en onderzoeker bij de Charles Darwin Foundation en SOSF-SRC, zei: „Ondanks een geschatte wereldwijde populatieafname van 80% is er zeer weinig bekend over het voortplantingsgedrag van deze mooie, iconische soort. Ons onderzoek toonde helaas aan dat geschulpte hamerhaaien worden gedecimeerd door hoge niveaus van niet-duurzame visserijpraktijken – inclusief illegale visserij in gebieden die volledig beschermd zouden moeten zijn – terwijl vrouwtjes over meerdere nationale jurisdicties en internationale wateren migreren om hun jongen te baren. We hebben dringend een strategie nodig om de geschulpte hamerhaai effectief te beschermen, en die strategie moet in de hele regio worden gecoördineerd en gehandhaafd.”
+Een apart artikel in *Frontiers in Marine Science*, gedateerd 4 december 2026, volgde één bijna voldragen zwanger vrouwtje dat bij Punta Chame in Panama was gezenderd. Zij baarde tijdens de vangst. In de volgende 75 dagen registreerde de zender 3.131 kilometer. Na vrijlating zwom zij 1.675 kilometer naar het zuidwesten, bleef binnen de Eastern Tropical Pacific Marine Corridor en bereikte het Galápagosreservaat, waar zij ongeveer twee weken bij Wolf en Darwin bleef, en ook rond Roca Redonda en Isabela. Eén dier staat niet voor de hele populatie, maar het spoor laat zien dat het Panamese kustkraamgebied en het eilandreservaat in beide richtingen verbonden zijn.
 
-## Een aanvullend spoor van Panama naar de Galápagos
+## Status blijft ernstig bedreigd
 
-Een aanvullende studie, gepubliceerd op 4 december 2026 in *Frontiers in Marine Science*, belicht de terugrichting van die verbinding. Rodríguez-Arriatti et al. volgden in *Migration of a near-term gravid scalloped hammerhead shark (Sphyrna lewini) from a coastal nursery in Panama to the Galapagos Marine Reserve* een bijna voldragen zwanger vrouwtje dat in Punta Chame, Panama, was gezenderd. Zij legde **3.131 km** af in **75 dagen**, inclusief een zuidwestelijke tocht van **1.675 km** door de Eastern Tropical Pacific Marine Corridor naar het Galápagos Marien Reservaat. Het spoor bevestigt verder de tweerichtingsverbinding tussen Panamese kustkraamgebieden en afgelegen eilandreservaten.
+De geschulpte hamerhaai (*Sphyrna lewini*) staat nog steeds als ernstig bedreigd (A2bd) op de IUCN Rode Lijst. Die beoordeling is gedateerd 8 november 2018 en werd in 2019 gepubliceerd, met een afnemende trend. De gewogen wereldanalyse schatte mediane afnames van 76,9–97,3 procent over drie generaties van ongeveer 72 jaar. Berichtgeving van de Save Our Seas Foundation zet de wereldwijde daling op meer dan 80 procent in de afgelopen zeven decennia. Visserij op vinnen en vlees, bijvangst en trage voortplanting drijven de afname nog steeds.
 
-## Beschermingsstatus van de geschulpte hamerhaai
-
-De geschulpte hamerhaai staat als **Ernstig bedreigd (A2bd)** op de IUCN Rode Lijst, beoordeeld op 8 november 2018 en gepubliceerd in 2019, met een **afnemende** populatietrend. De wereldpopulatie wordt geschat met meer dan 80% te zijn afgenomen in de afgelopen zeven decennia. De gewogen wereldanalyse van de IUCN schatte mediane afnames van 76,9–97,3% over drie generaties van ongeveer 72 jaar, gedreven door gerichte visserij voor de hoogwaardige vinhandel en vlees alsook door bijvangst, en versterkt door trage voortplanting.
-
-De studies van december 2026 wijzigen die Rode Lijst-status niet. Zij tonen dat zwangere vrouwtjes eilandreservaten verlaten langs een voorspelbare seizoensroute, een groot deel van die route buiten beschermde zeegebieden doorbrengen, en visserijrisico lopen dat zelfs tot in no-take-zones kan reiken. Bescherming van de soort hangt daarom af van gecoördineerde maatregelen in de exclusieve economische zones en internationale wateren die de haaien doorkruisen om te baren.
+De volgresultaten van december zijn veldbevindingen. Zij herzien de Rode Lijst niet. Zij laten wel zien dat zwangere vrouwtjes eilandreservaten verlaten langs een seizoensroute, een groot deel van die route buiten beschermd water doorbrengen, en zelfs binnen no-take-zones visserij kunnen tegenkomen.
 
 Voor natuurlijke historie, verspreiding en de huidige Rode Lijst-gegevens, zie de [encyclopediepagina van de geschulpte hamerhaai](/nl/animals/scalloped-hammerhead/).
