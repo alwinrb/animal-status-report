@@ -28,30 +28,30 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:GuamMicronesianKingfisher_TodiramphusCinnamominusCinnamominus.jpg
 ---
 
-On 22 December 2026, the Sihek Recovery Program announced that five more hand-reared Guam kingfishers, known in the indigenous CHamoru language as Sihek (*Todiramphus cinnamominus*), have been released into the wild on Palmyra Atoll. The release increases the global wild population from 9 to 14.
+Five more Guam kingfishers are now living wild on Palmyra Atoll, raising the free-flying population of this Extinct-in-the-Wild bird from nine to 14. The Sihek Recovery Program announced the releases on 22 December 2026. The gain is small in absolute numbers, but it is the second time the species has been put back into a wild forest since it vanished from Guam.
 
-The Sihek Recovery Program is a global conservation partnership that includes the Zoological Society of London (ZSL), The Nature Conservancy (TNC), the Guam Department of Agriculture Division of Aquatic and Wildlife Resources, the National Aviary, and partner zoos. The five young birds were hand-reared across partner institutions, including the National Aviary, Brookfield Zoo Chicago, Cincinnati Zoo & Botanical Garden, Disney’s Animal Kingdom, Oregon Zoo, San Diego Zoo Safari Park, Sedgwick County Zoo, and Saint Louis Zoo, with support from ZSL London and Whipsnade Zoo keepers.
+The birds are known as Sihek in CHamoru, the language of Guam’s indigenous people. They were hand-reared in conservation collections and flown to Palmyra in mid-November 2026, travelling from Disney’s Animal Kingdom in Florida with a stop in Honolulu. After arrival they spent a few weeks in temporary aviaries so staff could check their health and let them settle. Each bird then received a small radio tag and was freed away from the four pairs that had already claimed territories after the 2024 release of the first nine wild Sihek in almost 40 years.
 
-## A 24-Hour Journey to Palmyra
+## Two release dates, then hunting on their own
 
-The birds completed a 24-hour journey from Disney’s Animal Kingdom in Florida via Honolulu to Palmyra Atoll on 14 November 2026. After a few weeks in specially designed temporary quarantine aviaries for health monitoring and acclimation, each bird was fitted with a tiny radio tracker and released away from the territories of the four established pairs from the 2024 “First Nine” cohort. Those nine birds became the first wild Sihek in nearly 40 years.
+A young male hatched at the National Aviary this year, named A'gang — “loud” — by the programme’s Cultural Advisory Group, went out on 27 November with a young female. Three further birds followed on 1 December. The National Aviary said all five were soon taking wild prey and moving into new cover.
 
-One juvenile male hatched at the National Aviary in 2026, named *A'gang* (meaning “loud”) by the Sihek Recovery Program’s newly formed Cultural Advisory Group, was released alongside a juvenile female on 27 November 2026. The National Aviary reports that three more birds were released on 1 December 2026, and that all five newly released Sihek were already observed catching wild prey and exploring new habitats.
+The five birds carry CHamoru names: Nåna, Påkyo and Kirida for the females, and Guåhan and A'gang for the males. Joseph Certeza, a CHamoru heritage practitioner with the advisory group, travelled with the birds and offered a blessing on Palmyra, which CHamoru partners also call Honuaiākea.
 
-## A Cultural Blessing on Honuaiākea
+Jay Gutierrez, who leads aquatic and wildlife work for the Guam Department of Agriculture, said the new arrivals build on a wild population that is only beginning to take shape, and move the programme closer to bringing Sihek home to Guam.
 
-Joseph Certeza, a CHamoru heritage practitioner representing the Cultural Advisory Group, accompanied the birds and offered a cultural blessing on Palmyra Atoll (*Honuaiākea*). Sihek carry a deep cultural connection to the indigenous CHamoru people of Guam. The National Aviary reports that each of the five birds has a CHamoru name: Nåna, Påkyo, and Kirida (females), and Guåhan and A'gang (males).
+The recovery partnership includes the Zoological Society of London, The Nature Conservancy, Guam’s wildlife division, the National Aviary and a network of zoos. Birds for the first two releases came from collections in Chicago, Cincinnati, Florida, Pittsburgh, Oregon, San Diego, Kansas and St Louis, with keeper support from ZSL’s London and Whipsnade zoos. The National Aviary also lists the Smithsonian’s National Zoo among institutions that have raised Sihek. Transport for this cohort was supported by Re:wild and the Colossal Foundation.
 
-Jay Gutierrez, Chief of the Guam Department of Agriculture Division of Aquatic and Wildlife Resources, said the arrival of the birds builds on the beginnings of a wild population at Palmyra and brings the program closer to the ultimate goal of returning Sihek to Guam.
+## Why the birds are on Palmyra, not Guam
 
-## Why Palmyra, and Why the Species Needs a Safe Island
+Sihek lived only on Guam until the brown tree snake, brought in by accident, wiped out the wild population. The last sighting on Guam was in 1988. Fewer than 150 birds remain worldwide, all descended from 29 rescued on the island. Until 2024 the species survived only in human care.
 
-Native to Guam, Sihek are classified as Extinct in the Wild on the IUCN Red List after the accidental introduction of the invasive brown tree snake (*Boiga irregularis*) wiped out the wild population in the 1980s. The last wild sighting on Guam was in 1988. Fewer than 150 Sihek exist worldwide, all descended from 29 birds rescued on Guam in the 1980s.
+Palmyra is used as a stepping stone because it has no invasive predators and is fully protected. The Nature Conservancy manages a preserve there; the U.S. Fish and Wildlife Service runs the national wildlife refuge, which sits inside the Pacific Islands Heritage Marine National Monument. Partners plan to keep releasing birds each year until 20 pairs are established, while field staff from ZSL and The Nature Conservancy follow the tagged birds. The longer aim is a return to Guam once the snake threat can be managed.
 
-Managed by The Nature Conservancy and the Pacific Islands Heritage Marine National Monument / U.S. Fish and Wildlife Service National Wildlife Refuge, Palmyra Atoll is free of invasive predators and fully protected. It serves as a safe wild home while the program plans annual releases until 20 breeding pairs are established, and works toward returning Sihek to Guam.
+Caitlin Andrews, who works jointly for ZSL and The Nature Conservancy, said the first nine birds have shown that Sihek can survive and do well in the wild, and that the programme is now moving into a growth phase.
 
-A field team led by ZSL and The Nature Conservancy will continue to track and monitor the birds. Dr. Caitlin Andrews, a joint researcher at ZSL’s Institute of Zoology and The Nature Conservancy, said the “First Nine” have shown that Sihek can survive and thrive in the wild, and that the program is entering the next phase of growth for the species.
+## The Red List listing is unchanged
 
-## Conservation Status of the Guam Kingfisher
+The IUCN Red List still lists the Guam kingfisher (*Todiramphus cinnamominus*) as Extinct in the Wild. The latest assessment is dated 18 June 2024 and was published that year, with no mature birds recorded in the wild and no stated trend. A 2016 assessment used the same category. The December releases do not change that listing. Recovery still depends on a growing Palmyra population, continued breeding in human care, and making Guam safe enough for a later return.
 
-The latest IUCN Red List assessment, dated 18 June 2024 and published in 2024, lists the Guam kingfisher as Extinct in the Wild, with 0 mature individuals recorded in the wild and an unspecified population trend. The 2016 assessment cited in earlier records reached the same category. The December 2026 releases do not by themselves change that Red List listing. Recovery still depends on a growing wild population on Palmyra, continued conservation breeding, and long-term work to make Guam safe for the birds’ return.
+For natural history, range and the current Red List details, see the [Guam kingfisher encyclopedia page](/animals/guam-kingfisher/).
