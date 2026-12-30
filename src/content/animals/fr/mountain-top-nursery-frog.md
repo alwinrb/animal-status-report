@@ -38,19 +38,7 @@ heroPhoto:
   credit: "Queensland Museum"
   license: "CC BY 4.0"
   sourceUrl: https://biocache.ala.org.au/occurrences/72401b9a-0262-460a-91a3-74a4777795dc
-galleryPhotos:
-  - src: /images/mountain-top-nursery-frog-1.jpg
-    alt: "Vue latérale de l’holotype conservé de la grenouille-pouponnière des sommets, avec étiquettes de musée"
-    caption: "Vue latérale de l’holotype QMJ58727. L’espèce a été décrite en 1994 à partir de matériel du Carbine Tableland."
-    credit: "Queensland Museum"
-    license: "CC BY 4.0"
-    sourceUrl: https://biocache.ala.org.au/occurrences/72401b9a-0262-460a-91a3-74a4777795dc
-  - src: /images/mountain-top-nursery-frog-2.jpg
-    alt: "Vue ventrale de l’holotype conservé de la grenouille-pouponnière des sommets, montrant le ventre pâle"
-    caption: "Vue ventrale de l’holotype QMJ58727. FrogID décrit le ventre des animaux vivants comme brun orangé, blanc ou gris avec un mouchetis plus sombre."
-    credit: "Queensland Museum"
-    license: "CC BY 4.0"
-    sourceUrl: https://biocache.ala.org.au/occurrences/72401b9a-0262-460a-91a3-74a4777795dc
+galleryPhotos: []
 didYouKnow:
   - L’espèce éclôt sous forme de petite grenouille ; le stade têtard s’achève dans l’œuf.
   - Deux pontes recensées comptaient 8 et 13 œufs, reliés en une courte chaîne.

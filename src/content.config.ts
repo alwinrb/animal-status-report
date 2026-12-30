@@ -45,7 +45,7 @@ const animals = defineCollection({
       value: z.string(),
     })),
     heroPhoto: photoSchema,
-    galleryPhotos: z.array(photoSchema).length(2),
+    galleryPhotos: z.array(photoSchema).max(2).default([]),
     didYouKnow: z.array(z.string()),
     relatedAnimals: z.array(z.string()),
     sources: z.array(sourceSchema),

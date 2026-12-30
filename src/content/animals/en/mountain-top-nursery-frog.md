@@ -38,19 +38,7 @@ heroPhoto:
   credit: "Queensland Museum"
   license: "CC BY 4.0"
   sourceUrl: https://biocache.ala.org.au/occurrences/72401b9a-0262-460a-91a3-74a4777795dc
-galleryPhotos:
-  - src: /images/mountain-top-nursery-frog-1.jpg
-    alt: "Side view of the preserved holotype of the mountain-top nursery frog with museum tags"
-    caption: "Lateral view of holotype QMJ58727. The species was described in 1994 from Carbine Tableland material."
-    credit: "Queensland Museum"
-    license: "CC BY 4.0"
-    sourceUrl: https://biocache.ala.org.au/occurrences/72401b9a-0262-460a-91a3-74a4777795dc
-  - src: /images/mountain-top-nursery-frog-2.jpg
-    alt: "Ventral view of the preserved holotype of the mountain-top nursery frog showing the pale underside"
-    caption: "Ventral view of holotype QMJ58727. FrogID describes the belly of live animals as orange-brown, white or grey with darker mottling."
-    credit: "Queensland Museum"
-    license: "CC BY 4.0"
-    sourceUrl: https://biocache.ala.org.au/occurrences/72401b9a-0262-460a-91a3-74a4777795dc
+galleryPhotos: []
 didYouKnow:
   - The species hatches as a froglet; the tadpole stage is completed inside the egg.
   - Two recorded clutches held 8 and 13 eggs, linked in a short chain.

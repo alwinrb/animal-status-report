@@ -38,19 +38,7 @@ heroPhoto:
   credit: "Queensland Museum"
   license: "CC BY 4.0"
   sourceUrl: https://biocache.ala.org.au/occurrences/72401b9a-0262-460a-91a3-74a4777795dc
-galleryPhotos:
-  - src: /images/mountain-top-nursery-frog-1.jpg
-    alt: "Vista lateral del holotipo conservado de la rana nodriza de cima con etiquetas de museo"
-    caption: "Vista lateral del holotipo QMJ58727. La especie se describió en 1994 a partir de material del Carbine Tableland."
-    credit: "Queensland Museum"
-    license: "CC BY 4.0"
-    sourceUrl: https://biocache.ala.org.au/occurrences/72401b9a-0262-460a-91a3-74a4777795dc
-  - src: /images/mountain-top-nursery-frog-2.jpg
-    alt: "Vista ventral del holotipo conservado de la rana nodriza de cima, con el vientre pálido"
-    caption: "Vista ventral del holotipo QMJ58727. FrogID describe el vientre de los animales vivos como pardo anaranjado, blanco o gris con moteado más oscuro."
-    credit: "Queensland Museum"
-    license: "CC BY 4.0"
-    sourceUrl: https://biocache.ala.org.au/occurrences/72401b9a-0262-460a-91a3-74a4777795dc
+galleryPhotos: []
 didYouKnow:
   - La especie eclosiona como ranita; la fase de renacuajo se completa dentro del huevo.
   - Dos puestas registradas tenían 8 y 13 huevos, unidos en una cadena corta.

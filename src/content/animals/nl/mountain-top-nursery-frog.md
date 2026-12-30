@@ -38,19 +38,7 @@ heroPhoto:
   credit: "Queensland Museum"
   license: "CC BY 4.0"
   sourceUrl: https://biocache.ala.org.au/occurrences/72401b9a-0262-460a-91a3-74a4777795dc
-galleryPhotos:
-  - src: /images/mountain-top-nursery-frog-1.jpg
-    alt: "Zijaanzicht van het geconserveerde holotype van de bergtop-broedkikker met museumlabels"
-    caption: "Zijaanzicht van holotype QMJ58727. De soort werd in 1994 beschreven aan de hand van materiaal van het Carbine Tableland."
-    credit: "Queensland Museum"
-    license: "CC BY 4.0"
-    sourceUrl: https://biocache.ala.org.au/occurrences/72401b9a-0262-460a-91a3-74a4777795dc
-  - src: /images/mountain-top-nursery-frog-2.jpg
-    alt: "Buikzijde van het geconserveerde holotype van de bergtop-broedkikker met de bleke onderzijde"
-    caption: "Buikzijde van holotype QMJ58727. FrogID beschrijft de buik van levende dieren als oranjebruin, wit of grijs met donkere vlekjes."
-    credit: "Queensland Museum"
-    license: "CC BY 4.0"
-    sourceUrl: https://biocache.ala.org.au/occurrences/72401b9a-0262-460a-91a3-74a4777795dc
+galleryPhotos: []
 didYouKnow:
   - De soort komt uit het ei als klein kikkertje; het kikkervisjesstadium voltooit zich in het ei.
   - Twee beschreven legsels telden 8 en 13 eieren, verbonden in een kort snoer.
