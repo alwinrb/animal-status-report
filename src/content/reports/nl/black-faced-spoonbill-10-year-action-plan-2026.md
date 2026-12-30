@@ -1,7 +1,7 @@
 ---
 lang: nl
 slug: black-faced-spoonbill-10-year-action-plan-2026
-title: "Nieuw tienjarenactieplan richt zich op opkomende bedreigingen voor de kleine lepelaar"
+title: "Partners van de kleine lepelaar nemen een plan voor 2026–2036 aan nadat de telling 7.746 vogels bereikte"
 date: "2026-12-14"
 summary: "Op 14 december 2026 lanceerden partners in Incheon het derde internationale actieplan voor de kleine lepelaar. De wintertelling van 2026 telde 7.746 vogels, en de soort is nu Kwetsbaar, maar ziekterisico, kustenergieprojecten en klimaatverandering vragen nog steeds om gecoördineerde bescherming."
 relatedAnimalSlug: black-faced-spoonbill

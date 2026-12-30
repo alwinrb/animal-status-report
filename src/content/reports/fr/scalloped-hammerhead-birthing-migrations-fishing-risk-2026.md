@@ -1,7 +1,7 @@
 ---
 lang: fr
 slug: scalloped-hammerhead-birthing-migrations-fishing-risk-2026
-title: "Le suivi satellite révèle des migrations de mise bas prévisibles et un risque de pêche pour les requins-marteaux halicornes"
+title: "Les requins-marteaux halicornes gestants suivent de janvier à juin une route vers le Panama, et de nombreuses traces s’arrêtent près de bateaux de pêche"
 date: "2026-12-28"
 publishedAt: "2026-12-28T18:00:00.000Z"
 summary: "Le suivi de 60 requins-marteaux présumés gestants a révélé des migrations vers le Panama de janvier à juin, avec 19 signaux sur 60 de pêche probable."
