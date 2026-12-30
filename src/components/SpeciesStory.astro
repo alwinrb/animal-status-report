@@ -1,0 +1,367 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import FamilyTree from './FamilyTree.astro';
+import { getSpeciesStory } from '../data/species-stories';
+import { hasStoryContent, storyText } from '../lib/species-story';
+import { buildPopulationChart } from '../lib/population-chart';
+import { localizePath, LANG_META, type Lang } from '../lib/i18n';
+import { t } from '../i18n';
+
+interface Props {
+  lang: Lang;
+  slug: string;
+  animals: CollectionEntry<'animals'>[];
+  reports: CollectionEntry<'reports'>[];
+}
+
+const { lang, slug, animals, reports } = Astro.props;
+const story = getSpeciesStory(slug);
+const strings = t(lang);
+const locale = LANG_META[lang].dateLocale;
+const numberFormat = new Intl.NumberFormat(locale);
+const showStory = hasStoryContent(story);
+const chart = showStory && story.population ? buildPopulationChart(story.population.points) : undefined;
+const chartId = `population-chart-${slug}`;
+const hasPreliminary = Boolean(story?.population?.points.some((point) => point.preliminary));
+---
+
+{showStory && story && (
+<section class="species-story" aria-labelledby="species-story-heading">
+  <h2 id="species-story-heading">{strings.storyHeading}</h2>
+  {story.lead && <p class="story-lead">{storyText(story.lead, lang)}</p>}
+
+  {story.familyTree && (
+    <section class="story-block" aria-labelledby="family-tree-heading">
+      <h3 id="family-tree-heading">{strings.storyFamilyTree}</h3>
+      <p>{storyText(story.familyTree.insight, lang)}</p>
+      <FamilyTree root={story.familyTree.root} lang={lang} animals={animals} />
+      <details class="story-details">
+        <summary>{strings.storyShowTreeNotes}</summary>
+        {story.familyTree.note && <p class="story-note">{storyText(story.familyTree.note, lang)}</p>}
+        <p class="story-sources">
+          <strong>{strings.storySources}</strong>
+          {story.familyTree.sources.map((source, index) => (
+            <>
+              {index > 0 && '; '}
+              <a href={source.url} target="_blank" rel="noopener">{source.title}</a>
+              {source.publisher && <span> — {source.publisher}</span>}
+            </>
+          ))}
+        </p>
+      </details>
+    </section>
+  )}
+
+  {story.population && chart && (
+    <section class="story-block" aria-labelledby="population-heading">
+      <h3 id="population-heading">{storyText(story.population.heading, lang)}</h3>
+      <p class="story-trend">{storyText(story.population.trend, lang)}</p>
+      <figure class="population-chart">
+        <svg
+          viewBox={`0 0 ${chart.width} ${chart.height}`}
+          role="img"
+          aria-labelledby={`${chartId}-title ${chartId}-desc`}
+        >
+          <title id={`${chartId}-title`}>{storyText(story.population.heading, lang)}</title>
+          <desc id={`${chartId}-desc`}>{storyText(story.population.trend, lang)}</desc>
+          {chart.yTicks.map((tick) => (
+            <g>
+              <line
+                x1={chart.plotLeft}
+                x2={chart.width - chart.plotRight}
+                y1={tick.y}
+                y2={tick.y}
+                class="chart-grid"
+              />
+              <text x={chart.plotLeft - 6} y={tick.y + 4} class="chart-axis" text-anchor="end">
+                {numberFormat.format(tick.value)}
+              </text>
+            </g>
+          ))}
+          {chart.segments.map((segment) => (
+            <line
+              x1={segment.x1}
+              y1={segment.y1}
+              x2={segment.x2}
+              y2={segment.y2}
+              class:list={['chart-line', { 'is-dashed': segment.dashed }]}
+            />
+          ))}
+          {chart.points.map((point) => (
+            <circle
+              cx={point.x}
+              cy={point.y}
+              r="4.2"
+              class:list={['chart-point', { 'is-preliminary': point.preliminary }]}
+            >
+              <title>
+                {point.year}: {point.qualifier ? `${storyText(point.qualifier, lang)} ` : ''}{numberFormat.format(point.value)} {storyText(story.population!.unit, lang)}
+              </title>
+            </circle>
+          ))}
+          {chart.xLabels.map((label, index) => (
+            <text
+              x={label.x}
+              y={chart.height - 10}
+              class="chart-axis"
+              text-anchor={index === 0 ? 'start' : index === chart.xLabels.length - 1 ? 'end' : 'middle'}
+            >{label.year}</text>
+          ))}
+        </svg>
+        <p class="chart-legend">{strings.storyDashedLegend}</p>
+        {hasPreliminary && <p class="chart-legend">{strings.storyPreliminary}</p>}
+      </figure>
+      <details class="story-details">
+        <summary>{strings.storyShowFigures}</summary>
+        <p>{storyText(story.population.counted, lang)}</p>
+        {story.population.note && <p class="story-note">{storyText(story.population.note, lang)}</p>}
+        <div class="story-table-wrap">
+          <table class="story-table">
+            <caption>{strings.storyTableCaption}</caption>
+            <thead>
+              <tr>
+                <th scope="col">{strings.storyYear}</th>
+                <th scope="col">{strings.storyCount}</th>
+                <th scope="col">{strings.storySource}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {story.population.points.map((point) => (
+                <tr>
+                  <th scope="row">{point.year}</th>
+                  <td>
+                    {point.qualifier ? `${storyText(point.qualifier, lang)} ` : ''}
+                    {numberFormat.format(point.value)}
+                  </td>
+                  <td>
+                    <a href={point.source.url} target="_blank" rel="noopener">{point.source.shortLabel ?? point.source.publisher ?? point.source.title}</a>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+  )}
+
+  {story.timeline && story.timeline.events.length > 0 && (
+    <section class="story-block" aria-labelledby="timeline-heading">
+      <h3 id="timeline-heading">{strings.storyTimeline}</h3>
+      <ol class="story-timeline">
+        {story.timeline.events.map((event) => {
+          const report = event.reportSlug
+            ? reports.find((entry) => entry.data.slug === event.reportSlug)
+            : undefined;
+          return (
+            <li>
+              <p class="timeline-date">{event.dateLabel ? storyText(event.dateLabel, lang) : event.year}</p>
+              <p>
+                {storyText(event.text, lang)}
+                {report && (
+                  <>
+                    {' '}
+                    <a href={localizePath(`/reports/${report.data.slug}/`, lang)}>{strings.readStatusReport}</a>
+                  </>
+                )}
+              </p>
+              {event.source && (
+                <p class="timeline-source">
+                  <a href={event.source.url} target="_blank" rel="noopener">{event.source.shortLabel ?? event.source.publisher ?? event.source.title}</a>
+                </p>
+              )}
+            </li>
+          );
+        })}
+      </ol>
+    </section>
+  )}
+</section>
+)}
+
+<style>
+  .species-story {
+    margin: 2.5rem 0;
+    padding: 1.6rem 1.5rem 1.35rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+  }
+  .species-story h2 {
+    margin: 0 0 0.65rem;
+    font-size: clamp(1.55rem, 2.4vw, 2rem);
+  }
+  .story-lead,
+  .story-trend {
+    margin: 0 0 0.75rem;
+  }
+  .story-lead {
+    color: var(--ink-muted);
+  }
+  .story-trend {
+    color: var(--forest);
+    font-weight: 600;
+  }
+  .story-block {
+    margin-top: 1.6rem;
+    padding-top: 1.15rem;
+    border-top: 1px solid var(--border-subtle);
+  }
+  .story-block h3 {
+    margin: 0 0 0.65rem;
+    font-size: 1.28rem;
+  }
+  .story-block p {
+    margin: 0 0 0.9rem;
+  }
+  .story-note,
+  .story-sources,
+  .timeline-source,
+  .chart-legend {
+    color: var(--ink-muted);
+    font-size: 0.92rem;
+  }
+  .family-tree-wrap {
+    margin: 0.4rem 0 1rem;
+    max-width: 100%;
+  }
+  .family-tree {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .population-chart {
+    margin: 0.2rem 0 0.8rem;
+  }
+  .population-chart svg {
+    display: block;
+    width: 100%;
+    max-width: 34rem;
+    height: auto;
+    background: var(--bg);
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
+  }
+  .chart-grid {
+    stroke: #e4dccb;
+    stroke-width: 1;
+  }
+  .chart-line {
+    stroke: var(--forest);
+    stroke-width: 2.2;
+    stroke-linecap: round;
+  }
+  .chart-line.is-dashed {
+    stroke-dasharray: 5 4;
+  }
+  .chart-point {
+    fill: var(--gold);
+    stroke: var(--forest);
+    stroke-width: 1.3;
+  }
+  .chart-point.is-preliminary {
+    fill: var(--bg);
+    stroke: var(--forest);
+    stroke-width: 2;
+  }
+  .chart-axis {
+    fill: var(--ink-muted);
+    font-size: 13px;
+    font-family: var(--font-sans);
+  }
+  .chart-legend {
+    margin: 0.4rem 0 0;
+  }
+  .story-details {
+    margin-top: 0.4rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--bg);
+    padding: 0.35rem 0.8rem 0.2rem;
+  }
+  .story-details summary {
+    cursor: pointer;
+    font-weight: 650;
+    color: var(--forest);
+    padding: 0.45rem 0;
+  }
+  .story-details[open] {
+    padding-bottom: 0.8rem;
+  }
+  .story-table-wrap {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+  .story-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+  }
+  .story-table caption {
+    text-align: left;
+    font-weight: 650;
+    margin-bottom: 0.45rem;
+    color: var(--forest);
+  }
+  .story-table th,
+  .story-table td {
+    text-align: left;
+    padding: 0.4rem 0.45rem;
+    border-bottom: 1px solid var(--border-subtle);
+    vertical-align: top;
+  }
+  .story-table th:first-child,
+  .story-table td:nth-child(2),
+  .story-table th:nth-child(2) {
+    white-space: nowrap;
+  }
+  .story-table thead th {
+    font-size: 0.78rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+  }
+  .story-timeline {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 0 0.2rem;
+  }
+  .story-timeline li {
+    position: relative;
+    padding: 0 0 1.05rem 1.15rem;
+    border-left: 2px solid var(--gold);
+  }
+  .story-timeline li:last-child {
+    padding-bottom: 0;
+  }
+  .story-timeline li::before {
+    content: '';
+    position: absolute;
+    left: -6px;
+    top: 0.35rem;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--forest);
+    border: 2px solid var(--gold);
+  }
+  .timeline-date {
+    margin: 0 0 0.15rem !important;
+    font-weight: 700;
+    color: var(--forest);
+  }
+  .story-timeline p {
+    margin: 0 0 0.25rem;
+  }
+  @media (max-width: 640px) {
+    .species-story {
+      margin-left: -0.9rem;
+      margin-right: -0.9rem;
+      padding: 1.05rem 0.55rem 0.95rem;
+    }
+    .story-table {
+      font-size: 0.86rem;
+    }
+  }
+</style>

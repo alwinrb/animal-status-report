@@ -1,0 +1,286 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import type { FamilyTreeNode } from '../lib/species-story';
+import { storyText } from '../lib/species-story';
+import { layoutTimelineTree } from '../lib/timeline-tree';
+import { localizePath, type Lang } from '../lib/i18n';
+import { t } from '../i18n';
+import type { IucnCode } from '../lib/iucn';
+
+interface Props {
+  root: FamilyTreeNode;
+  lang: Lang;
+  animals: CollectionEntry<'animals'>[];
+}
+
+const { root, lang, animals } = Astro.props;
+const strings = t(lang);
+const layout = layoutTimelineTree(root);
+const hasExtinct = layout.tips.some((tip) => tip.node.extinct || tip.node.iucnCode === 'EX');
+const axisShare = (layout.todayX / layout.width) * 100;
+
+function tipName(node: FamilyTreeNode): string {
+  return storyText(node.name, lang);
+}
+
+function shortScientific(name: string): string {
+  const parts = name.trim().split(/\s+/);
+  if (parts.length < 2) return name;
+  return `${parts[0][0]}. ${parts.slice(1).join(' ')}`;
+}
+
+function tipHref(node: FamilyTreeNode): string | undefined {
+  if (!node.slug || node.current) return undefined;
+  const page = animals.find((animal) => animal.data.slug === node.slug);
+  return page ? localizePath(`/animals/${page.data.slug}/`, lang) : undefined;
+}
+
+function statusLabel(node: FamilyTreeNode): string | undefined {
+  if (!node.iucnCode) return undefined;
+  return strings.iucnNames[node.iucnCode as IucnCode];
+}
+---
+
+<figure class="timeline-tree">
+  <div class="tt-stage" style={`--stage-rem: ${layout.stageRem};`}>
+    <svg viewBox={`0 0 ${layout.width} ${layout.height}`} preserveAspectRatio="none" role="img" aria-label={strings.storyFamilyTree}>
+      {layout.ticks.map((tick) => (
+        <line x1={tick.x} y1={layout.plotTop} x2={tick.x} y2={layout.plotBottom} class="tt-guide" />
+      ))}
+      <line x1={layout.todayX} y1={layout.plotTop - 4} x2={layout.todayX} y2={layout.plotBottom} class="tt-today" />
+      {layout.lines.map((line) => (
+        <line x1={line.x1} y1={line.y1} x2={line.x2} y2={line.y2} class="tt-branch" />
+      ))}
+    </svg>
+    <span class="tt-head-label tt-past">{strings.storyPast}</span>
+    <span class="tt-head-label tt-today-label" style={`left: ${(layout.todayX / layout.width) * 100}%;`}>{strings.storyToday}</span>
+    {layout.ticks.map((tick) => (
+      <span class="tt-tick" style={`left: ${(tick.x / layout.width) * 100}%;`}>{tick.mya}</span>
+    ))}
+    <span class="tt-tick tt-tick-today" style={`left: ${(layout.todayX / layout.width) * 100}%;`}>{strings.storyToday}</span>
+    {layout.splits.map((split) => (
+      <div
+        class="tt-split-label"
+        style={`left: ${(split.labelX / layout.width) * 100}%; top: ${(split.labelY / layout.height) * 100}%; width: ${(split.labelWidth / layout.width) * 100}%;`}
+      >
+        <strong><span class="tt-split-num">{split.index}</span>{split.node.splitLabel ? storyText(split.node.splitLabel, lang) : strings.storySplitDateUnknown}</strong>
+        {split.node.splitSummary && <span>{storyText(split.node.splitSummary, lang)}</span>}
+      </div>
+    ))}
+    {layout.splits.map((split) => (
+      <i
+        class="tt-split-dot"
+        style={`left: ${(split.x / layout.width) * 100}%; top: ${(split.y / layout.height) * 100}%;`}
+      ><span>{split.index}</span></i>
+    ))}
+    {layout.tips.map((tip) => (
+      <i
+        class:list={['tt-tip-mark', { 'is-extinct': tip.node.extinct || tip.node.iucnCode === 'EX' }]}
+        style={`left: ${(tip.x / layout.width) * 100}%; top: ${(tip.y / layout.height) * 100}%;`}
+      ></i>
+    ))}
+    {layout.tips.map((tip) => {
+      const href = tipHref(tip.node);
+      const extinct = Boolean(tip.node.extinct || tip.node.iucnCode === 'EX');
+      const left = ((layout.todayX + 10) / layout.width) * 100;
+      const top = (tip.y / layout.height) * 100;
+      return (
+        <div class:list={['tt-tip', { 'is-current': tip.node.current }]} style={`left: ${left}%; top: ${top}%; width: calc(${100 - left}% - 0.2rem);`}>
+          {href ? <a href={href}>{tipName(tip.node)}</a> : <strong>{tipName(tip.node)}</strong>}
+          {tip.node.scientificName && <span class="tt-latin">{shortScientific(tip.node.scientificName)}</span>}
+          {tip.node.current && <span class="tt-current">{strings.storyThisSpecies}</span>}
+          {statusLabel(tip.node) && <span>{statusLabel(tip.node)}</span>}
+          <span>{extinct ? strings.storyExtinct : strings.storyAliveToday}</span>
+        </div>
+      );
+    })}
+  </div>
+  <p class="tt-axis-caption" style={`width: ${axisShare}%;`}>{strings.storyMillionYearsAgo}</p>
+  <ul class="tt-legend">
+    <li><i class="legend-split"></i>{strings.storyTreeLegendSplit}</li>
+    <li><i class="legend-alive"></i>{strings.storyTreeLegendAlive}</li>
+    {hasExtinct && <li><i class="legend-extinct"></i>{strings.storyTreeLegendExtinct}</li>}
+  </ul>
+</figure>
+
+<style>
+  .timeline-tree {
+    margin: 0.45rem 0 0.8rem;
+    padding: 0.7rem 0.7rem 0.65rem;
+    background: #fbf8f2;
+    border: 1px solid #e4d9c6;
+    border-radius: 14px;
+    overflow: hidden;
+  }
+  .tt-stage {
+    position: relative;
+    width: 100%;
+    height: calc(var(--stage-rem) * 1rem);
+  }
+  .tt-stage svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  .tt-head-label,
+  .tt-tick {
+    position: absolute;
+    color: var(--ink-muted);
+    font-size: 0.72rem;
+    white-space: nowrap;
+  }
+  .tt-head-label { top: 0; }
+  .tt-past { left: 0.1rem; }
+  .tt-today-label,
+  .tt-tick-today,
+  .tt-tick {
+    transform: translateX(-50%);
+  }
+  .tt-tick-today {
+    transform: translateX(-8%);
+  }
+  .tt-today-label,
+  .tt-tick-today {
+    color: var(--gold-deep);
+    font-weight: 700;
+  }
+  .tt-tick { bottom: 0.1rem; }
+  .tt-axis-caption {
+    margin: 0.15rem 0 0;
+    text-align: center;
+    color: var(--ink-muted);
+    font-size: 0.78rem;
+  }
+  .tt-guide { stroke: #e6dccb; stroke-width: 1; vector-effect: non-scaling-stroke; }
+  .tt-today { stroke: #8a6424; stroke-width: 1.4; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
+  .tt-branch { stroke: #23322a; stroke-width: 2.3; stroke-linecap: square; vector-effect: non-scaling-stroke; }
+  .tt-split-dot,
+  .tt-tip-mark {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    margin: -7.5px 0 0 -7.5px;
+    border-radius: 50%;
+    background: #c69749;
+    border: 1.5px solid #6d5426;
+    box-sizing: border-box;
+    color: #3d2e12;
+    font-size: 0.58rem;
+    font-weight: 700;
+    line-height: 12px;
+    text-align: center;
+    z-index: 2;
+  }
+  .tt-tip-mark {
+    width: 10px;
+    height: 10px;
+    margin: -5px 0 0 -5px;
+    background: #fbf8f2;
+    border: 1.8px solid #23322a;
+  }
+  .tt-tip-mark.is-extinct {
+    border-radius: 1px;
+    background: #525b54;
+    border-color: #525b54;
+  }
+  .tt-split-label {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 0.05rem;
+    color: #3d463f;
+    font-size: 0.66rem;
+    line-height: 1.18;
+    pointer-events: none;
+    z-index: 1;
+  }
+  .tt-split-label strong {
+    color: #6d5426;
+    font-size: 0.68rem;
+  }
+  .tt-split-num {
+    display: inline-block;
+    min-width: 0.85rem;
+    margin-right: 0.18rem;
+    color: #6d5426;
+  }
+  .tt-tip {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 0.03rem;
+    box-sizing: border-box;
+    padding: 0.08rem 0.28rem 0.08rem 0.12rem;
+    font-size: 0.68rem;
+    line-height: 1.18;
+    color: var(--forest);
+    transform: translateY(-50%);
+    overflow-wrap: break-word;
+    hyphens: manual;
+  }
+  .tt-tip strong,
+  .tt-tip a {
+    font-weight: 700;
+    color: var(--forest);
+    text-decoration: none;
+    font-size: 0.72rem;
+  }
+  .tt-tip a:hover { text-decoration: underline; }
+  .tt-tip.is-current {
+    background: #f6efe0;
+    border: 1.5px solid var(--gold);
+    border-radius: 10px;
+    padding: 0.32rem 0.42rem;
+  }
+  .tt-latin { font-style: italic; color: var(--ink-muted); }
+  .tt-current {
+    color: var(--gold-deep);
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .tt-legend {
+    list-style: none;
+    margin: 0.35rem 0 0;
+    padding: 0;
+    color: #3d463f;
+    font-size: 0.82rem;
+  }
+  .tt-legend li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.45rem;
+    margin-top: 0.22rem;
+  }
+  .legend-split,
+  .legend-alive,
+  .legend-extinct {
+    flex: none;
+    width: 0.7rem;
+    height: 0.7rem;
+    margin-top: 0.2rem;
+  }
+  .legend-split { border-radius: 50%; background: #c69749; border: 1.5px solid #6d5426; }
+  .legend-alive { border-radius: 50%; background: #fbf8f2; border: 1.5px solid #23322a; }
+  .legend-extinct { background: #525b54; }
+  @media (max-width: 640px) {
+    .timeline-tree {
+      padding: 0.6rem 0.4rem 0.55rem;
+    }
+    .tt-tip.is-current {
+      padding: 0.28rem 0.34rem;
+    }
+  }
+  @media (min-width: 800px) {
+    .timeline-tree { padding: 0.9rem 1rem 0.8rem; }
+    .tt-stage { height: calc(var(--stage-rem) * 1.08rem); }
+    .tt-tip strong,
+    .tt-tip a { font-size: 0.95rem; }
+    .tt-tip { font-size: 0.82rem; }
+    .tt-split-label { font-size: 0.8rem; }
+    .tt-split-label strong { font-size: 0.82rem; }
+    .tt-head-label,
+    .tt-tick { font-size: 0.82rem; }
+  }
+</style>
