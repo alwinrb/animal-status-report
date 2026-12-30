@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: southeast-asia-leopard-habitat-snaring-2026
-title: "El Sudeste Asiático aún tiene bosques conectados para el leopardo, pero los lazos impiden un regreso"
+title: "Los bosques del leopardo siguen conectados, pero los lazos frenan un regreso"
 date: "2026-12-20"
-summary: "Un estudio de conectividad de 2026 encuentra aún vínculos forestales en Camboya y Laos después de que desaparecieran los leopardos indochinos. La subespecie sigue En peligro crítico, y los corredores cartografiados siguen siendo inseguros mientras continúan los lazos y la pérdida de presas."
+summary: "Un estudio de 2026 encuentra que los bosques de Camboya y Laos siguen conectados después de que desaparecieran los leopardos indochinos. La subespecie sigue En peligro crítico, y esos bosques siguen siendo inseguros mientras continúan los lazos y la pérdida de presas."
 relatedAnimalSlug: leopard
 region: Sudeste Asiático
 topic: Conectividad del hábitat y lazos
-conservationContext: "El leopardo (Panthera pardus) figura como Vulnerable (A2cd) en la Lista Roja de la UICN, evaluado el 29 de noviembre de 2023 y publicado en 2025, con una tendencia mundial en disminución. La subespecie indochina (Panthera pardus delacouri) está En peligro crítico (A2b+3b+4b), con una estimación de 77–766 individuos maduros y una tendencia en disminución. El artículo de 2026 en Ecology and Evolution trata a la subespecie como ocupante de menos del 4% de su área histórica; Mongabay, citando un estudio de 2024, informa un 2–6%. El estudio de conectividad no es una nueva evaluación de la Lista Roja. La recuperación sigue dependiendo de reducir los lazos, restaurar las presas y proteger bosques fronterizos con gestión débil."
+conservationContext: "El leopardo figura como Vulnerable en la Lista Roja de la UICN. La subespecie indochina está En peligro crítico, con una estimación de 77–766 animales maduros. Un artículo de 2026 sitúa el área restante por debajo del 4% del área histórica; un estudio de 2024 citado por Mongabay da un 2–6%. El nuevo estudio de conectividad no es una actualización de la Lista Roja. La recuperación sigue dependiendo de menos lazos, más presas y una mejor protección de los bosques fronterizos."
 sources:
   - title: "Enough habitat remains for Southeast Asia’s leopards to make a comeback — if the snaring stops"
     url: https://news.mongabay.com/2026/12/enough-habitat-remains-for-southeast-asias-leopards-to-make-a-comeback-if-the-snaring-stops/
@@ -30,26 +30,26 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:African_leopard_male.jpg
 ---
 
-El leopardo indochino (*Panthera pardus delacouri*) ocupa ahora un pequeño resto de un área continental que antes se extendía desde el río de las Perlas, en el sur de China, hasta Singapur. Un artículo de conectividad en *Ecology and Evolution*, publicado el 2 de noviembre de 2026, plantea una pregunta más estrecha: ¿dónde podrían aún desplazarse los felinos, tanto en bosques que todavía los albergan como en bosques de los que han desaparecido recientemente?
+Los leopardos indochinos han desaparecido en gran medida del este de Camboya y el sur de Laos, pero los bosques de allí siguen formando un gran bloque conectado de hábitat. Un estudio publicado en *Ecology and Evolution* en noviembre de 2026 cartografía dónde podrían aún moverse los felinos, y concluye que un regreso solo es posible si cesan los lazos y se recuperan las presas.
 
-La catalogación mundial del leopardo no recoge ese colapso. *Panthera pardus* figura como Vulnerable (A2cd) en la Lista Roja de la UICN, evaluado el 29 de noviembre de 2023 y publicado en 2025, con una tendencia en disminución. La evaluación de la subespecie sitúa a *P. p. delacouri* como En peligro crítico (A2b+3b+4b), con 77–766 individuos maduros y una tendencia en disminución. El artículo de 2026 describe a la subespecie como restringida a menos del 4% de su área histórica. Mongabay, citando un estudio de 2024, informa de supervivencia en solo el 2–6% de esa área anterior. El propio artículo estima unos 622 leopardos indochinos restantes, con un intervalo de 114–1.130. Esas cifras posteriores no sustituyen las evaluaciones de la UICN.
+Ese hallazgo importa porque la subespecie ya está cerca de desaparecer. El artículo estima que quedan unos 622 leopardos indochinos, dentro de un intervalo amplio de 114 a 1.130. Los felinos vivían antaño desde el sur de China hasta Singapur. Ahora sobreviven sobre todo a lo largo de la frontera entre Tailandia y Myanmar y en la Malasia peninsular.
 
-## Dos bastiones, y un tercer paisaje vacío
+## Dónde pueden aún desplazarse los felinos que quedan
 
-Atzeni, Kamler, Ash y colegas usaron modelización de núcleos resistentes sobre un mapa de cobertura del suelo de 2015, tratando carreteras y suelo edificado como barreras duras. Fijaron un techo de 200 kilómetros para la dispersión simulada y luego puntuaron 14 complejos forestales donde aún hay leopardos y 11 áreas propuestas para un posible regreso.
+Los investigadores puntuaron lo difícil que resulta para un leopardo cruzar distintos paisajes, y luego simularon movimientos de hasta 200 kilómetros. Examinaron 14 áreas forestales que aún albergan leopardos y 11 lugares de los que los felinos han desaparecido recientemente.
 
-El modelo sitúa el paisaje Dawna–Tenasserim, en la frontera entre Tailandia y Myanmar, junto con la Malasia peninsular, como los principales bastiones restantes. En el este, el conjunto Virachey–Xe Pian, Llanuras Orientales y Xe Xap resultó el bloque estructuralmente más intacto, aunque los leopardos se han perdido en esos bosques. Las montañas Cardamomo, en el suroeste de Camboya, permanecieron aisladas en todos los ajustes de resistencia; el artículo no recoge registros de leopardo allí desde 2016.
+Los bastiones restantes más fuertes son el paisaje Dawna–Tenasserim, en la frontera entre Tailandia y Myanmar, y la Malasia peninsular. Mongabay, al informar del mismo estudio, situó el hábitat fronterizo conectado en unos 68.000 kilómetros cuadrados y describió los bosques orientales vacíos como de un tamaño aproximado al de Irlanda. La cordillera central de Dawna, que une el Complejo Forestal Occidental de Tailandia con las colinas Karen de Myanmar, es el corredor clave. Gran parte del lado de Myanmar carece de protección, y solo alrededor de una cuarta parte de las áreas protegidas del estado de Karen se gestiona de forma activa.
 
-El relato de Mongabay del 17 de diciembre añade cifras de escala de campo del mismo estudio: unos 68.000 km² de hábitat conectado a lo largo de la frontera entre Tailandia y Myanmar, y un bloque forestal oriental de un tamaño aproximado al de Irlanda. El reportaje también nombra la cordillera central de Dawna como el vínculo clave entre el Complejo Forestal Occidental de Tailandia y las colinas Karen de Myanmar. El artículo coincide en que ese corredor no tiene estatus de conservación designado, y en que la gestión activa cubre aproximadamente el 26,8% de las áreas protegidas del estado de Karen.
+En el este, los bosques de Camboya y Laos figuran como el mejor candidato para un regreso futuro, porque siguen unidos. Las montañas Cardamomo, en el suroeste de Camboya, están más aisladas; el artículo no recoge registros de leopardo allí desde 2016.
 
-## Por qué un mapa conectado no es una ruta segura
+## Un mapa no ve un lazo
 
-Los autores dejan claro que los vínculos estructurales no equivalen a que los animales sobrevivan el cruce. Los lazos y las bases de presas vaciadas siguen siendo los problemas urgentes en el antiguo área oriental. El autor principal Luciano Atzeni y el autor sénior David Macdonald dijeron a Mongabay que los bosques orientales «no están del todo perdidos», y que los felinos desaparecieron sobre todo por el uso de lazos no selectivos y la pérdida de presas.
+Los autores advierten de que un bosque conectado no es lo mismo que un bosque seguro. Los lazos y las poblaciones de presas vacías no aparecen en un mapa de cobertura del suelo, y el propio mapa data de 2015, así que falta la tala posterior. El autor principal Luciano Atzeni y el autor sénior David Macdonald dijeron a Mongabay que los bosques orientales «no están del todo perdidos». También dijeron: «Un corredor puede parecer abierto en el mapa y seguir siendo letal en la práctica».
 
-La capa de cobertura del suelo data de 2015, así que la tala posterior no entra en el modelo. Los lazos no aparecen en un mapa de vegetación. Atzeni y Macdonald dijeron a Mongabay: «Un corredor puede parecer abierto en el mapa y seguir siendo letal en la práctica».
+Las nuevas carreteras y zonas industriales añaden otro riesgo, entre ellas la Zona Económica Especial de Dawei y las rutas de la Franja y la Ruta a través de los bosques fronterizos. Como muchos de estos paisajes cruzan fronteras, los autores piden que los países vecinos gestionen juntos los parques, compartan patrullas y alineen las sanciones por delitos contra la fauna.
 
-Las obras previstas añaden otro riesgo. El artículo señala la Zona Económica Especial de Dawei y los corredores de transporte de la Franja y la Ruta como amenazas para las redes de hábitat en el paisaje Dawna–Tenasserim. Como varios de estos bosques están en fronteras nacionales, los autores piden gestión conjunta de parques colindantes, patrullas compartidas y sanciones alineadas por delitos contra la fauna.
+## Lo que el estudio no cambia
 
-El estudio es una herramienta de planificación espacial. No cambia la catalogación En peligro crítico de la subespecie, y no muestra que la reintroducción esté lista para empezar. Cualquier regreso de leopardos a Camboya o Laos seguiría exigiendo primero que bajen los lazos y se recuperen las presas.
+El leopardo como especie figura como Vulnerable en la Lista Roja de la UICN. La subespecie indochina está En peligro crítico, con una estimación de 77 a 766 animales maduros. Las cifras publicadas sobre el área de distribución difieren: el artículo de 2026 dice que queda menos del 4 por ciento del área histórica, mientras que Mongabay, citando un estudio de 2024, informa de un 2 a 6 por ciento. El nuevo artículo es un mapa de planificación, no una nueva evaluación de la Lista Roja, y no significa que la reintroducción esté lista para empezar.
 
 Para el área de distribución, las amenazas y los detalles actuales de la Lista Roja, véase la [página de enciclopedia del leopardo](/es/animals/leopard/).

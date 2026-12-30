@@ -1,13 +1,13 @@
 ---
 lang: fr
 slug: southeast-asia-leopard-habitat-snaring-2026
-title: "L’Asie du Sud-Est a encore des forêts reliées pour le léopard, mais les collets bloquent un retour"
+title: "Les forêts du léopard restent reliées, mais les collets bloquent un retour"
 date: "2026-12-20"
-summary: "Une étude de connectivité de 2026 trouve encore des liens forestiers au Cambodge et au Laos après la disparition des léopards indochinois. La sous-espèce reste En danger critique, et les corridors cartographiés restent dangereux tant que les collets et la perte de proies continuent."
+summary: "Une étude de 2026 montre que les forêts du Cambodge et du Laos restent reliées après la disparition des léopards indochinois. La sous-espèce reste En danger critique, et ces bois restent dangereux tant que les collets et la perte de proies continuent."
 relatedAnimalSlug: leopard
 region: Asie du Sud-Est
 topic: Connectivité de l’habitat et piégeage
-conservationContext: "Le léopard (Panthera pardus) est classé Vulnérable (A2cd) sur la Liste rouge de l’UICN, évalué le 29 novembre 2023 et publié en 2025, avec une tendance mondiale en diminution. La sous-espèce indochinoise (Panthera pardus delacouri) est En danger critique (A2b+3b+4b), avec une estimation de 77–766 individus matures et une tendance en diminution. L’article de 2026 dans Ecology and Evolution traite la sous-espèce comme occupant moins de 4 % de son aire historique ; Mongabay, citant une étude de 2024, indique 2–6 %. L’étude de connectivité n’est pas une nouvelle évaluation de la Liste rouge. Le rétablissement dépend encore de la baisse du piégeage, du retour des proies et de la protection de forêts frontalières faiblement gérées."
+conservationContext: "Le léopard est classé Vulnérable sur la Liste rouge de l’UICN. La sous-espèce indochinoise est En danger critique, avec une estimation de 77–766 animaux matures. Un article de 2026 place l’aire restante sous 4 % de l’aire historique ; une étude de 2024 citée par Mongabay donne 2–6 %. La nouvelle étude de connectivité n’est pas une mise à jour de la Liste rouge. Le rétablissement dépend encore de moins de collets, de plus de proies et d’une meilleure protection des forêts frontalières."
 sources:
   - title: "Enough habitat remains for Southeast Asia’s leopards to make a comeback — if the snaring stops"
     url: https://news.mongabay.com/2026/12/enough-habitat-remains-for-southeast-asias-leopards-to-make-a-comeback-if-the-snaring-stops/
@@ -30,26 +30,26 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:African_leopard_male.jpg
 ---
 
-Le léopard indochinois (*Panthera pardus delacouri*) occupe désormais un petit reste d’une aire continentale qui s’étendait autrefois de la rivière des Perles, dans le sud de la Chine, jusqu’à Singapour. Un article de connectivité dans *Ecology and Evolution*, publié le 2 novembre 2026, pose une question plus étroite : où les félins pourraient-ils encore se déplacer, à la fois dans les forêts qui les abritent encore et dans celles d’où ils ont récemment disparu ?
+Les léopards indochinois ont largement disparu de l’est du Cambodge et du sud du Laos, mais les forêts de ces régions forment encore un grand bloc d’habitat relié. Une étude publiée dans *Ecology and Evolution* en novembre 2026 cartographie où les félins pourraient encore se déplacer, et conclut qu’un retour n’est possible que si le piégeage cesse et que les proies se rétablissent.
 
-Le classement mondial du léopard ne rend pas compte de cet effondrement. *Panthera pardus* est classé Vulnérable (A2cd) sur la Liste rouge de l’UICN, évalué le 29 novembre 2023 et publié en 2025, avec une tendance en diminution. L’évaluation de la sous-espèce classe *P. p. delacouri* En danger critique (A2b+3b+4b), avec 77–766 individus matures et une tendance en diminution. L’article de 2026 décrit la sous-espèce comme restreinte à moins de 4 % de son aire historique. Mongabay, citant une étude de 2024, fait état d’une survie dans seulement 2–6 % de cette ancienne aire. L’article lui-même estime à environ 622 le nombre de léopards indochinois restants, avec une fourchette de 114–1 130. Ces chiffres plus récents ne remplacent pas les évaluations de l’UICN.
+Ce résultat compte parce que la sous-espèce est déjà proche de disparaître. L’article estime qu’il reste environ 622 léopards indochinois, dans une fourchette large de 114 à 1 130. Les félins vivaient autrefois du sud de la Chine jusqu’à Singapour. Ils survivent désormais surtout le long de la frontière entre la Thaïlande et le Myanmar et en Malaisie péninsulaire.
 
-## Deux bastions, et un troisième paysage vide
+## Où les félins restants peuvent encore circuler
 
-Atzeni, Kamler, Ash et leurs collègues ont utilisé une modélisation par noyaux de résistance sur une carte d’occupation du sol de 2015, les routes et le bâti étant traités comme des barrières dures. Ils ont fixé un plafond de 200 kilomètres pour la dispersion simulée, puis ont noté 14 complexes forestiers où les léopards sont encore présents et 11 zones proposées pour un retour possible.
+Les chercheurs ont noté la difficulté, pour un léopard, de traverser différents paysages, puis ont simulé des déplacements jusqu’à 200 kilomètres. Ils ont examiné 14 zones forestières qui abritent encore des léopards et 11 lieux d’où les félins ont récemment disparu.
 
-Le modèle classe le paysage Dawna–Tenasserim, à la frontière entre la Thaïlande et le Myanmar, ainsi que la Malaisie péninsulaire, comme les principaux bastions restants. À l’est, l’ensemble Virachey–Xe Pian, Plaines orientales et Xe Xap est ressorti comme le bloc structurellement le plus intact, même si les léopards ont disparu de ces forêts. Les monts Cardamomes, dans le sud-ouest du Cambodge, sont restés isolés dans tous les réglages de résistance ; l’article n’y signale aucun relevé de léopard depuis 2016.
+Les bastions restants les plus solides sont le paysage Dawna–Tenasserim, à la frontière entre la Thaïlande et le Myanmar, et la Malaisie péninsulaire. Mongabay, en rendant compte de la même étude, a situé l’habitat frontalier relié à environ 68 000 kilomètres carrés et a décrit les forêts orientales vides comme d’une taille comparable à celle de l’Irlande. La chaîne centrale de Dawna, qui relie le Complexe forestier occidental de Thaïlande aux collines Karen du Myanmar, est le corridor clé. Une grande partie du côté myanmarais n’est pas protégée, et seulement environ un quart des aires protégées de l’État karen fait l’objet d’une gestion active.
 
-Le récit de Mongabay du 17 décembre ajoute des chiffres de terrain issus de la même étude : environ 68 000 km² d’habitat connecté le long de la frontière entre la Thaïlande et le Myanmar, et un bloc forestier oriental d’une taille comparable à celle de l’Irlande. Le reportage nomme aussi la chaîne centrale de Dawna comme le lien clé entre le Complexe forestier occidental de Thaïlande et les collines Karen du Myanmar. L’article convient que ce corridor n’a pas de statut de conservation désigné, et que la gestion active couvre environ 26,8 % des aires protégées de l’État karen.
+À l’est, les forêts du Cambodge et du Laos apparaissent comme le meilleur candidat pour un retour futur, parce qu’elles restent jointives. Les monts Cardamomes, dans le sud-ouest du Cambodge, sont plus isolés ; l’article n’y signale aucun relevé de léopard depuis 2016.
 
-## Pourquoi une carte connectée n’est pas une route sûre
+## Une carte ne voit pas un collet
 
-Les auteurs précisent que des liens structurels ne signifient pas que les animaux survivent à la traversée. Les collets et les bases de proies vidées restent les problèmes urgents dans l’ancienne aire orientale. L’auteur principal Luciano Atzeni et l’auteur senior David Macdonald ont dit à Mongabay que les forêts orientales « ne sont pas entièrement perdues », et que les félins ont surtout disparu à cause du piégeage non ciblé et de la perte de proies.
+Les auteurs préviennent qu’une forêt reliée n’est pas la même chose qu’une forêt sûre. Les collets et les populations de proies vidées n’apparaissent pas sur une carte d’occupation du sol, et la carte elle-même date de 2015, donc les défrichements ultérieurs manquent. L’auteur principal Luciano Atzeni et l’auteur senior David Macdonald ont dit à Mongabay que les forêts orientales « ne sont pas entièrement perdues ». Ils ont aussi dit : « Un corridor peut paraître ouvert sur la carte et rester mortel dans la pratique. »
 
-La couche d’occupation du sol date de 2015, donc les défrichements ultérieurs manquent au modèle. Les collets n’apparaissent pas du tout sur une carte de végétation. Atzeni et Macdonald ont dit à Mongabay : « Un corridor peut paraître ouvert sur la carte et rester mortel dans la pratique. »
+Les nouvelles routes et zones industrielles ajoutent un autre risque, notamment la zone économique spéciale de Dawei et les axes de la Ceinture et la Route à travers les forêts frontalières. Comme beaucoup de ces paysages traversent des frontières, les auteurs appellent les pays voisins à gérer ensemble les parcs, à partager les patrouilles et à aligner les peines pour les crimes contre la faune.
 
-Les travaux prévus ajoutent un risque supplémentaire. L’article signale la zone économique spéciale de Dawei et les corridors de transport de la Ceinture et la Route comme des menaces pour les réseaux d’habitat dans le paysage Dawna–Tenasserim. Comme plusieurs de ces forêts se trouvent sur des frontières nationales, les auteurs appellent à une gestion conjointe des parcs mitoyens, à des patrouilles partagées et à des peines alignées pour les crimes contre la faune.
+## Ce que l’étude ne change pas
 
-L’étude est un outil de planification spatiale. Elle ne change pas le classement En danger critique de la sous-espèce, et elle ne montre pas que la réintroduction est prête à commencer. Tout retour de léopards au Cambodge ou au Laos exigerait encore d’abord une baisse des collets et un rétablissement des proies.
+Le léopard en tant qu’espèce est classé Vulnérable sur la Liste rouge de l’UICN. La sous-espèce indochinoise est En danger critique, avec une estimation de 77 à 766 animaux matures. Les chiffres publiés sur l’aire de répartition diffèrent : l’article de 2026 indique qu’il reste moins de 4 pour cent de l’aire historique, tandis que Mongabay, citant une étude de 2024, fait état de 2 à 6 pour cent. Le nouvel article est une carte de planification, non une nouvelle évaluation de la Liste rouge, et il ne signifie pas que la réintroduction est prête à commencer.
 
 Pour l’aire de répartition, les menaces et les détails actuels de la Liste rouge, voir la [page encyclopédie du léopard](/fr/animals/leopard/).

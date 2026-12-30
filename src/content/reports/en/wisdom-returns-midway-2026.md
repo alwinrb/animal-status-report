@@ -1,14 +1,14 @@
 ---
 lang: en
 slug: wisdom-returns-midway-2026
-title: "Laysan Albatross Wisdom, First Banded in 1956, Is Sighted Again at Midway"
+title: "Wisdom, a Laysan albatross banded in 1956, is back at Midway"
 date: "2026-12-22"
 publishedAt: "2026-12-22T07:56:35.000Z"
-summary: "Staff identified Wisdom by band Z333 on 6 December 2026. The Laysan albatross is likely at least 75, and the 2018 Near Threatened listing is unchanged."
+summary: "Wisdom, likely at least 75, was identified on Midway by band Z333 on 6 December 2026. Her return is a rare record of a long-lived seabird, not a change in the species’ Near Threatened status."
 relatedAnimalSlug: laysan-albatross
 region: North Pacific
 topic: Nesting Season Return
-conservationContext: "The Laysan albatross (Phoebastria immutabilis) is Near Threatened (A4bd) on the IUCN Red List, assessed 7 August 2018 and published in 2018, with a stable trend and about 1,600,000 mature individuals. Midway remains a core nesting site: the Fish and Wildlife Service refuge page describes nearly three million birds there, and the December 2026 release says nearly 70% of Laysan albatrosses rely on the atoll. Fisheries bycatch, plastic and lead, invasive species, and loss of low nesting islands still drive the listing. Wisdom’s return is a banding record, not a new Red List assessment."
+conservationContext: "The Laysan albatross (Phoebastria immutabilis) is Near Threatened on the IUCN Red List, assessed in 2018, with a stable trend and about 1.6 million mature birds. Midway holds the world’s largest albatross colony. Bycatch, plastic and lead, invasive species, and rising seas on low nesting islands still threaten the species. Wisdom’s return does not change that listing."
 sources:
   - title: "Wisdom is back at Midway Atoll National Wildlife Refuge"
     url: https://www.fws.gov/press-release/2026-12/wisdom-back-midway-atoll-national-wildlife-refuge
@@ -28,26 +28,26 @@ heroPhoto:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Wisdom_arrives_on_Midway,_2025_(54936672899).jpg
 ---
 
-On 6 December 2026, biologists on Midway identified a Laysan albatross (*Phoebastria immutabilis*) from the band Z333. The U.S. Fish and Wildlife Service announced the sighting on 11 December. The bird, known as Wisdom, had last been recorded laying in 2024.
+Wisdom, a Laysan albatross known by the leg band Z333, was identified on Midway Atoll on 6 December 2026. The U.S. Fish and Wildlife Service announced the sighting on 11 December. She is likely at least 75 years old, and her return matters because so few wild birds of any kind are followed across that many decades.
 
-Her age is inferred. Chandler Robbins fitted that band in 1956, after she had already produced an egg. This species is not known to nest before age five, so she is likely at least 75. Hawaiian speakers call the albatross *mōlī*.
+Biologist Chandler Robbins banded her in 1956, after she had already laid an egg. Laysan albatrosses are not known to breed before age five, which is how staff arrive at that minimum age. In Hawaiian the bird is called *mōlī*. She last laid in 2024.
 
-## A long-lived bird on a still-listed species
+## A new partner, and a long family record
 
-The 2018 IUCN assessment places the Laysan albatross in Near Threatened under criterion A4bd. The same assessment records a stable trend and about 1,600,000 mature individuals. Assessors kept the category because longline bycatch, plastic and lead, invasive predators, and the flooding of low islands could still produce a moderately rapid decline. One bird reaching the colony again does not revise that listing.
+This season, refuge staff watched Wisdom court a new bird. The pair preened each other, danced, and worked together on a nest scrape. Albatrosses usually keep the same mate, but they will pair again if a partner stops returning. Wisdom’s longtime mate, Akeakamai, had already dropped out of that pattern before her 2024 nesting.
 
-A second official page helps put the sighting in place. The Fish and Wildlife Service refuge account describes Midway as a sanctuary for nearly three million birds and as the world’s largest albatross colony. The December release gives a related set of figures: more than 3 million seabirds use the refuge and memorial, including nearly 70 percent of Laysan albatrosses and almost 40 percent of black-footed albatrosses (*kaʻupu*). Endangered short-tailed albatrosses (*makalena*) also nest there, along with more than 22 seabird species.
+Staff have previously estimated that she has laid 50 to 60 eggs and raised as many as 30 chicks to fledging. Some of those offspring have nested on Midway themselves.
 
-## Courtship after a missing partner
+Acting refuge manager Morgan Walter said Wisdom’s return “really exemplifies the majesty of these long-lived species and how much there is left for us to discover about them.”
 
-Wisdom did not lay after 2024. Her earlier long-term partner, Akeakamai, had stopped returning, and she nested that year with a newer mate. This season staff watched her court a different bird, with mutual preening, dance displays, and shared work on a nest scrape. Pairs usually stay together, yet a missing partner can lead to a new bond.
+## Why Midway still matters
 
-Refuge staff have previously put her lifetime tally between 50 and 60 eggs, with up to 30 young that left the nest. Some of those offspring have themselves raised young on the same atoll.
+Midway is not only Wisdom’s colony. The refuge page describes the atoll as a sanctuary for nearly three million birds and as the world’s largest albatross colony. The December release says more than 3 million seabirds use the refuge and memorial, including nearly 70 percent of the world’s Laysan albatrosses and almost 40 percent of black-footed albatrosses. Short-tailed albatrosses, which are endangered, also nest there.
 
-Acting refuge manager Morgan Walter said, “Wisdom’s return really exemplifies the majesty of these long-lived species and how much there is left for us to discover about them.”
+Banding on Midway began in 1936, and more than 275,000 albatrosses have been marked since. Those records are what make a 1956 band readable in 2026. The refuge was established in 1988; public visits are closed, and entry requires a permit.
 
-## Why a 1956 band can still be read
+## Status of the species
 
-Marking of albatrosses on Midway began in 1936. More than 275,000 birds have been banded there since. Annual counts and those marks guide refuge decisions. The Fish and Wildlife Service established the refuge in 1988, and the Battle of Midway National Memorial was added in 2000. The atoll sits inside Papahānaumokuākea Marine National Monument and is also known as Kauaihelani. Public visits are closed, and entry requires a permit.
+The Laysan albatross is listed as Near Threatened on the IUCN Red List, based on a 2018 assessment. The trend was judged stable, with about 1.6 million mature birds, but the category stayed in place because bycatch, plastic and lead, invasive predators, and flooding of low islands could still drive a decline. One famous bird coming back to the colony does not change that assessment.
 
 For range, threats, and the current Red List details, see the [Laysan albatross encyclopedia page](/animals/laysan-albatross/).
